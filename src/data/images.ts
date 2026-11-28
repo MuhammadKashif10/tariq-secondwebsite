@@ -212,4 +212,6 @@ export const postPhotos: Record<string, Photo> = {
   "dubai-recycling-centres-guide": photos.recycling,
   "security-deposit-dubai-move-out-items": photos.emptyRoom,
   "palm-frond-disposal-dubai": photos.villaModern,
+  "bed-frame-disposal-dubai": photos.clutteredRoom,
+  "shop-clearance-dubai": photos.junkBags,
 };

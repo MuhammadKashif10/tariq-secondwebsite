@@ -4304,6 +4304,295 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "bed-frame-disposal-dubai",
+    title: "Bed frame disposal in Dubai: dismantle, prepare, collect",
+    description:
+      "Bed frame disposal in Dubai: how to take apart metal, wood, storage and bunk beds, deal with a divan base, and choose sell, give away or a crew.",
+    date: "2026-11-28",
+    readMinutes: 7,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Bed frame disposal in Dubai means taking the frame apart in the bedroom, then deciding whether the pieces are worth selling, giving away or having collected. A metal frame, a wooden frame, a storage bed and a bunk each come apart differently, and a whole bed rarely fits a doorway once it's built.",
+      },
+      {
+        type: "p",
+        text: "The mattress is a separate decision. How to deal with that is in our guide on [how to get rid of an old mattress in Dubai](/blog/how-to-dispose-of-a-mattress-in-dubai). This page is only about the frame, the base and the headboard.",
+      },
+      {
+        type: "callout",
+        title: "Rather not take it apart?",
+        body: "Send a photo of the bed from the side on WhatsApp, so the frame type shows, plus your floor and whether there's a lift. We reply with a fixed price, and the crew dismantles it and carries it out.",
+      },
+      { type: "h2", text: "Bed frames and mattresses are different jobs" },
+      {
+        type: "p",
+        text: "A mattress is a soft, heavy slab. A frame is rails, legs, slats and sometimes a box full of storage. They leave the room by different methods, and they shouldn't be booked as if they were the same object.",
+      },
+      {
+        type: "p",
+        text: "If both are going, book them together. One visit means one trip down the stairs or one service-lift slot, and [mattress removal](/services/mattress-removal) can include the frame on the same call. If you're keeping the mattress, say so in the photo so it isn't taken.",
+      },
+      { type: "h2", text: "Taking a bed apart" },
+      {
+        type: "p",
+        text: "Clear the room first. Bedding, lamps and anything under the bed should be out of the way before a bolt is undone. Two people is the sensible minimum once the mattress is off, because a rail can drop as soon as its last bolt comes out.",
+      },
+      { type: "h3", text: "Metal frames" },
+      {
+        type: "p",
+        text: "Most metal frames are a headboard, a footboard, two side rails and a set of slats or a wire grid. The joints are bolts or brackets, sometimes with an Allen key, sometimes with a spanner.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Take the mattress off and stand it somewhere it won't fall",
+          "Lift out the slats or unclip the grid, and stack them",
+          "Support a side rail while you undo it, then the other",
+          "Unscrew the legs only if they stop the pieces fitting through the door",
+          "Put every bolt in a bag if the frame might be rebuilt",
+        ],
+      },
+      {
+        type: "p",
+        text: "A metal frame looks light and isn't, once the rails are long. Carry them on their edge, not flat, so they don't bow.",
+      },
+      { type: "h3", text: "Wooden and storage beds" },
+      {
+        type: "p",
+        text: "A plain wooden frame comes apart like a metal one, with screws into the posts. A flat-pack frame uses cam locks under plastic caps. Don't kick the joints. Particle board splits, and the pieces get harder to carry.",
+      },
+      {
+        type: "p",
+        text: "A storage bed, sometimes called an ottoman, is a box with a lifting mattress base. Empty it completely before anyone lifts the base. The lid is held by gas struts. Close it fully before you disconnect anything, and don't lean into the box while a strut is loose. If you can't see how the struts release, leave them attached and let the crew deal with them.",
+      },
+      {
+        type: "p",
+        text: "The timber box is the heavy part, and it doesn't fold. Measure it against the bedroom door before you assume it will leave in one piece.",
+      },
+      { type: "h3", text: "Bunk beds and loft beds" },
+      {
+        type: "p",
+        text: "Take the top down before you touch the bottom. Remove the ladder and any guard rail, then the upper slats, then the upper frame, and only then the lower bunk. A half-dismantled bunk is unstable, and it isn't something to leave standing while you fetch a tool.",
+      },
+      {
+        type: "p",
+        text: "The long rails are what cause trouble on the way out. In a townhouse, the tight point is usually the turn on the stairs, not the bedroom door. In [Town Square](/areas/town-square), upper floors are reached by stairs that can be narrow, so say so when you send photos and include a shot of the stair turn.",
+      },
+      {
+        type: "p",
+        text: "Children's rooms collect toys on the floor. Clear them before you start, including anything under the lower bunk.",
+      },
+      { type: "h2", text: "Divan bases and headboards" },
+      {
+        type: "p",
+        text: "A divan is an upholstered base, often in two halves held by clips or bolts underneath, with drawers in one or both sides. Pull every drawer out before you move the base. A drawer left in will jam on the door frame, and it's the first thing to fall on the stairs.",
+      },
+      {
+        type: "p",
+        text: "The two halves are still heavy, and the fabric makes them awkward to grip. Slide them on a blanket if the floor allows, rather than dragging the fabric across tile.",
+      },
+      {
+        type: "p",
+        text: "Headboards come in two kinds. One is part of the frame and leaves with it. The other is screwed to the wall, and taking it down leaves holes and plugs. In a rented flat, check the inventory before you unscrew a headboard that may belong to the landlord.",
+      },
+      { type: "h2", text: "Sell, give away, municipal pickup or a crew" },
+      {
+        type: "p",
+        text: "A complete frame in good condition can be sold or given away. Photograph it made up, before you dismantle it, and keep every slat and fixing together. A frame with missing slats or no centre rail is rarely worth a buyer's time, because the mattress won't be supported.",
+      },
+      {
+        type: "p",
+        text: "Buyers often expect help with the carry, and collection dates slip. If a handover or a new bed delivery is already booked, don't wait on a buyer past the day the room has to be clear.",
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality runs a free bulky waste pickup for household furniture where the address is eligible. Published details say it doesn't cover free zones or real estate development zones, and that high-rise access is limited. Where it does apply, you usually have to get the pieces to an accessible point yourself. Don't leave a frame in the corridor or beside the bins while you wait.",
+      },
+      {
+        type: "p",
+        text: "A crew is the option when the frame is upstairs, heavy, or needed gone on a set day. Our [furniture removal](/services/furniture-removal) crew dismantles beds, carries them from any floor and sweeps up. The price is fixed from your photo before work starts, and you pay after the job. Same-day collection is sometimes possible when a slot is free. It isn't guaranteed, so book ahead if a delivery or a handover depends on it.",
+      },
+      { type: "h2", text: "Do the mattress at the same time" },
+      {
+        type: "p",
+        text: "If the mattress is going too, say so in the same photos. Wrapping a mattress and breaking down a frame in one visit is simpler than booking two crews and two lift slots.",
+      },
+      {
+        type: "p",
+        text: "If the mattress is staying, protect it. Don't lean it on a sharp tile edge, and don't stand it where it blocks the only way out. Decide where it will live before dismantling day, in case the new frame arrives first.",
+      },
+      {
+        type: "p",
+        text: "Bed bugs change the advice. Don't offer an infested mattress or frame to a buyer or a charity. Tell whoever is collecting the frame before they arrive. The mattress guide covers what to do with the mattress itself.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can a bed with bed bugs be collected?" },
+      {
+        type: "p",
+        text: "Don't sell it, don't give it away, and don't put it out by the bins. Infested pieces can't be reused. Tell the crew before you book, so they can say whether they'll take that frame for disposal. If you're not sure the problem is gone, ask a pest-control company before anything is carried through a shared corridor.",
+      },
+      { type: "h3", text: "Do I need to keep the screws?" },
+      {
+        type: "p",
+        text: "Keep them if anyone might rebuild the frame. A small bag taped to the headboard is enough, with the slats stacked and counted. If the frame is being disposed of, the fixings can go with it so they aren't left in a drawer. The slats and the centre support matter more than the bolts. Without them, the bed won't hold a mattress.",
+      },
+      { type: "h3", text: "Will a divan base fit in a lift in one piece?" },
+      {
+        type: "p",
+        text: "Sometimes, if you split it into its two halves and the lift is a goods lift rather than a small passenger lift. Measure one half, the lift door and the cabin before collection day. In a walk-up, the stairs are the route, and each half is a two-person carry.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: bulky waste disposal service (not available in development and free zones)", url: "https://www.dm.gov.ae/35-increase-in-requests-for-dubai-municipality-bulky-waste-disposal-service/" },
+      { label: "Khaleej Times: free bulk waste removal via WhatsApp", url: "https://www.khaleejtimes.com/uae/dubai-offers-free-bulk-waste-removal-service-via-whatsapp" },
+    ],
+  },
+  {
+    slug: "shop-clearance-dubai",
+    title: "Shop clearance in Dubai before a refit or handover",
+    description:
+      "Shop clearance in Dubai before a refit or handover: clear stock and fittings first, then the strip-out debris, and plan street or mall access before you book.",
+    date: "2026-11-28",
+    readMinutes: 6,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "A shop clearance in Dubai is two jobs, not one. Clear the stock, the freestanding fittings and the back room before the refit contractor starts, then book a separate collection for the debris once the strip-out is finished.",
+      },
+      {
+        type: "p",
+        text: "Treating it as a single morning is how a unit misses its handover. The contractor needs an empty shop to work in, and the debris doesn't exist until that work is done.",
+      },
+      {
+        type: "callout",
+        title: "Price the load that's actually ready",
+        body: "Send a wide photo of the shop floor and one of the back room on WhatsApp, and say whether the unit is on a street or inside a mall. We reply with a fixed price. If the strip-out comes later, send a second photo and we'll price that visit on its own.",
+      },
+      { type: "h2", text: "Before the refit contractor arrives" },
+      {
+        type: "p",
+        text: "Walk the unit and split what you see into three groups: things you will take to the next shop, things a crew can collect, and things a contractor has to disconnect or strip.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Stock, hangers, mannequins, loose signage and the contents of the back room",
+          "Freestanding shelves, tables and display units that aren't bolted to the slab or wired in",
+          "Anything on the landlord's inventory, photographed before it moves, so it isn't taken by mistake",
+        ],
+      },
+      {
+        type: "p",
+        text: "Fridges, coffee machines and any gas appliance need a technician first. We don't disconnect live gas or electrical supplies. A cold room is the same: once it's empty, isolated and safe to move, the panels can be collected. Until then, they stay.",
+      },
+      {
+        type: "p",
+        text: "Leave a clear path from the shop floor to the door, and don't stack the outgoing pile where the contractor will need to bring materials in.",
+      },
+      {
+        type: "p",
+        text: "On a street, access is the other half of the plan. In [Deira](/areas/deira), souk lanes are often pedestrian, so pieces may need carrying to the nearest point a vehicle can legally stop. Tell us that distance. In [Al Karama](/areas/al-karama), many shops sit under flats reached by stairs, and the pavement fills once neighbouring shops open. An early slot, with a photo of the stair and the stopping point, avoids a crew that can't load.",
+      },
+      { type: "h2", text: "Shelving, counters and display units" },
+      {
+        type: "p",
+        text: "Freestanding shelving comes apart, and our crews take it down, then load and remove it. Empty every shelf first. A loaded bay is heavier than it looks, and it isn't stable once the first upright is loose.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Clear the shelves completely, including the stock on the very top",
+          "Lift the shelves off, then the brackets",
+          "Undo the uprights once nothing is hanging on them",
+          "Bag the fixings and tape them to a shelf if the run will be reused",
+          "Number the bays with tape if someone else has to rebuild them",
+        ],
+      },
+      {
+        type: "p",
+        text: "Glass counters and anything with a stone top need a mention in the photos. They're heavy, they break on a stair edge, and they need an extra person. Don't slide glass across tile.",
+      },
+      {
+        type: "p",
+        text: "A unit bolted through the floor, fixed into the ceiling grid, or tied into the shop's lighting and electrics is fit-out, not furniture. Taking that out is the contractor's work. We collect what they leave behind. Pulling it down yourself is how the slab and the services get damaged, which is what a landlord inspects at handover.",
+      },
+      { type: "h2", text: "Working around mall and street access rules" },
+      {
+        type: "p",
+        text: "Malls and managed retail centres set their own rules for who can enter, which dock to use and which hours are allowed. Those rules aren't the same from one centre to the next, so ask centre management, in writing, before you promise anyone a time.",
+      },
+      {
+        type: "p",
+        text: "What they usually ask for is straightforward, even when the form isn't: the date, a vehicle description, and the names of the people coming. Send us whatever they need as soon as you have it. A dock booking can take longer than the clearance itself.",
+      },
+      {
+        type: "p",
+        text: "Around Mall of the Emirates, Friday afternoons are slow, so a weekday morning is an easier time for a truck in Al Barsha. Shops there often want the work outside trading hours. At Dubai Festival City, retail clearances usually avoid opening hours, and loading is from the podium or the service side rather than the promenade. Book the bay with the building, then send us the reference and how long it's yours.",
+      },
+      {
+        type: "p",
+        text: "We work Saturday to Thursday from 7am to 10pm, and Friday from 9am to 10pm. Book inside those hours. The price is fixed from the photos before we start, and you pay after the job. Same-day clearance is sometimes possible when a slot is free. It isn't guaranteed.",
+      },
+      {
+        type: "p",
+        text: "Keep stock, shelves and debris inside the unit until the vehicle is there. Law No. 18 of 2024 says no person may dump or discard waste in public places, so the pavement and a vacant plot are not a holding area for shop fittings.",
+      },
+      { type: "h2", text: "Fit-out debris after the strip-out" },
+      {
+        type: "p",
+        text: "Once the contractor has taken out fixed joinery, ceiling grid, flooring or old counters, what's left is construction waste. It doesn't belong in the shop's bins or in a mall corridor. Who is responsible, and where it has to go, is set out in our guide to [construction waste disposal in Dubai](/blog/renovation-waste-rules-dubai).",
+      },
+      {
+        type: "p",
+        text: "For the collection itself, [renovation debris removal](/services/construction-debris-removal) covers bagged rubble, broken tiles, old counters and similar strip-out waste. Send a new photo after the strip-out. The pile is rarely the size people expect from the empty shop they photographed a week earlier.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Stack timber, metal and bagged rubble in separate piles if the contractor hasn't already",
+          "Keep paint tins, solvents, adhesives and gas cylinders out of the pile. We can't take hazardous waste",
+          "Leave debris inside the unit, not in the service lobby",
+          "Tell us if a dock booking covers only a short window, so the crew is sized for it",
+        ],
+      },
+      {
+        type: "p",
+        text: "We sweep the floor we've cleared. Making good the walls, the floor and the ceiling is the contractor's job. A handover inspection looks for that, not for a swept slab alone.",
+      },
+      {
+        type: "p",
+        text: "If the keys go back on a fixed morning, book the debris collection for the day before. That leaves time if the dock slips or the pile is bigger than the photo.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can clearance happen overnight?" },
+      {
+        type: "p",
+        text: "No. We finish by 10pm and start at 7am, or 9am on Friday. Many malls want the work outside trading hours, which usually means early morning or the evening after closing, still inside those times. Agree that window with the centre first, then book it with us. We don't work through the night.",
+      },
+      { type: "h3", text: "Can you clear the shop while it's still trading?" },
+      {
+        type: "p",
+        text: "Only if you want that, and only with a path that keeps customers out of the way of a carry. Most shops close for the day, or for good, and the crew comes once the shutters are down. If staff will still be in the back room, say so, and mark what has to stay.",
+      },
+      { type: "h3", text: "Who clears the back room?" },
+      {
+        type: "p",
+        text: "We do, when it's in the photos. Stockrooms hold more than the shop floor: flattened boxes, broken hangers, a spare counter and last season's fittings. Include that room in the wide shot, or it won't be in the price.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
