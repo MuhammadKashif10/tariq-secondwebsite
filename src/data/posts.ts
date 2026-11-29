@@ -4593,6 +4593,262 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "where-to-dispose-batteries-in-dubai",
+    title: "Where to dispose of batteries in Dubai, swollen ones too",
+    description:
+      "Where to dispose of batteries in Dubai: Smart Sustainability Oasis drop-offs, swollen lithium cells, and why they never belong in the household bin.",
+    date: "2026-11-29",
+    readMinutes: 7,
+    tag: "Recycling",
+    relatedService: "e-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Where to dispose of batteries in Dubai depends on the cell, not on the nearest bin. Ordinary household batteries go to a Dubai Municipality Smart Sustainability Oasis, or to an approved e-waste processor. A swollen, leaking or hot battery needs extra care, and it still does not go in the household rubbish.",
+      },
+      {
+        type: "p",
+        text: "That covers the AA cells in a drawer, a dead power bank, and the pack inside a scooter or a laptop. This page is only about batteries. For TVs, cables and whole devices, use our [e-waste guide](/blog/e-waste-disposal-dubai).",
+      },
+      {
+        type: "callout",
+        title: "A swollen battery in a larger clear-out?",
+        body: "Tell us on WhatsApp before you book, and send a photo of the device. We reply with a fixed price for the items we can take. Damaged lithium batteries are a fire risk and are not part of a mixed load.",
+      },
+      { type: "h2", text: "Why batteries never go in household bins" },
+      {
+        type: "p",
+        text: "A battery thrown into general waste can be crushed in a truck or a compactor. Lithium cells are the ones that worry fire crews, because a damaged cell can heat up and ignite. Even alkaline cells don't belong with food waste and plastic bags.",
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide, issued in December 2024, treats batteries and lamps as their own stream. It says they can go to a Smart Sustainability Oasis, or the household can contact an approved e-waste processing company. It does not list the general waste bin as an option.",
+      },
+      {
+        type: "p",
+        text: "The same guide gives used batteries their own colour code for sites that sort into more than the basic bins. Don't assume your building already has that container. Many villas and towers still have only general waste, and sometimes a mixed recycling bin. If you can't see a battery slot, hold the cells and take them to an Oasis.",
+      },
+      { type: "h2", text: "Drop-off options" },
+      {
+        type: "p",
+        text: "For a household quantity, a few cells up to a small bag, the published route is a municipal drop-off. A business with crates of batteries is a different job, covered at the end of this section.",
+      },
+      { type: "h3", text: "Dubai Municipality recycling centres" },
+      {
+        type: "p",
+        text: "Smart Sustainability Oasis stations take household batteries along with other sorted recyclables. They are solar-powered kiosks, not tips, and the slots are small. A bag of loose cells fits. A scooter, a car battery or a pallet of packs does not.",
+      },
+      {
+        type: "p",
+        text: "The December 2024 guide names stations at Al Twar Centre, the Quranic Garden in Al Khawaneej, Mirdif Park and Nadd Al Hamar Park, and points to the wider network. Parks in Al Karama, Umm Suqeim and Al Barsha are on that wider list. Addresses and what else each station takes are in our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide). Check Dubai Municipality on 800900 or its channels before a special trip, because a slot can be full or a kiosk can be closed for maintenance.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tape the terminals of intact loose cells so they can't touch each other in the bag",
+          "Keep alkaline, button cells and lithium cells in separate bags if you have more than a handful",
+          "Don't include leaking or swollen cells in the same bag as ordinary ones",
+          "Bring them in a clear bag, not buried inside a box of mixed junk",
+        ],
+      },
+      { type: "h3", text: "Retail collection boxes" },
+      {
+        type: "p",
+        text: "Dubai Municipality's segregation guide does not list a standing network of shop collection boxes. Some retailers and malls put a battery tube by the entrance, and some remove it without notice. If you use one, read the label on that box. If the tube isn't there, don't leave batteries on a counter or beside a bin.",
+      },
+      {
+        type: "p",
+        text: "A shop or office with more than a household quantity should not rely on a park kiosk. Dubai Municipality's technical guideline on battery recycling is written for licensed recycling facilities and for waste generators sending batteries to them, not for a kitchen drawer. Ask an approved e-waste processor, and keep the cells out of the general waste in the meantime.",
+      },
+      { type: "h2", text: "Lithium-ion, power banks and e-scooters" },
+      {
+        type: "p",
+        text: "Most rechargeable batteries in phones, laptops, power banks, e-scooters and cordless tools are lithium-ion. They store more energy than a remote-control cell, and they are the ones that fail dramatically when crushed, pierced or left on charge after they have started to swell.",
+      },
+      {
+        type: "p",
+        text: "A power bank is a battery with a case. Treat it as a battery, not as a harmless gadget. An e-scooter pack is larger still, and it is often bolted into the deck. Don't open the pack, don't puncture it, and don't put the scooter in a household bin because the battery is awkward to remove.",
+      },
+      { type: "h3", text: "Signs a battery is swollen or damaged" },
+      {
+        type: "ul",
+        items: [
+          "The case is domed, split, or no longer sits flat in its compartment",
+          "A phone or laptop won't close, or the trackpad has lifted",
+          "You can smell something sweet or chemical, or you can see liquid or white residue",
+          "The cell is hot when it isn't being charged",
+          "It won't hold a charge, and it gets hot as soon as you plug it in",
+        ],
+      },
+      {
+        type: "p",
+        text: "Stop using it. Unplug it if you can do that without forcing the case. Don't charge it again, and don't try to flatten a swollen cell.",
+      },
+      { type: "h3", text: "Safe temporary storage" },
+      {
+        type: "p",
+        text: "You may need to keep a damaged cell for a day or two while you ask where it can go. Put it on a hard surface, away from curtains, paper, sofas and direct sun. A hot parked car is a bad place for it. Keep it away from anything you wouldn't want near a small fire, including the charger it came with.",
+      },
+      {
+        type: "p",
+        text: "Tape is for the terminals of intact loose batteries, so they don't short in a bag. Don't tape over a leak, and don't wrap a swollen pack so tightly that the case is squeezed. Call Dubai Municipality on 800900 before you travel, and ask whether that particular cell can go in an Oasis slot. A public compartment is set up for ordinary household batteries. A leaking or swollen one may be refused, and you don't want to be standing in a park with it.",
+      },
+      { type: "h2", text: "Batteries inside devices you are throwing out" },
+      {
+        type: "p",
+        text: "If a cover slides or unscrews without tools, take the cells out. Remotes, toys, clocks and some cameras are like this. Bag the cells for the Oasis, and the empty device can go with other small electronics.",
+      },
+      {
+        type: "p",
+        text: "Phones, laptops and tablets usually have a built-in battery. Don't pry a swollen one out of a laptop. Leave the case closed, don't plug it in to wipe the drive, and say so when you arrange collection. How to wipe a machine that still turns on is in our guide to [laptop recycling in Dubai](/blog/wipe-laptop-before-recycling-dubai).",
+      },
+      {
+        type: "p",
+        text: "A working phone or laptop can be sold or passed on after it's reset. A device with a swollen battery should not be. Nobody should inherit that fire risk.",
+      },
+      {
+        type: "p",
+        text: "When the electronics are too many to carry, or they're part of a flat clear-out, our [e-waste collection](/services/e-waste-removal) crew can take the devices from the room. Take ordinary loose batteries out first and drop those off yourself. Tell us about any pack that is swollen or leaking so it isn't loaded with the rest.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will a junk removal crew take batteries?" },
+      {
+        type: "p",
+        text: "Not as a bag of cells mixed in with the furniture. Household batteries belong at a drop-off. We also can't take hazardous waste, and a swollen or leaking lithium battery is a fire risk, so it stays out of the truck. We can still collect the other items. Remove the loose cells you can reach safely, and mention any device whose battery won't come out.",
+      },
+      { type: "h3", text: "Can I store batteries until I have a full bag?" },
+      {
+        type: "p",
+        text: "Intact ones, yes, for a short while. Keep them dry, tape the terminals, and don't leave them on a balcony in the sun or in a drawer with keys and coins. Damaged or swollen cells shouldn't wait. Ask 800900, and move them on.",
+      },
+      { type: "h3", text: "What about car batteries?" },
+      {
+        type: "p",
+        text: "A car battery is heavy, full of acid, and not a household dry cell. Don't put it in an Oasis slot meant for AA batteries, and don't leave it beside a community bin. Ask the garage that sold the replacement, or Dubai Municipality on 800900, where a lead-acid battery should go.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), batteries and lamps",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+      {
+        label: "Dubai Municipality: Technical Guidelines on Battery Recycling (version 1.0, 22 August 2024)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/5-Battery-Recyling.pdf",
+      },
+    ],
+  },
+  {
+    slug: "what-does-junk-removal-include",
+    title: "What does junk removal include? From lifting to sweep-up",
+    description:
+      "What does junk removal include? Lifting, dismantling, loading and a sweep-up, plus what crews won't take and whether you need to be home.",
+    date: "2026-11-29",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "What does junk removal include? On the day, the crew lifts the items from the room they're in, takes apart anything that won't fit through the door, loads the truck and sweeps the space they've cleared. You don't have to drag it to the kerb first.",
+      },
+      {
+        type: "p",
+        text: "The visit starts earlier than the doorbell. The price is agreed from photos before anyone sets out, and it covers that carrying, dismantling, loading and sweep-up. Here's the sequence, what stays behind, and what we need from you.",
+      },
+      {
+        type: "callout",
+        title: "See the load before you book",
+        body: "Send photos of everything that's going on WhatsApp, with your area, floor and lift. We reply with a fixed price. Nothing is booked until you agree it.",
+      },
+      { type: "h2", text: "Step by step: from photo to sweep-up" },
+      {
+        type: "p",
+        text: "The photos are the job description. What to include in them, including the route out and the place the truck can stop, is in our guide to [a junk removal quote from one photo](/blog/junk-removal-quote-from-photo). Once the price is agreed, the day itself runs like this.",
+      },
+      {
+        type: "ol",
+        items: [
+          "You clear a path and empty drawers, cupboards and bags that are going. Full drawers are heavier, and it's easy to lose something you meant to keep",
+          "If the building wants a service lift or a permit, you book it and tell us the slot. We can supply crew and vehicle details when reception asks",
+          "The crew arrives in the agreed window. You, or someone you've authorised, shows what goes and what stays",
+          "They dismantle beds, flat-pack units and freestanding shelving that won't leave in one piece, then carry everything from the room, including upper floors",
+          "They load the truck. If something on site wasn't in the photos, they stop and agree any change to the price before it goes on",
+          "They sweep the area they've cleared and send completion photos. You pay after the job",
+        ],
+      },
+      {
+        type: "p",
+        text: "Same-day collection is sometimes possible when a slot is free. It isn't guaranteed. If a handover or a delivery depends on the room being empty, book ahead.",
+      },
+      { type: "h2", text: "What crews take and what they don't" },
+      {
+        type: "p",
+        text: "A normal visit is a mixed household or light commercial load: furniture, bags and boxes, appliances that are already disconnected, rugs, shelving that stands on its own, and the odd things that collect in a storeroom. That mixed load is what [junk collection](/services/junk-removal) is for.",
+      },
+      {
+        type: "p",
+        text: "We don't take hazardous waste. That means chemicals, paint in bulk, gas cylinders, asbestos, fuel and medical waste. Don't hide those in a bag to get them out of the flat. Say what they are, and we'll tell you they have to go another way. Our [questions page](/faq) keeps the short version of that limit.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Loose household batteries: take them to a municipal drop-off rather than mixing them into the load",
+          "A swollen or leaking lithium battery: leave it out of the truck and tell us, because it's a fire risk",
+          "Anything still connected to gas, water or electrics: a technician disconnects it first. We collect it once it's safe to move",
+          "Built-in kitchens, fitted wardrobes and shop fit-out fixed to the slab: a contractor strips those. We take the pieces afterwards",
+          "Items that belong to the landlord: check the inventory before they go on the list",
+        ],
+      },
+      {
+        type: "p",
+        text: "One item is a normal job, not a favour. A single sofa, mattress or appliance is often all there is. Show it clearly, and the price is for that piece.",
+      },
+      { type: "h2", text: "Do you need to be home?" },
+      {
+        type: "p",
+        text: "You need someone who can open the door, walk the crew through what goes, and stay until the price still matches the room. That person doesn't have to be you.",
+      },
+      {
+        type: "p",
+        text: "In a tower, security often wants a resident, a tenant or a named representative on the list. An agent, a family member or building staff can do it if you've agreed the load with us already and they've been told what must stay. We send completion photos when the space is clear, so you can see the result if you're elsewhere. We don't promise a paper receipt.",
+      },
+      {
+        type: "p",
+        text: "If nobody can be there, don't assume the concierge will let a crew in on a WhatsApp message alone. Sort access before the day, including any ID the building wants, or the slot is wasted.",
+      },
+      { type: "h2", text: "What happens to your items" },
+      {
+        type: "p",
+        text: "After the truck leaves, usable pieces are set aside for reuse where their condition allows it. Material that can be recycled is separated when the load makes that practical. The rest is taken for disposal. Loads are not dumped on open ground or beside a community bin.",
+      },
+      {
+        type: "p",
+        text: "We can't give you a percentage, or name a single yard that every item reaches. A stained sofa and a solid wood table don't have the same next step. If a particular piece matters, say so before collection and we'll tell you honestly whether it can be reused.",
+      },
+      {
+        type: "p",
+        text: "Broken, wet or infested items aren't passed on. That's a condition of reuse, not a slogan.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I add items on the day?" },
+      {
+        type: "p",
+        text: "Yes, if you point them out before they're loaded and there's room on the truck. The crew agrees any change to the price with you first. If the extra won't fit, it stays for another visit rather than being squeezed on.",
+      },
+      { type: "h3", text: "Do I need to dismantle furniture myself?" },
+      {
+        type: "p",
+        text: "No. Taking apart beds, flat-pack units and freestanding shelves is part of the visit. Tell us if something is screwed to the wall. A built-in wardrobe or a fitted kitchen is a carpenter's or contractor's job first.",
+      },
+      { type: "h3", text: "Is there a minimum amount?" },
+      {
+        type: "p",
+        text: "No. We collect a single item or a full load. The photo sets the price for what you actually have, and quotes are free. You pay after the work, not for the visit itself.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
