@@ -85,7 +85,7 @@ Two guides a day. Dates follow the PDF and can be shifted as a block. Each guide
 | 15 | Mon 30 Nov | #30 | Palm fronds in Dubai: how to bundle and dispose of them | palm fronds dubai | `/services/garden-waste-removal` | Medium | – |
 | 16 | Tue 01 Dec | #31 | Bed frame disposal in Dubai: dismantle, prepare, collect | bed frame disposal dubai | `/services/furniture-removal` | Medium | – |
 | 16 | Tue 01 Dec | #32 | Shop clearance in Dubai before a refit or handover | shop clearance dubai | `/services/junk-removal` | Medium | – |
-| 17 | Wed 02 Dec | #33 | Where to dispose of batteries in Dubai, swollen ones too | where to dispose batteries in dubai | `/services/e-waste-removal` | Medium | Verify: battery drop-off points |
+| 17 | Wed 02 Dec | #33 | Where to dispose of batteries in Dubai, swollen ones too | where to dispose batteries in dubai | `/services/e-waste-removal` | Medium | Verified: DM Waste Segregation Guide (Dec 2024) sends batteries and lamps to a Smart Sustainability Oasis or an approved e-waste processor. Retail collection boxes not confirmed |
 | 17 | Wed 02 Dec | #34 | What does junk removal include? From lifting to sweep-up | what does junk removal include | `/services/junk-removal` | Medium | – |
 | 18 | Thu 03 Dec | #35 | Furniture removal without a lift in Dubai walk-ups | furniture removal without lift dubai | `/services/furniture-removal` | Medium | – |
 | 18 | Thu 03 Dec | #36 | Landlord property clearance between tenants in Dubai | landlord property clearance dubai | `/services/move-out-clearance` | Medium | – |
