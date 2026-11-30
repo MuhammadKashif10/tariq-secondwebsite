@@ -88,7 +88,7 @@ Two guides a day. Dates follow the PDF and can be shifted as a block. Each guide
 | 17 | Wed 02 Dec | #33 | Where to dispose of batteries in Dubai, swollen ones too | where to dispose batteries in dubai | `/services/e-waste-removal` | Medium | Verified: DM Waste Segregation Guide (Dec 2024) sends batteries and lamps to a Smart Sustainability Oasis or an approved e-waste processor. Retail collection boxes not confirmed |
 | 17 | Wed 02 Dec | #34 | What does junk removal include? From lifting to sweep-up | what does junk removal include | `/services/junk-removal` | Medium | – |
 | 18 | Thu 03 Dec | #35 | Furniture removal without a lift in Dubai walk-ups | furniture removal without lift dubai | `/services/furniture-removal` | Medium | – |
-| 18 | Thu 03 Dec | #36 | Landlord property clearance between tenants in Dubai | landlord property clearance dubai | `/services/move-out-clearance` | Medium | – |
+| 18 | Thu 03 Dec | #36 | Landlord property clearance between tenants in Dubai | landlord property clearance dubai | `/services/move-out-clearance` | Medium | Verified: Law No. 26 of 2007 (Arts 21 and 34). No fixed number of days for disposing of left belongings |
 | 19 | Fri 04 Dec | #37 | Cardboard box disposal in Dubai after a move | cardboard box disposal dubai | `/services/junk-removal` | Medium | Verify: cardboard recycling points |
 | 19 | Fri 04 Dec | #38 | How to bag rubble and tiles for collection in Dubai | how to bag rubble for collection dubai | `/services/construction-debris-removal` | Medium | – |
 | 20 | Sat 05 Dec | #39 | AC disposal in Dubai: after the technician removes it | ac disposal dubai | `/services/appliance-removal` | Medium | Verify: refrigerant recovery rules |
