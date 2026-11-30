@@ -4849,6 +4849,276 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "heavy-furniture-removal-without-lift-dubai",
+    title: "Furniture removal without a lift in Dubai walk-ups",
+    description:
+      "Furniture removal without a lift in Dubai: how stairs, narrow landings and street parking change a walk-up job, and what to send before the crew quotes.",
+    date: "2026-11-30",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Furniture removal without a lift in Dubai means the crew carries the pieces down the stairs, usually after taking them apart in the room. The floor, the width of the landings and where the truck can stop matter more than they do in a tower with a goods lift.",
+      },
+      {
+        type: "p",
+        text: "Walk-ups and small lifts are normal in older parts of the city, including Al Satwa, Al Karama, Deira and Bur Dubai. This guide is about that carry. It isn't about booking a service lift, which is a different problem.",
+      },
+      {
+        type: "callout",
+        title: "Quote it from the stairs, not just the sofa",
+        body: "Send a photo of the furniture and one of the stair, including the tightest turn, plus the floor number, on WhatsApp. We reply with a fixed price before anyone climbs.",
+      },
+      { type: "h2", text: "Why stairs change the job" },
+      {
+        type: "p",
+        text: "A sofa that rolls out of a goods lift has to be walked, turned and rested on a staircase. Each landing is a second move. Heat, narrow steps and a neighbour coming the other way all slow it down.",
+      },
+      { type: "h3", text: "Crew size and time" },
+      {
+        type: "p",
+        text: "A mattress from the first floor and a marble-top table from the fourth are not the same job. Tell us the floor when you ask. We send enough people to carry it safely, and the time on the stairs is part of the visit, not an extra surprise after we've arrived.",
+      },
+      {
+        type: "p",
+        text: "Our crews carry from any floor. Same-day collection is sometimes possible when a slot is free. It isn't guaranteed, so book ahead if a new tenant or a delivery is waiting on an empty room.",
+      },
+      { type: "h3", text: "Narrow stairwells and turns" },
+      {
+        type: "p",
+        text: "The piece often fits the bedroom and fails on the half-landing. Older blocks in [Al Satwa](/areas/al-satwa) and [Al Karama](/areas/al-karama) have tight turns, and some Bur Dubai buildings have spiral stairs or a mezzanine. A long wardrobe side, a sofa with the arms still on, or a table top that won't tilt is what gets stuck.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Measure the narrowest landing, not only the stair width",
+          "Note a low ceiling, a railing that sticks out, or a door that won't stay open",
+          "Say if the only route is an external steel stair, and who holds the key",
+          "Photograph the turn, because a description of \"a normal stair\" rarely is",
+        ],
+      },
+      { type: "h2", text: "What to tell the crew when you ask for a quote" },
+      {
+        type: "p",
+        text: "The photos of the furniture show the weight and the shape. The stair photos show whether that shape can leave. Send both, or the price is a guess.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The floor, and whether any lift exists but is too small to use",
+          "What each large piece is made of: solid wood, glass, marble or flat-pack",
+          "Whether it is freestanding or fixed to the wall",
+          "Where a vehicle can pause without blocking the lane",
+          "A pin, because older streets often share similar building names",
+        ],
+      },
+      {
+        type: "p",
+        text: "In Deira, souk lanes can be pedestrian, so the carry may continue past the building door to the nearest place a truck can legally stop. Say how far that is. In Bur Dubai, an older lift may be too small for an assembled wardrobe, so plan on the stairs even if a lift cab is there.",
+      },
+      { type: "h2", text: "Dismantling to make pieces carryable" },
+      {
+        type: "p",
+        text: "Most pieces that won't turn a landing will, once they're in parts. Taking them apart is part of [furniture removal](/services/furniture-removal). You don't have to do it before we arrive, though an empty wardrobe and a clear stair help.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sofa legs and loose arms come off, and an L-shape usually splits into sections",
+          "Bed frames come apart into rails, slats and a headboard. A divan is often two heavy halves",
+          "A freestanding wardrobe comes down into panels. A built-in one is fixed to the room, and a carpenter takes that out first",
+          "Glass and marble need an extra person and shouldn't be slid on tile",
+          "Keep the fixings in a bag if anyone might reuse the piece",
+        ],
+      },
+      {
+        type: "p",
+        text: "Don't kick flat-pack joints apart. Particle board splits into sharp edges, and the panels become harder to hold on a stair.",
+      },
+      { type: "h2", text: "Street parking and loading in older neighbourhoods" },
+      {
+        type: "p",
+        text: "The stair is only half the exit. The truck still has to stand somewhere legal, close enough that the crew isn't carrying a sofa the length of the block.",
+      },
+      {
+        type: "p",
+        text: "In Al Satwa, parking is tight and early mornings are the calm window, before the lane fills. A bay kept free for the truck is worth more than a hopeful arrival at noon. In Al Karama, inner roads are narrow and the pavement gets busy once the shops open, so a weekday morning and a photo of the stopping point keep the load off the road.",
+      },
+      {
+        type: "p",
+        text: "Don't leave pieces on the pavement or in the stair while you wait for the truck. The stair is a fire route, and furniture left outside is not a collection point. We load when the vehicle is there, and we sweep the space we've cleared.",
+      },
+      { type: "h2", text: "Safety: why DIY carrying goes wrong" },
+      {
+        type: "p",
+        text: "A wardrobe or a sofa is an awkward weight on a slope. One person on the lower step takes most of it if the other slips, and a tight turn hides the next step.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Two people is the minimum for anything long. A third is sensible above the second floor",
+          "Don't carry what you can't see past. If the landing is blind, stop and reset",
+          "Don't lower furniture from a balcony or a window",
+          "Clear shoes, plants and bicycles off the steps before anyone starts",
+          "Tell neighbours if the stair is the only way out, so nobody is trapped behind a sofa",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a piece still won't turn after it's in parts, we stop and agree what to do. Cutting something down is a last resort, and only if you've said yes. We don't force it through a railing.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Does no lift mean a higher price?" },
+      {
+        type: "p",
+        text: "It can change the quote, because the floor and the stairs change how many people and how long the carry takes. It isn't a fixed surcharge we publish. The price is agreed from your photos and the floor number before work starts, and you pay after the job. What goes into a quote is on our [pricing page](/pricing).",
+      },
+      { type: "h3", text: "Will you carry a single item down four floors?" },
+      {
+        type: "p",
+        text: "Yes. One sofa, mattress or appliance is a normal job. Say the floor so we send enough people the first time.",
+      },
+      { type: "h3", text: "The building has a lift, but it's tiny. Does that count?" },
+      {
+        type: "p",
+        text: "If the piece won't fit the cab, we use the stairs. Tell us the lift door size if you know it, and send the stair photo anyway. A lift that's out of service on the day is the same situation, so it's worth saying so before we set out.",
+      },
+    ],
+  },
+  {
+    slug: "landlord-property-clearance-dubai",
+    title: "Landlord property clearance between tenants in Dubai",
+    description:
+      "Landlord property clearance in Dubai between tenants: the turnaround, the inventory, belongings left behind, and mattresses to swap before the next let.",
+    date: "2026-11-30",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "move-out-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "A landlord property clearance in Dubai is the clear-out between one long-let tenant leaving and the next moving in. Walk the unit against the inventory first, and don't throw a tenant's belongings away until you know they have given them up.",
+      },
+      {
+        type: "p",
+        text: "This is the ordinary handover, not a holiday-let refresh and not a guide to managing a property from overseas. It's general information, not legal advice. If you're already in a dispute, the Rental Disputes Centre is the place that decides it.",
+      },
+      {
+        type: "callout",
+        title: "Price the flat that's actually empty",
+        body: "Send a wide photo of each room that's being cleared, plus the floor and whether there are stairs, on WhatsApp. We reply with a fixed price. You pay after the job, and we send completion photos.",
+      },
+      { type: "h2", text: "The turnaround window and why it matters" },
+      {
+        type: "p",
+        text: "The useful gap is the time between the old keys coming back and the new tenant's move-in. Cleaning, painting and a snagging visit all need an empty flat. Furniture still in the bedroom blocks every one of them.",
+      },
+      {
+        type: "p",
+        text: "Book the clearance for the day the keys are returned, or the morning after, and keep it before the cleaner. If the dates overlap, say so. A crew can't clear a room the new tenant is unpacking into.",
+      },
+      {
+        type: "p",
+        text: "In [International City](/areas/international-city), low-rise clusters turn over often, and many buildings have stairs rather than a large lift, so the floor and the cluster name belong in the first message. In [Arjan](/areas/arjan), a typical let is a mid-rise apartment, and the previous tenant's first-flat furniture is often what we collect. Muhaisnah and Al Nahda see the same pattern: a landlord with several units, and a mattress or a bed frame left when a contract ends.",
+      },
+      { type: "h2", text: "Inventory check: what belongs to the unit" },
+      {
+        type: "p",
+        text: "The check-in inventory is the list the next tenant will be held to. Before anything leaves, walk it with the keys in your hand.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Tick every item you are supposed to provide, and note what's missing or damaged",
+          "Separate what the tenant added: a second fridge, a desk, extra shelving, their own curtains",
+          "Leave built-in wardrobes and the fitted kitchen unless you have agreed a strip-out with a contractor",
+          "Photograph each room before the crew starts, so you can show what was there",
+        ],
+      },
+      {
+        type: "p",
+        text: "A furnished unit should match that list when the new tenant collects the keys. An unfurnished one should be empty apart from the fittings that were there at the start. If you replaced a broken landlord appliance with another, keep the note that says so, or the next inventory will be wrong.",
+      },
+      { type: "h2", text: "Belongings a tenant left behind" },
+      {
+        type: "p",
+        text: "Law No. 26 of 2007, Article 21, says the tenant must hand the property back in the condition they received it, apart from ordinary wear and tear or damage outside their control. If you disagree about that condition, the same article says the dispute goes to the Tribunal. It does not give a landlord a number of days after which leftover furniture becomes rubbish.",
+      },
+      {
+        type: "p",
+        text: "On a normal end of lease, when the keys are back and the tenant has gone, ask them in writing what they are leaving. A short reply that they don't want the listed items is enough to clear those items. Bags of rubbish, a broken chair and a mattress they already told you to take are the usual case.",
+      },
+      {
+        type: "p",
+        text: "Stop if they don't answer and the items look valuable, if they say something is missing, or if the lease has not actually ended. Article 34 says a landlord must not cut off services or disturb the tenant's use of the property. Awards about vacating the property are carried out through the Tribunal, under the procedures that apply to those awards, not by changing the locks and emptying the flat yourself.",
+      },
+      {
+        type: "callout",
+        title: "Not a disposal deadline",
+        body: "Don't rely on a fixed number of days. The sections of Law No. 26 of 2007 that cover handover and vacating don't state one. If you're unsure, take advice before anything is removed.",
+      },
+      {
+        type: "p",
+        text: "When the items are clearly unwanted and you're ready for them to go, our [move-out clearance](/services/move-out-clearance) crew collects them from the rooms, including upper floors and buildings with only stairs. We don't remove belongings while a tenant is disputing them.",
+      },
+      { type: "h2", text: "Replacing mattresses and worn furniture" },
+      {
+        type: "p",
+        text: "A furnished let often needs one or two pieces swapped, not a full strip. Sagging or stained mattresses are the usual ones, then a sofa the last tenant sat through a summer, then a wardrobe door that no longer shuts.",
+      },
+      {
+        type: "p",
+        text: "Collect the old piece before the new one is delivered, or the bedroom holds both. [Mattress removal](/services/mattress-removal) can take the old mattress from the room, and the bed frame can go in the same visit if that's worn out too. Say if the building has no lift.",
+      },
+      {
+        type: "p",
+        text: "Don't pass a mattress with bed bugs to the next tenant, and don't ask us to. Tell us before the day if you suspect an infestation. Infested pieces aren't reused. We can still talk about the rest of the flat.",
+      },
+      { type: "h2", text: "Recurring clearances for portfolios" },
+      {
+        type: "p",
+        text: "If you look after more than one unit, send a separate set of photos for each, with the building name, the unit number and the date the keys come back. One mixed message for three flats is how a price gets attached to the wrong door.",
+      },
+      {
+        type: "ul",
+        items: [
+          "In International City, name the cluster. Block numbers repeat",
+          "In Arjan, name the building and say if the lift is small",
+          "In Muhaisnah, say whether it's a villa street or an accommodation block, because the truck and the permission are different",
+          "In Al Nahda, older walk-ups need the floor. Shared flats need a list of which items are actually leaving",
+        ],
+      },
+      {
+        type: "p",
+        text: "Units on the same morning can sometimes share a route. Each one is still priced from its own photos. Same-day isn't guaranteed. Completion photos are sent after each clear-out, which is the record most landlords keep for the next check-in.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can a clearance happen with a key handover only?" },
+      {
+        type: "p",
+        text: "Yes, if someone can open the door and has been told what goes and what stays. That can be you, your agent or the building manager. You don't have to be in the room. We send completion photos when it's done. If security wants names or ID before they let a crew in, send those ahead, or the keys alone won't get anyone upstairs.",
+      },
+      { type: "h3", text: "Can you clear two flats on the same day?" },
+      {
+        type: "p",
+        text: "Ask, and send both sets of photos. If the buildings are close and a slot is free, we can often do them in one run. Each flat keeps its own price. It isn't something we promise for a date you haven't booked.",
+      },
+      { type: "h3", text: "The tenant is still inside. Can you come anyway?" },
+      {
+        type: "p",
+        text: "No. We clear a unit we're given access to, of items the person in charge has said can go. We don't remove someone's belongings while they are there and objecting, and we don't change locks.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Legislation Portal: Law No. 26 of 2007 Regulating the Relationship between Landlords and Tenants (Articles 21 and 34, and execution of vacating awards)",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007.pdf",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
