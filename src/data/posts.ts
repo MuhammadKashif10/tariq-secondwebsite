@@ -5119,6 +5119,267 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "moving-boxes-packing-waste-dubai",
+    title: "Cardboard box disposal in Dubai after a move",
+    description:
+      "Cardboard box disposal in Dubai after a move: reuse boxes, flatten the rest for recycling, and collect wrap and foam that will not fit.",
+    date: "2026-12-02",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Cardboard box disposal in Dubai after a move is a flattening job first, and a collection only for what will not fit a recycling slot or the building's bins. A new flat can hold more empty boxes than the bin room was built for, especially when the furniture arrived flat-packed.",
+      },
+      {
+        type: "p",
+        text: "Break the pile into three: boxes someone else can use, clean cardboard for a recycling drop-off, and the plastic, foam and pallets that are not cardboard. This is the unpacking week, not the day you leave.",
+      },
+      {
+        type: "callout",
+        title: "A balcony full of boxes?",
+        body: "Send one wide photo on WhatsApp, with your building and floor. We reply with a fixed price, carry the pile from the flat, and you pay after the job.",
+      },
+      { type: "h2", text: "Reuse first: who wants your boxes" },
+      {
+        type: "p",
+        text: "A sturdy box is worth more to the next person moving than it is as recycling. Offer clean, dry cartons in your building before you flatten them. New towers fill with people unpacking and packing in the same month.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Keep a few of the strongest boxes if you expect another move. Store them inside the flat, not in the corridor",
+          "Pass on boxes with lids and no oil stains. A crushed or damp carton is not a gift",
+          "Take your name, unit number and any old labels off before you hand them over",
+          "Don't leave a stack by the lift as a free-for-all. It blocks the landing, and anything still there at night is your problem",
+        ],
+      },
+      {
+        type: "p",
+        text: "If nobody collects them within a day or two, stop waiting. Boxes left in a hallway are a fire-route issue, and they get wet or filthy fast.",
+      },
+      { type: "h2", text: "Recycling cardboard in Dubai" },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide, December 2024, treats corrugated cardboard and paperboard boxes as recyclable. Take-away containers, plastic-coated cartons and anything oily or food-soiled are not. Empty the box, pull off tape if it peels easily, and flatten it.",
+      },
+      {
+        type: "p",
+        text: "Flattened cardboard takes a fraction of the space of a made-up box. In [Dubai Creek Harbour](/areas/dubai-creek-harbour), a move-in can fill a balcony with flat-pack cartons. Flattening them before a collection fits more into one trip. The same applies in [Dubai South](/areas/dubai-south) and in JVC, where new homes often arrive with polystyrene and cartons together.",
+      },
+      { type: "h3", text: "Municipality recycling centres" },
+      {
+        type: "p",
+        text: "Smart Sustainability Oasis stations take paper and flattened cardboard, along with other sorted household recyclables. The slots are small. A boot-load of flat sheets can work. A room of unbroken boxes will not go through the slot, and leaving the surplus beside the kiosk is dumping.",
+      },
+      {
+        type: "p",
+        text: "Where those stations are, and what else they accept, is in our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide). Most of them sit in parks and community centres, not in the newest towers, so Creek Harbour, Dubai South and JVC residents usually drive. Check Dubai Municipality on 800900 before a special trip, in case a slot is full.",
+      },
+      { type: "h2", text: "Plastic wrap, foam and pallets" },
+      {
+        type: "p",
+        text: "The segregation guide lists bubble wrap, packing foam and expanded polystyrene as plastics that are not recycled with ordinary household packaging. Don't hide them inside a cardboard bundle and call it recycling. They clog the cardboard and they don't belong in the paper slot.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Bag bubble wrap and foam separately from cardboard, and keep the bags closed so pieces don't blow off a balcony",
+          "Break large foam inserts so they stack. They look light and fill a truck faster than boxes do",
+          "A wooden pallet or a stack of them is not a cardboard drop-off. Small clean wood may fit a station slot. A pile of pallets will not",
+          "Stretch film from a furniture delivery goes with the plastic, not with the boxes",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the foam is taller than the cartons, say so in the photos. Volume, not weight, is what sets that part of the job.",
+      },
+      { type: "h2", text: "Building bin-room rules for large volumes" },
+      {
+        type: "p",
+        text: "A few flattened boxes in a building's recycling bin, where one exists, is normal household waste. The cartons from an entire move are not. Bin rooms and chutes are sized for daily rubbish, and a wall of boxes blocks the door and the chute.",
+      },
+      {
+        type: "p",
+        text: "Rules differ by building. Ask management before you use the bin room as storage. Many towers, including new ones around the creek, want packaging kept inside the apartment until it leaves, and they want the goods lift booked if you are moving a large load. Don't stack boxes in the corridor, even overnight.",
+      },
+      {
+        type: "p",
+        text: "Don't leave them beside the community bins or on a vacant plot. That is not a collection point. Law No. 18 of 2024 prohibits disposing of waste in public places.",
+      },
+      { type: "h2", text: "When a pickup is easier" },
+      {
+        type: "p",
+        text: "Book a crew when you have no car, the Oasis slot won't take the volume, or the pile includes foam, wrap and boxes together. Our [junk collection](/services/junk-removal) carries it from the room. You don't have to flatten every box first, though flat cardboard is quicker to load and easier to price.",
+      },
+      {
+        type: "ul",
+        items: [
+          "One photo of the whole pile, plus a close-up if foam or pallets are mixed in",
+          "The floor, and whether a goods lift is booked or the route is stairs",
+          "Whether the boxes are only cardboard, or still full of wrap and foam",
+          "The day the pile has to be gone, if a viewing or a handover is fixed",
+        ],
+      },
+      {
+        type: "p",
+        text: "The price is fixed from those photos before we start. Same-day collection is sometimes possible when a slot is free. It isn't guaranteed. Quotes are free, and you pay after the work.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I leave flattened boxes in the bin room?" },
+      {
+        type: "p",
+        text: "Only if your building allows it, and only in a quantity that fits the bin. A move's worth of cartons does not. Keep them in the apartment until they are reused, dropped at a recycling station, or collected. Don't block the chute, the door or the stairs.",
+      },
+      { type: "h3", text: "Do I have to remove the tape?" },
+      {
+        type: "p",
+        text: "Peel off what comes away easily, and any plastic windows or foam glued inside. A little tape left on a flattened box is less of a problem than food, grease or a plastic liner. If the box is soaked or stained with food, it isn't recycling. It goes with general waste or with the collection.",
+      },
+      { type: "h3", text: "Can the boxes go out with the old furniture?" },
+      {
+        type: "p",
+        text: "Yes. If a sofa or a bed is already being collected, add the packaging to the same photos and it can leave in the same visit. Say so before the price is agreed, not after the truck is full.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), cardboard and non-recyclable plastics",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+      {
+        label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+      },
+    ],
+  },
+  {
+    slug: "how-to-bag-rubble-for-collection",
+    title: "How to bag rubble and tiles for collection in Dubai",
+    description:
+      "How to bag rubble for collection in Dubai: which sacks to use, how full to fill them, and how to keep tiles, dust and wood out of the lift.",
+    date: "2026-12-02",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "How to bag rubble for collection in Dubai comes down to the sack, the weight and where the bags wait. Use strong sacks, fill each one so one person can lift it, and keep the bags inside the flat until the crew is at the door.",
+      },
+      {
+        type: "p",
+        text: "This is the practical job after a small renovation: broken tiles, plaster, brick and offcuts. The rules on who must take construction waste to a proper site, and why it cannot go in the building bins, are in our guide to [construction waste disposal in Dubai](/blog/renovation-waste-rules-dubai). We don't supply skips. When a skip is the better tool, that comparison is separate.",
+      },
+      {
+        type: "callout",
+        title: "Show the bags, not a guess",
+        body: "Send a photo of the pile or the stacked bags on WhatsApp, with the floor and whether a goods lift is booked. We reply with a fixed price. If the rubble is still loose, say so and we can include bagging in that price.",
+      },
+      { type: "h2", text: "Why buildings insist on bagged debris" },
+      {
+        type: "p",
+        text: "Loose tiles and dust don't stay on a trolley. They grind into lift floors, mark corridor walls and get walked through the lobby. Most towers in Business Bay, Dubai Marina and Al Barsha want debris in bags before it leaves the apartment, and many will stop a crew that arrives to shovel a loose pile through a passenger lift.",
+      },
+      {
+        type: "p",
+        text: "Bags also make the volume obvious. A photo of twenty sacks is a price. A photo of a dusty room is a guess. Bagging before the day, or agreeing that we bag on site, is what keeps the quote from changing when we see the floor.",
+      },
+      { type: "h2", text: "Bag type, fill weight and stacking" },
+      {
+        type: "p",
+        text: "Use strong woven sacks. Thin black bin liners split on the first stair, and the tiles end up in the lift anyway. If the only bags you have are light, double them.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Put a board or a sheet down if the floor you care about is staying",
+          "Fill each sack so one person can lift it by the neck. If you have to drag it, it is too heavy",
+          "Stop before the bag is stretched tight. A full-to-the-brim sack of tiles bursts at the seam",
+          "Tie or tape the neck closed. An open bag spills when it tilts in the lift",
+          "Stack them inside the apartment, no higher than you can see over, and not against a door you still need",
+        ],
+      },
+      {
+        type: "p",
+        text: "There is no single weight that suits every sack. The test is whether the bag survives a carry, and whether the person on the lower step can still take the stairs. Broken tiles are heavier than plaster in a bag that looks the same size.",
+      },
+      {
+        type: "p",
+        text: "Keep the stack off the corridor. A bag parked outside the flat is a trip hazard and, in many buildings, a reason for security to complain before the truck arrives.",
+      },
+      { type: "h2", text: "Protecting lifts and corridors" },
+      {
+        type: "p",
+        text: "Ask the building what it wants before the collection day. Some towers book a goods lift and supply covers. Others expect the crew to protect the walls and to finish inside a set window. Send us that answer with the photos.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Book the service lift if the building requires it, and tell us the slot",
+          "Don't wedge a lift door open with a rubble bag",
+          "Sweep the lift and the landing after the last bag, not only the room you cleared",
+          "Don't stage bags in the lobby or the car park while you wait for the truck",
+          "If the only route is the passenger lift, say so. The crew size and the timing both change",
+        ],
+      },
+      {
+        type: "p",
+        text: "A villa is simpler. Bags, or a contained pile on the driveway, can be loaded from the gate. Still keep rubble off the street. In a tower there is nowhere else for it to go except back inside until the vehicle is there.",
+      },
+      { type: "h2", text: "Separating tiles, gypsum, wood and metal" },
+      {
+        type: "p",
+        text: "Dubai Municipality's Circular No. 12-10-1 of 2023 asks contractors to separate construction waste before it is transported, for example concrete, wood, tiles and metal. You don't need a perfect sort for a small flat, but mixed bags are slower and dustier.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tiles and masonry in one set of sacks. They are the heavy ones",
+          "Gypsum board in its own bags. It crumbles and coats everything if it shares a sack with rubble",
+          "Wood offcuts, door frames and skirting stacked or tied, not thrown on top of tile dust",
+          "Metal, such as studs and frames, kept together so it isn't buried",
+          "Paint tins, solvents and adhesives kept out entirely. We can't take those in a debris load",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you suspect asbestos in an older ceiling or floor, stop and speak to a specialist. It is not ordinary rubble, and it cannot travel in these bags.",
+      },
+      {
+        type: "p",
+        text: "Our [renovation debris removal](/services/construction-debris-removal) collects bagged rubble, tiles, gypsum, old cabinets and similar offcuts from homes and small offices. Heavy demolition and a site full of loose rubble are a different job. We don't place skips. The choice between a skip and a hand-loaded truck is in our [skip and truck comparison](/blog/skip-hire-vs-junk-removal-dubai).",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take loose rubble?" },
+      {
+        type: "p",
+        text: "In a tower, bag it before we arrive. Loose rubble spills, and most buildings will not let it through the lift. On a villa driveway, show the loose pile in the photos. We can quote to bag it on site and then load it. A large loose volume, with no space to bag it, is when a skip from a company that supplies one is the better fit.",
+      },
+      { type: "h3", text: "How many bags fit a visit?" },
+      {
+        type: "p",
+        text: "As many as the photos show and the truck can take. Count them, or send a wide shot of the stack, rather than guessing \"about ten\". If you add bags on the day, we agree any change to the price before they are loaded.",
+      },
+      { type: "h3", text: "Can the bags go in the building skip or the bin?" },
+      {
+        type: "p",
+        text: "No, unless building management has given you a skip that is explicitly for your renovation and still has room. Household bins and the chute are not for tiles and plaster. Bagged debris waits in the flat for a collection that takes it away.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Circular No. 12-10-1 of 2023 on sorting construction waste",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/12-10-1.pdf",
+      },
+      {
+        label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
