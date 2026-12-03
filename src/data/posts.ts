@@ -5380,6 +5380,242 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "ac-unit-disposal-dubai",
+    title: "AC disposal in Dubai: after the technician removes it",
+    description:
+      "AC disposal in Dubai after the technician takes the unit down: what happens to the gas, the indoor and outdoor pieces, and how to book the collection.",
+    date: "2026-12-03",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "AC disposal in Dubai starts after an AC technician has recovered the refrigerant and taken the unit off the wall or out of the window. We collect the pieces once they are down. We don't unbolt a split system, and we don't cut the pipes.",
+      },
+      {
+        type: "p",
+        text: "That split is the whole job. The technician handles the gas and the disconnection. A removal crew carries the indoor unit, the outdoor compressor and any loose covers that are already on the ground. If either piece is still fixed in place, it isn't ready.",
+      },
+      {
+        type: "callout",
+        title: "Only once it's on the ground",
+        body: "Send a photo of each piece where it sits now, on WhatsApp, and say whether it is still on the wall. We reply with a fixed price for units that are already down. You pay after the collection.",
+      },
+      { type: "h2", text: "Why the AC technician comes first" },
+      {
+        type: "p",
+        text: "A split system is two boxes joined by copper pipes that hold refrigerant under pressure. Taking it off the wall means closing those pipes down, recovering the gas, and then disconnecting the power and the drain. That is air-conditioning work, not a furniture carry.",
+      },
+      {
+        type: "p",
+        text: "Book the technician before you book the collection. Ask them to leave both pieces somewhere they can be lifted, not hanging on a bracket or sitting on a roof you can't reach. In villa areas such as Mirdif, Jumeirah and Al Rashidiya, the outdoor unit is often on a side wall, a roof slab or a bracket above head height.",
+      },
+      { type: "h3", text: "Refrigerant handling" },
+      {
+        type: "p",
+        text: "Dubai's green building rules say the venting or direct discharge of any refrigerant during equipment maintenance is prohibited, and that recovery, reclamation, recycling and reuse must be practised. That is regulation 701.05 of Al Sa'fat, the Dubai Green Building System. Cutting a charged pipe to make the unit easier to carry releases the gas. Don't do it, and don't ask a removal crew to do it.",
+      },
+      {
+        type: "p",
+        text: "The same idea applies to a window unit that still has a sealed cooling circuit. If it slides out in one piece, leave that circuit closed, the way you would leave a fridge whole. If the pipes have to be opened to get it out of the wall, that is the technician's step, done with recovery equipment, before anyone treats it as junk.",
+      },
+      {
+        type: "p",
+        text: "Companies that handle waste refrigerants, or equipment that still contains them, need consent from the authority before disposal. A household replacing one or two units doesn't run that process. You hire a technician who already works to those rules, then you arrange for the empty casings to be taken away.",
+      },
+      { type: "h2", text: "Indoor units, outdoor units and pipework" },
+      {
+        type: "p",
+        text: "Count the pieces before you send photos. A single split is usually one indoor head and one outdoor compressor. A villa often has several. Each pair is its own weight.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The indoor head is lighter, but it is wide and it leaks condensate if it wasn't drained. Stand it so the drain side can drip onto a tray, not onto wood floors",
+          "The outdoor compressor is the heavy part. Once it is off the bracket it is an awkward box of metal, not something to roll down stairs on its side if the pipes are still open",
+          "Copper lines, trunking and the bracket can stay on the wall. Removing those is part of the technician's make-good, or a separate handyman job. We take what is already detached",
+          "A window unit is one box. Don't drill the coils to 'let the gas out'",
+        ],
+      },
+      {
+        type: "p",
+        text: "In [Mirdif](/areas/mirdif), outdoor compressors from long-lived villas are a common extra on a clear-out. Photograph each one on the ground, and say if any is still mounted. A unit left on a roof is not a collection we can make from the driveway.",
+      },
+      { type: "h2", text: "Scrap value and recycling" },
+      {
+        type: "p",
+        text: "An old condenser looks like free copper. Cutting it open to strip the metal is how the gas gets vented, and it leaves a sharp, oily mess that is harder to carry than the whole unit. Leave it intact.",
+      },
+      {
+        type: "p",
+        text: "We don't buy scrap, and we don't pay you for the metal. [Appliance removal](/services/appliance-removal) collects the dismounted unit and directs it towards recycling where that is possible, the same way as a fridge or a washing machine. If the clear-out also includes televisions, computers and cables, those are [e-waste](/services/e-waste-removal), and they can be listed in the same photos so they aren't mixed into a bag of general rubbish.",
+      },
+      {
+        type: "p",
+        text: "A working unit that someone else will reuse is a different path. Only offer it if the technician says the gas system is intact and you are comfortable passing it on. A unit that was cut off the wall without recovery is not a gift.",
+      },
+      { type: "h2", text: "Booking a collection for dismounted units" },
+      {
+        type: "p",
+        text: "Wait until the technician has finished, then photograph what is actually leaving. A picture of the unit still on the wall is not a picture of the job we can do.",
+      },
+      {
+        type: "ul",
+        items: [
+          "One photo of each indoor head and each outdoor compressor, on the floor or the ground",
+          "How many there are, and whether any were left on a roof or a high bracket",
+          "The floor, the stairs, and where a truck can stop. Villa gates in Mirdif and Jumeirah are usually a driveway load. An apartment needs the lift or the stair",
+          "Whether power is already isolated. We don't disconnect a live outdoor unit",
+          "The day the space has to be clear, if a new unit is being fitted into the same spot",
+        ],
+      },
+      {
+        type: "p",
+        text: "The price is fixed from those photos before we start. Same-day collection is sometimes possible when a slot is free. It isn't guaranteed, so if the technician is coming in the morning and the new unit in the afternoon, book the collection ahead rather than hoping for a gap.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will a junk crew take an AC off the wall?" },
+      {
+        type: "p",
+        text: "No. Removing a split system from the wall, and recovering the refrigerant, is work for an AC technician. We collect the indoor and outdoor pieces after they have been taken down and left where they can be carried. If a photo shows the unit still mounted, we'll say so before anyone is booked.",
+      },
+      { type: "h3", text: "Can the old unit and the new installation happen the same day?" },
+      {
+        type: "p",
+        text: "Often, if the technician finishes first and the pieces are down before we arrive. Tell both of us the times. We don't wait all day for a disconnection, and we don't stand the new unit aside while we hunt for a compressor that is still on the roof.",
+      },
+      { type: "h3", text: "Is a window unit the same as a split?" },
+      {
+        type: "p",
+        text: "Not quite. A window unit is one sealed box. If it comes out without opening the pipes, treat it like a fridge: don't cut into it. If it has to be disconnected from pipework, the technician does that first. Either way, we carry it once it is out of the opening.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Al Sa'fat, Dubai Green Building System, 2nd edition (January 2023), regulation 701.05",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2023/01/Al-Safat-%E2%80%93-Dubai-Green-Building-System-2nd-editionJan2023.pdf",
+      },
+      {
+        label: "UAE Ministry of Climate Change and Environment: Decree No. 138 of 2023 on hydrofluorocarbons",
+        url: "https://www.moccae.gov.ae/en/media-center/news/15/5/2023/ministry-of-climate-change-and-environment-issues-a-ministerial-decree-on-the-regulation-of-hydroflu",
+      },
+    ],
+  },
+  {
+    slug: "junk-removal-truck-load-size-guide",
+    title: "Junk removal truck load size: quarter, half or full?",
+    description:
+      "Junk removal truck load size in Dubai: single item, quarter, half and full truck, judged by volume. The price still comes from a photo.",
+    date: "2026-12-03",
+    readMinutes: 5,
+    tag: "Pricing",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Junk removal truck load size is a way to picture volume before you ask for a price. We use four sizes, from a single item up to a full truck. None of them is a published fare. The quote is still fixed from photos of what you actually have.",
+      },
+      {
+        type: "p",
+        text: "Use the sizes to see whether you are clearing a corner or a flat. Then send the pictures. What the price includes, and what can change it, is on our [pricing page](/pricing). This guide does not list any amounts in dirhams.",
+      },
+      {
+        type: "callout",
+        title: "The photo beats the label",
+        body: "Send a wide photo of everything that's going, on WhatsApp, with the floor and the access. We reply with a fixed price for that load, whether it sits neatly in one of these sizes or falls between them.",
+      },
+      { type: "h2", text: "The four load sizes" },
+      {
+        type: "p",
+        text: "These are the same four sizes shown on the pricing page. They describe space on the truck, not a menu of fees.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Single item: one bulky piece, such as a sofa, a fridge or a mattress",
+          "Quarter truck: a small room's worth, such as a bed, a wardrobe and a few boxes",
+          "Half truck: a one-bedroom's worth, such as a living room set, appliances and bags",
+          "Full truck: a two-bedroom's worth or more, such as a flat clearance or a garage emptied",
+        ],
+      },
+      {
+        type: "p",
+        text: "A name is a starting point. Two sofas are not a single item, and a 'small room' of marble tables is not the same as a small room of empty boxes. If you're unsure, don't pick a size and hope. The pictures decide.",
+      },
+      { type: "h2", text: "Visual examples by room" },
+      {
+        type: "p",
+        text: "Match the room to the list, then look at what's actually in it. These are typical shapes, not a promise that your flat will land on the same line.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A studio or a spare room in International City, with a bed, a small wardrobe and some bags, is often around a quarter truck",
+          "A one-bedroom in JVC, with a sofa, a dining set, appliances and the boxes from the move, is often around half a truck",
+          "A two-bedroom flat, or a garage in Dubai Hills Estate that has filled over years, is often a full truck, and sometimes more than one trip",
+          "One sofa, one mattress or one fridge, and nothing else, stays a single item even if the room around it is large",
+        ],
+      },
+      {
+        type: "p",
+        text: "Stairs, a missing lift and a long carry don't change the name of the size. They change the work. Say the floor when you send the photos. How to photograph a load so the size is obvious is in our guide to [a quote from one photo](/blog/junk-removal-quote-from-photo).",
+      },
+      { type: "h2", text: "Weight vs volume: soil, rubble and books" },
+      {
+        type: "p",
+        text: "Volume is how much of the truck the pile fills. Weight is how hard it is to lift and how the disposal of that material works. A few bags can look like a quarter of a room and still be a heavy job.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Books, tiles, soil and marble take more effort than their outline suggests",
+          "Bags of clothes and empty cardboard fill space and weigh little",
+          "A stack of rubble bags can use the truck's strength before it uses the truck's length",
+          "A light sofa and a stone table top can look similar in a photo and load very differently. Name the material",
+        ],
+      },
+      {
+        type: "p",
+        text: "The pricing page is where weight, access and timing sit next to volume. We don't repeat a price list here, because the site doesn't publish one. If you want to bring the quote down by sending less, the practical steps are in our guide to [lowering a junk removal quote](/blog/how-junk-removal-is-priced-in-dubai).",
+      },
+      { type: "h2", text: "Combining jobs to use space well" },
+      {
+        type: "p",
+        text: "Empty space on a truck you've already booked is the easiest thing to waste. If a second pile is in the same building, or next door, put it in the same photos and ask whether it fits this visit.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Boxes and foam from a move, added to the furniture that is already going",
+          "A landlord with two flats in the same block: each flat photographed on its own, collected on one route when the timing works",
+          "A neighbour's single mattress, if both of you are ready at the same time and both loads were in the quote",
+          "Don't hold a handover open on the chance of filling the truck. Book the size you can see today",
+        ],
+      },
+      {
+        type: "p",
+        text: "Adding items on the day is fine only if there's room and you agree the change before they're loaded. Our [junk collection](/services/junk-removal) is priced from what was shown, not from a size you hoped to grow into.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "What if my load is between sizes?" },
+      {
+        type: "p",
+        text: "Send the photos and we price that pile. You don't have to round yourself up to the next name, and we don't force a half truck of things into a quarter because a list said so. If it's more than one truck, we'll say that before you book, not after the first load leaves.",
+      },
+      { type: "h3", text: "Does a single heavy item count as a full truck?" },
+      {
+        type: "p",
+        text: "No. One sofa is a single item even if it takes two people on the stairs. A single item that is unusually heavy, such as a safe or a stone top, should be named in the message so the crew and the price match it. It still isn't a flat clearance.",
+      },
+      { type: "h3", text: "Can I reserve a full truck and fill it on the day?" },
+      {
+        type: "p",
+        text: "Book what you can show. If more appears, we look at it before it goes on. A full truck that arrives to a half-empty room is just the smaller job, priced from the photos you send now, not from space you might find later.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
