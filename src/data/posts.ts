@@ -5616,6 +5616,243 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "bed-bug-furniture-disposal-dubai",
+    title: "Bed bug furniture disposal in Dubai: before and after",
+    description:
+      "Bed bug furniture disposal in Dubai: what to do with an infested sofa or frame, how to time it with pest control, and why the mattress is a separate choice.",
+    date: "2026-12-04",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "sofa-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Bed bug furniture disposal in Dubai means deciding what can stay and be treated, and what has to leave, then moving a sofa or a frame without spreading the problem through the building. A mattress is a separate decision, covered in our guide to [getting rid of an old mattress](/blog/how-to-dispose-of-a-mattress-in-dubai).",
+      },
+      {
+        type: "p",
+        text: "Don't give an infested sofa or frame to anyone else, and don't leave it by the bins. Tell us before you book. Infested pieces are not reused. We don't treat the room, and we don't certify that the furniture is clear.",
+      },
+      {
+        type: "callout",
+        title: "Say it in the first message",
+        body: "Send a photo of the sofa or frame on WhatsApp and say you are dealing with bed bugs. We reply with a fixed price only for a collection we can actually do. You pay after the job.",
+      },
+      { type: "h2", text: "Keep, treat or throw away?" },
+      {
+        type: "p",
+        text: "A pest-control company should tell you whether a particular sofa is worth treating in place. That is their job, not ours. As a rule of thumb for the move, not as treatment advice:",
+      },
+      {
+        type: "ul",
+        items: [
+          "A sofa you want to keep needs their plan, in the flat, before anyone carries it into a new home",
+          "A sofa you are already replacing should leave. Treating it and then throwing it away wastes the visit",
+          "A bare metal or simple wooden frame is easier to deal with than a soft, deep sofa. Still tell the crew",
+          "Cushions, throws and bed linen that have been on the sofa should not go into a shared laundry chute loose",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are unsure, ask the pest-control company before you book a collection. Taking the wrong piece out, or leaving the wrong piece in, is how the problem follows you.",
+      },
+      { type: "h2", text: "Sequencing with pest control" },
+      {
+        type: "p",
+        text: "Ask them whether the sofa should leave before they treat the room or after. Don't guess. Some visits need the furniture out so they can reach the skirting and the bed base. Others want nothing moved until the treatment is done.",
+      },
+      {
+        type: "p",
+        text: "Book the collection for the time they give you, not for a gap you hope will appear. In a tower, that also means the service lift. In International City, Al Nahda and Muhaisnah, many blocks are walk-ups or have small lifts, so a wrapped sofa on the stairs needs a clear slot and enough people.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection is sometimes possible when a slot is free. It isn't guaranteed. If the pest-control visit is on a fixed morning, book the furniture the day before or the day after, once you know which they want.",
+      },
+      { type: "h2", text: "Wrapping and sealing before it leaves the flat" },
+      {
+        type: "p",
+        text: "Anything soft that is leaving should be sealed before it reaches a shared corridor. A loose cushion on an open sofa sheds as it turns a landing.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Clear a space in the room so the sofa can be wrapped where it sits, not in the hallway",
+          "Cover it fully in plastic sheeting or a mattress bag large enough for the whole piece, including the feet",
+          "Tape the seams. A gap at the bottom undoes the point",
+          "Don't sit on it, don't shake it, and don't carry the cushions separately and unwrapped",
+          "Put the wrapped piece straight onto the truck. Don't park it in the lobby",
+        ],
+      },
+      { type: "h3", text: "Why it protects neighbours" },
+      {
+        type: "p",
+        text: "The corridor, the lift and the stair are shared. An unwrapped sofa dragged through them is how the next flat gets the same problem. Wrapping is for that carry, not a treatment. It does not make the sofa safe to sell.",
+      },
+      {
+        type: "p",
+        text: "For a mattress, [mattress removal](/services/mattress-removal) includes wrapping when you say so beforehand. This page is the sofa and the frame. A bed frame that comes apart is covered in our [bed frame guide](/blog/bed-frame-disposal-dubai). Tell them it is infested before you book that too.",
+      },
+      { type: "h2", text: "Telling the building and the crew" },
+      {
+        type: "p",
+        text: "Your building may want to know before a large item moves through the lift. Ask management what they require. You don't have to post a notice that names the problem in the lobby. You do have to stop the piece sitting unwrapped in a common area.",
+      },
+      {
+        type: "p",
+        text: "Tell the crew in the first message, not at the door. We need to know before we agree the job, because we will not carry infested furniture through a building as if it were an ordinary sofa, and we will not pass it on. If we collect it, it is for disposal.",
+      },
+      {
+        type: "p",
+        text: "Our [sofa removal](/services/sofa-removal) crew dismantles and carries sofas that are ready to leave. The price is fixed from the photos. Quotes are free, and you pay after the work.",
+      },
+      { type: "h2", text: "Sofas, frames and soft furnishings" },
+      {
+        type: "p",
+        text: "Different pieces need different handling. None of them should be offered to a buyer, a charity or the next tenant.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A fabric sofa or an L-shape: wrap it whole if it will fit the stair, or separate the sections only inside the room and wrap each one",
+          "Loose cushions and covers: bag and tape them. Don't add them to a charity pile",
+          "A sofa bed: fold it shut before wrapping, so the mechanism can't open on the stairs",
+          "A wooden or metal frame: take it apart in the room if that is how it leaves, bag the fixings, and don't assume bare wood is automatically clear",
+          "Curtains and a headboard upholstered in fabric: treat them as soft furnishings, not as empty décor",
+        ],
+      },
+      {
+        type: "p",
+        text: "A new sofa should not arrive until the pest-control company says the room is ready. Otherwise you are wrapping the replacement next.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can infested items be donated?" },
+      {
+        type: "p",
+        text: "No. Don't donate, sell or leave an infested sofa, frame or set of cushions for someone else. That includes 'free to collect' posts. Disposal is the route once you have decided not to keep it.",
+      },
+      { type: "h3", text: "Should I throw it out before the pest control visit?" },
+      {
+        type: "p",
+        text: "Ask them. They set the order. Book the collection for the day they specify, and keep the piece wrapped and inside the flat until the crew is at the door.",
+      },
+      { type: "h3", text: "Will you treat the sofa or the room?" },
+      {
+        type: "p",
+        text: "No. Speak to a licensed pest-control company for treatment. We move furniture. We don't spray, fumigate or tell you that a piece is safe to keep.",
+      },
+    ],
+  },
+  {
+    slug: "restaurant-equipment-disposal-dubai",
+    title: "Restaurant equipment disposal in Dubai: café clear-outs",
+    description:
+      "Restaurant equipment disposal in Dubai for a café clear-out: what to sell, what a technician must disconnect, and why oil and grease are not a junk load.",
+    date: "2026-12-04",
+    readMinutes: 5,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Restaurant equipment disposal in Dubai is a clear-out of what is already disconnected, empty and safe to carry: fridges that are unplugged and defrosted, shelving, chairs and the pieces a technician has taken off the gas and the water. It is not a strip of a live kitchen, and it is not a collection of waste oil.",
+      },
+      {
+        type: "p",
+        text: "Owners closing, refitting or handing back a café in Al Karama, Al Satwa, Jumeirah or Business Bay usually have three piles: equipment worth selling, equipment to return to a supplier, and the rest. Do that split before you book a crew.",
+      },
+      {
+        type: "callout",
+        title: "Photograph the kitchen as it is",
+        body: "Send a wide photo of the equipment that is ready to go, on WhatsApp, and say what is still connected to gas or water. We reply with a fixed price for the disconnected load. You pay after the job.",
+      },
+      { type: "h2", text: "Sell, return to supplier, or remove" },
+      {
+        type: "p",
+        text: "A working combi oven or a clean stainless bench can be worth more to another kitchen than it is as scrap. A tired undercounter fridge often is not. Decide before the last day of trade, because a handover date does not wait for a buyer.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell or pass on only what is clean, working and not required back by the landlord's inventory",
+          "Return leased machines, coffee equipment and gas cylinders to the company that supplied them. A cylinder is not a junk item",
+          "List what the fitter is taking, so it is not still in the photos when we price the rest",
+          "If a buyer misses their collection, don't hold the unit open. Add the leftovers to the clearance",
+        ],
+      },
+      {
+        type: "p",
+        text: "We don't buy equipment, and we don't broker a sale. Once you have decided a piece is waste, it can go on the collection list.",
+      },
+      { type: "h2", text: "Disconnecting gas and plumbed equipment" },
+      {
+        type: "p",
+        text: "Gas hobs, ovens and any line that is still live have to be disconnected and capped by a technician before we touch them. We don't do that work. The same applies to water, drainage and hardwired power. A home kitchen follows the same boundary, which is set out in our guide to [old kitchen removal](/blog/old-kitchen-removal-dubai).",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ask the technician to finish before the collection day, not during it",
+          "Leave a note of what was capped, so the crew isn't guessing at a valve",
+          "A cold room or a large fridge that is still plumbed or still full of food is not ready",
+          "An extractor that is still fixed into the ceiling is fit-out. The contractor takes that down. We collect it once it is on the floor",
+        ],
+      },
+      {
+        type: "p",
+        text: "In [Al Karama](/areas/al-karama), many kitchens sit under flats and the load leaves by a narrow stair or a busy pavement. An early slot, after the gas work is done and before the street fills, is easier than a lunchtime carry.",
+      },
+      { type: "h2", text: "Used cooking oil and grease: not junk removal" },
+      {
+        type: "p",
+        text: "Used cooking oil, a full grease trap and loose liquid fat do not belong in a mixed junk load, in a drain, or in the café bins. We can't take hazardous waste, and bulk oil and grease sit in that group along with chemicals and fuel.",
+      },
+      {
+        type: "p",
+        text: "Ask the supplier who delivered the oil whether they take the used oil back. If they don't, ask Dubai Municipality on 800900 where commercial cooking oil from your kitchen should go. Don't hide containers inside a crate of chairs so they leave with the furniture.",
+      },
+      {
+        type: "p",
+        text: "An empty, cold fryer that has been drained and disconnected is equipment. A fryer that is still full is not. Drain it through the proper route first, then photograph it.",
+      },
+      { type: "h2", text: "Furniture and décor" },
+      {
+        type: "p",
+        text: "The dining room is often more volume than the kitchen: chairs, tables, a counter that isn't bolted down, menu boards and a stack of broken crockery.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Loose chairs and tables can go in one visit with the disconnected equipment",
+          "A counter, banquette or bar that is fixed to the floor is fit-out. The contractor strips it. We take the pieces afterwards",
+          "Crockery and glass: box anything broken so it isn't loose in a sack of chairs",
+          "Fridges and freezers that are unplugged, empty and defrosted can go with [appliance removal](/services/appliance-removal) in the same clear-out. Say if a door is glass",
+          "Don't leave the pile on the pavement while you wait for the truck. Keep it inside until the vehicle is there",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [junk collection](/services/junk-removal) carries that mixed load from the unit, including upper floors. The price is fixed from the photos of what is actually ready. Same-day is sometimes possible when a slot is free. It isn't guaranteed if the keys go back on a set morning.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can you take a commercial fridge?" },
+      {
+        type: "p",
+        text: "Yes, once it is unplugged, empty and defrosted, and it is not still connected to water or drainage. A unit that is still running, still full, or built into a cold room needs the technician or the contractor first. Tell us the size. A double-door stainless fridge is heavier than a domestic one.",
+      },
+      { type: "h3", text: "Can the clear-out happen after closing, the same night?" },
+      {
+        type: "p",
+        text: "Only inside our hours: we finish by 10pm and start at 7am, or 9am on Friday. Many cafés want the work after the last service. Book that evening in advance, and only once the gas and the oil are already dealt with. We don't work through the night.",
+      },
+      { type: "h3", text: "Who takes the gas cylinders?" },
+      {
+        type: "p",
+        text: "The supplier. We don't collect gas cylinders, full or empty. Have them picked up before the furniture crew arrives, so they aren't left in a corner of an otherwise clear unit.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

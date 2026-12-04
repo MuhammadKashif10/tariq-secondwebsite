@@ -222,4 +222,6 @@ export const postPhotos: Record<string, Photo> = {
   "how-to-bag-rubble-for-collection": photos.renovationRoom,
   "ac-unit-disposal-dubai": photos.villaModern,
   "junk-removal-truck-load-size-guide": photos.truck,
+  "bed-bug-furniture-disposal-dubai": photos.lShapedSofa,
+  "restaurant-equipment-disposal-dubai": photos.diningRoom,
 };
