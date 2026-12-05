@@ -5853,6 +5853,227 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "where-to-drop-off-used-appliances-dubai",
+    title: "Where to drop off used appliances in Dubai",
+    description:
+      "Where to drop off used appliances in Dubai: what you can carry in yourself, the ACE point at Festival Plaza, and when a collection is simpler.",
+    date: "2026-12-05",
+    readMinutes: 6,
+    tag: "Recycling",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Where to drop off used appliances in Dubai depends on whether you can lift the item into a car. A kettle, a toaster or a small microwave can go to a shop drop-off. A fridge, a washer or an AC unit that is still in the kitchen usually needs a collection, because most people cannot carry it, and some drop-off points are not set up for it.",
+      },
+      {
+        type: "p",
+        text: "This page is about appliances and small kitchen electricals. Televisions, laptops and cables are in our [e-waste guide](/blog/e-waste-disposal-dubai). Loose batteries are a different stream again, and they should not be tossed into the same box as a broken toaster.",
+      },
+      {
+        type: "callout",
+        title: "Too heavy for the boot?",
+        body: "Send a photo on WhatsApp of the appliance where it sits, with your floor and whether it is still connected. We reply with a fixed price and collect it from the room. You pay after the job.",
+      },
+      { type: "h2", text: "Small vs large appliances: what you can drop off yourself" },
+      {
+        type: "p",
+        text: "If you can carry it down the stairs and put it in a car without a second person, a drop-off is realistic. If you cannot, the trip is the wrong tool.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Usually portable: kettles, toasters, irons, blenders, small microwaves and similar kitchen electricals, once they are unplugged and empty",
+          "Usually not a casual drop-off: fridges, freezers, washing machines, dryers, cookers and split AC units. They are heavy, and a fridge or AC still has refrigerant in a sealed circuit",
+          "Don't cut pipes or coils to make a large appliance smaller. That releases gas. Our guide to [disposing of a fridge](/blog/how-to-dispose-of-a-fridge-in-dubai) covers why it should travel whole",
+          "Empty food, water and loose parts first. A washer should be drained. A fridge should be defrosted if anyone is going to move it",
+        ],
+      },
+      { type: "h2", text: "Retailer drop-off and take-back points" },
+      {
+        type: "p",
+        text: "Dubai Festival Plaza's own page says ACE, on the ground floor at Festival Plaza in Jebel Ali, offers a free drop-off for batteries, except nickel-cadmium, and for home and kitchen appliances. The page describes the scheme as run with Green Land Recycling. It does not publish a list of sizes, so ask the store before you drive over with anything you cannot easily lift.",
+      },
+      {
+        type: "p",
+        text: "That page is the mall's, and retailer schemes change. Check with ACE on the day, including opening hours. The mall's general hours are not a promise that the drop-off desk is staffed. Jebel Ali is the published location. Al Barsha and Dubai Festival City are not named on that page, so don't assume another branch takes a fridge.",
+      },
+      {
+        type: "p",
+        text: "If you are buying a replacement, ask that shop whether it takes the old one away before you pay. Some delivery teams do, sometimes for a fee, and some do not. A delivery slot is for the new machine. It is not automatically a disposal service.",
+      },
+      {
+        type: "p",
+        text: "Before you leave home with a small appliance, unplug it, empty it, and coil the cord so it cannot catch a car door. Put glass shelves and loose jugs in a separate box. A cracked microwave door should be taped. If you live in Al Barsha or Dubai Festival City, the published ACE appliance drop-off is still the Jebel Ali store, so the drive is part of the plan. If that trip is unrealistic, skip it and book a collection.",
+      },
+      { type: "h2", text: "Dubai Municipality recycling centres" },
+      {
+        type: "p",
+        text: "Smart Sustainability Oasis stations are built for sorted household recyclables and small items, not for white goods. A kettle may fit a small e-waste slot. A washing machine will not, and leaving it beside the kiosk is dumping.",
+      },
+      {
+        type: "p",
+        text: "Where the stations are, and what they actually accept, is in our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide). Use one for a small electrical you can carry. Don't use one as a plan for a fridge.",
+      },
+      { type: "h2", text: "When a collection makes more sense" },
+      {
+        type: "p",
+        text: "Book a crew when the appliance is large, upstairs, still connected, or part of a bigger clear-out. Our [appliance removal](/services/appliance-removal) carries fridges, washers, ovens and dismounted AC units from the room. Anything plumbed or on gas should be disconnected by a technician first. A split AC comes off the wall only after a technician has recovered the refrigerant.",
+      },
+      {
+        type: "ul",
+        items: [
+          "You have no car, or no one to help you lift",
+          "The building has stairs or a small lift, and the shop will not collect",
+          "The fridge is not defrosted, or the washer is still plumbed in",
+          "Several appliances are going at once, with furniture or boxes",
+        ],
+      },
+      {
+        type: "p",
+        text: "The price is fixed from a photo before we start. Same-day collection is sometimes possible when a slot is free. It isn't guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Do drop-off points take broken appliances?" },
+      {
+        type: "p",
+        text: "The Festival Plaza page describes a recycling drop-off, not a repair desk, so a broken kettle or microwave is the sort of item it is aimed at. It does not say every fault and every size is accepted. Ask before you bring a leaking fridge or a unit that is still in one heavy piece. If they won't take it, book a collection rather than leaving it in the car park.",
+      },
+      { type: "h3", text: "Can I drop off a fridge?" },
+      {
+        type: "p",
+        text: "Only if the store confirms it will take that fridge, and you can transport it without cutting the cooling pipes. If you cannot get it there safely, a collection from the kitchen is the straightforward route. Empty and defrost it first.",
+      },
+      { type: "h3", text: "What about the old batteries inside a remote or a tool?" },
+      {
+        type: "p",
+        text: "Take them out if the cover opens without force. The Festival Plaza page says ACE accepts batteries except nickel-cadmium. Swollen lithium batteries are a different problem and should not go in a household bin or in a mixed bag of appliances. If you are unsure, ask the store before you hand them over.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Festival Plaza: ACE free e-waste recycling at Festival Plaza, Jebel Ali",
+        url: "https://www.dubaifestivalplaza.com/home/whats-on/offers/ace-offers-free-ewaste-recycling-in-dubai",
+      },
+    ],
+  },
+  {
+    slug: "prepare-villa-for-sale-dubai-clearance",
+    title: "How to prepare a villa for sale in Dubai: what to clear",
+    description:
+      "How to prepare a villa for sale in Dubai: what to clear before listing photos, from the garage and garden to the timing of the photographer.",
+    date: "2026-12-05",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "To prepare a villa for sale in Dubai, clear what a buyer will see in the listing photos before the photographer arrives: crowded garages, tired garden furniture, roof clutter and rooms that read as storage. You are not emptying the house for a handover yet. You are making the villa legible.",
+      },
+      {
+        type: "p",
+        text: "Keep what you still use. Store what you will take to the next home if you have a place for it. Remove what will not survive another summer and will not help the photos. Our [villa clearance](/services/house-villa-clearance) takes that third pile from the rooms, the garage and the garden. We don't stage, and we don't sell the house.",
+      },
+      {
+        type: "callout",
+        title: "Clear the pile, leave the home",
+        body: "Send photos of the garage, the garden and any room that has become storage, on WhatsApp. We reply with a fixed price for what is going. You pay after the job, and we send completion photos.",
+      },
+      { type: "h2", text: "What buyers notice in photos" },
+      {
+        type: "p",
+        text: "Listing photos are wide. They show the corner you stopped seeing: a broken treadmill, stacked boxes, a stained majlis cushion, hoses on the roof. Buyers read clutter as work they will have to do.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Personal photos and paperwork in shot. Take them down before the camera, even if you are not moving yet",
+          "A garage that will not fit a car. That is often the first extra photo an agent is asked for",
+          "Garden furniture that has gone grey, and planters of dead plants along the boundary",
+          "A maid's room or store that has become a second garage",
+        ],
+      },
+      {
+        type: "p",
+        text: "You do not need an empty villa for a listing. You need rooms that look like rooms. A dining table with the chairs in place is fine. A dining table under a pile of school bags is not.",
+      },
+      { type: "h2", text: "Clear, store or stage: a decision list" },
+      {
+        type: "p",
+        text: "Walk once with three labels, before anyone quotes you for painting or photography.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Clear: broken, stained, duplicated or unused for a year, and anything that blocks a path or a view",
+          "Store: things you will move with, if you have a cupboard or an off-site store that is not the garage you want to show",
+          "Keep in place: furniture that shows how the room is used, if it is clean and it fits",
+        ],
+      },
+      {
+        type: "p",
+        text: "Staging, in the sense of hiring furniture for empty rooms, is a different trade. We don't do it. If a room is over-full, removing pieces is the step that helps. If a room is already empty because you have moved out, don't fill it again for our sake.",
+      },
+      {
+        type: "p",
+        text: "In Arabian Ranches, Palm Jumeirah and Jumeirah Golf Estates, the outside is part of the listing: the front elevation, the pool and the side passage. A tidy living room does not cancel a side yard of broken plastic and old timber.",
+      },
+      { type: "h2", text: "Garage, garden and roof" },
+      {
+        type: "p",
+        text: "These three are where pre-sale clearances actually happen. The reception rooms are usually already presentable.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Garage: old paint, bicycles, spare tiles, a second fridge and boxes from the move you made years ago. Paint, fuel and gas cylinders are not a mixed load. Keep them out and ask where those should go",
+          "Garden: faded sofas, a trampoline nobody uses, dead plants and palm fronds. Fronds and cuttings are [garden waste](/services/garden-waste-removal), and they should be bundled rather than left on the lawn for the photographer",
+          "Roof: satellite dishes you no longer use, broken water tanks, stored tiles and outdoor units that a technician has already taken down. We don't unbolt a live AC",
+          "Pool deck: torn covers, rusted ladders and stacks of chemicals. Pool chemicals stay out of the junk pile",
+        ],
+      },
+      {
+        type: "p",
+        text: "On [Palm Jumeirah](/areas/palm-jumeirah), access can mean a narrow garden path and a community gate. On [Arabian Ranches](/areas/arabian-ranches), the garage and the side yard are often the whole job. Tell us which, and send a photo of the gate if a truck has to wait off the street.",
+      },
+      { type: "h2", text: "Timeline relative to the photographer" },
+      {
+        type: "p",
+        text: "Do the clearance before the photo day, not on the morning of it. A crew in the garden while the photographer wants the pool is how both jobs run long.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Walk the villa and mark what goes, including the rooms guests don't see",
+          "Book the collection at least a day before the shoot, earlier if the pile is a full garage",
+          "Leave time to sweep and to put back the few pieces you are keeping in the right rooms",
+          "Then book the photographer. If the date is already fixed, book us for the day before, not the same hour",
+        ],
+      },
+      {
+        type: "p",
+        text: "Same-day collection is sometimes possible when a slot is free. It isn't guaranteed, so don't stake the listing date on it.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Should I clear before or after the agent valuation?" },
+      {
+        type: "p",
+        text: "A valuation can happen with normal life still in the house. Listing photos should not. If the garage or garden would dominate what the agent sees, clear those before the valuation. If the rooms are simply lived-in, you can wait until you have a photo date, then clear the pile a day or two before.",
+      },
+      { type: "h3", text: "Do I have to empty the villa to sell it?" },
+      {
+        type: "p",
+        text: "No. Emptying is for handover, after you have sold and you are leaving. For the listing, remove what makes the villa look smaller or neglected, and leave furniture that shows the rooms. A full clearance can wait until you have a moving date.",
+      },
+      { type: "h3", text: "Can you clear the garden and leave the house?" },
+      {
+        type: "p",
+        text: "Yes. Say so in the photos. We take the garden furniture, cuttings and roof clutter you mark, and we leave the rooms you are still using. Point out what stays so it is not loaded.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
