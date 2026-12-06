@@ -6074,6 +6074,246 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "downsizing-villa-to-apartment-dubai",
+    title: "Downsizing in Dubai: from a villa to an apartment",
+    description:
+      "Downsizing in Dubai from a villa to an apartment: measure the new home first, decide what stays, and time the clearance with the move.",
+    date: "2026-12-06",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Downsizing in Dubai, from a villa to an apartment, starts with the new floor plan, not with a skip full of regrets. Measure the rooms, the lift and the doors you are moving into, then decide what still fits. Everything else is a sell, a gift, a donation or a clearance.",
+      },
+      {
+        type: "p",
+        text: "This is not a plan for emptying a villa room by room on handover day. That checklist is separate. Here the question is what you keep when the next home is smaller. Families in Al Safa, Arabian Ranches and Emirates Living hit the same gap: the villa absorbed a majlis, a garden set and a spare room, and the apartment will not.",
+      },
+      {
+        type: "callout",
+        title: "Price only what is not moving",
+        body: "Send photos of the surplus, on WhatsApp, once you know what the movers are taking. We reply with a fixed price for that pile. You pay after the job.",
+      },
+      { type: "h2", text: "Measure the new home first" },
+      {
+        type: "p",
+        text: "Get the apartment's floor plan, or walk it with a tape, before you label a single sofa. Note the room sizes, the balcony, and whether there is a store. Then measure the path in: the building door, the lift cabin and the tightest turn.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A king bed and two bedside tables often fill a Dubai apartment bedroom on their own",
+          "A majlis set that ran along a villa wall rarely fits a narrower living room",
+          "Outdoor sofas, a trampoline and a second dining set have nowhere to go if the balcony is small",
+          "Wardrobes you built for the villa may be deeper than the new bedroom allows",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a piece does not fit the room or the lift, it is not coming, however fond of it you are. Write that down before the movers quote you for transporting it.",
+      },
+      { type: "h2", text: "Keep, sell, gift, donate or clear" },
+      {
+        type: "p",
+        text: "Work one room at a time so the decision stays about that room, not about the whole life you lived in the villa. For each piece, pick one outcome.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Keep: it fits the new plan, you use it, and it will go through the lift",
+          "Sell: it is clean, working and worth a buyer's time. Stop when the moving date is close",
+          "Gift: a specific person has agreed to take it, and they have a date",
+          "Donate: a charity will actually accept it. Our guide to [donating furniture in Dubai](/blog/donate-furniture-dubai) covers what is usually taken",
+          "Clear: broken, duplicated, or simply too big. That is the pile we collect",
+        ],
+      },
+      {
+        type: "p",
+        text: "The villa clearance checklist is for when the whole property has to be empty. Use it later, if you still need it, at [villa clearance, room by room](/blog/villa-clearance-checklist-dubai). Downsizing leaves you living in the villa until the movers come, so don't strip the kitchen you are still cooking in.",
+      },
+      { type: "h2", text: "Sentimental items and family decisions" },
+      {
+        type: "p",
+        text: "The hard pieces are not the broken chairs. They are the dining table the family grew up with, the books, and the boxes in the maid's room that nobody has opened. Decide those before a crew is standing in the driveway.",
+      },
+      {
+        type: "ul",
+        items: [
+          "One person should have the last say, or the morning becomes a debate",
+          "Photographs, documents and jewellery come out of drawers before anything is cleared",
+          "If two relatives want the same piece, that is a family question. We won't choose",
+          "A piece you might regret can go to storage you already have. Don't rent a store the same size as the villa you are leaving",
+        ],
+      },
+      {
+        type: "p",
+        text: "In [Al Safa](/areas/al-safa), and in older family villas in Arabian Ranches and Emirates Living, the surplus is often a generation of furniture, not one bad sofa. Give yourselves more than a weekend if that is the case.",
+      },
+      { type: "h2", text: "Timing the clearance with the move" },
+      {
+        type: "p",
+        text: "The movers should take what you are keeping. We take what you are not. If both happen on the same day, the movers go first, or you tag the two piles so nothing you meant to keep is loaded onto our truck.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Finish the keep list at least a week before the move",
+          "Sell and donate with a cut-off two or three days before, so leftovers are still in the house",
+          "Book the clearance for after the movers, or for the same day with the surplus already grouped",
+          "A full villa that is also being emptied, not just downsized, is often about a day, and longer if it is very full. A surplus-only job is whatever the photos show",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [villa clearance](/services/house-villa-clearance) carries the surplus from any floor, the garage and the garden. The price is fixed from the photos. Same-day is sometimes possible when a slot is free. It isn't guaranteed if your movers are already booked.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "How long does a villa clearance take?" },
+      {
+        type: "p",
+        text: "A whole villa is often about a day, and a very full one can take longer. Downsizing is not always a whole villa. If you are keeping most of the furniture, the job is the surplus, and the quote will say how long that pile takes. Send photos of only what is going.",
+      },
+      { type: "h3", text: "Can the clearance happen after we have moved?" },
+      {
+        type: "p",
+        text: "Yes, if someone can open the villa and knows what stays for the landlord or the next owner. Tell us before the day. Completion photos are sent when it is done. We don't decide which of your things were sentimental.",
+      },
+      { type: "h3", text: "What usually does not fit the apartment?" },
+      {
+        type: "p",
+        text: "Garden furniture, a second dining table, oversized wardrobes, spare mattresses and a majlis that was built for a long wall. Measure before you pay to move them. If they fail the tape, they belong on the clearance list.",
+      },
+    ],
+  },
+  {
+    slug: "what-happens-to-junk-after-collection-dubai",
+    title: "What happens to junk after collection in Dubai?",
+    description:
+      "What happens to junk after collection: reuse where a piece allows it, recycling when that is practical, and proper disposal for the rest.",
+    date: "2026-12-06",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "What happens to junk after collection depends on the piece. Usable furniture is set aside for reuse where its condition allows it. Material that can be recycled is separated when the load makes that practical. The rest is taken for disposal through proper channels. Nothing from our trucks is dumped on open ground or beside a community bin.",
+      },
+      {
+        type: "p",
+        text: "We can't give you a percentage, and we won't name a single yard that every item reaches. A clean table and a broken, wet sofa do not have the same next step. The [about page](/about) states the same limit in one line: reuse and recycle where we can, and proper disposal for the rest.",
+      },
+      {
+        type: "callout",
+        title: "Tell us if a piece should be reused",
+        body: "Say so on WhatsApp with the photo, before the day. If it is clean and usable, we'll try to keep it out of the disposal pile. If it is broken, stained or infested, we'll tell you it can't be passed on.",
+      },
+      { type: "h2", text: "Sorting: reuse, recycling, disposal" },
+      {
+        type: "p",
+        text: "Sorting happens as far as the load allows. It is not a promise that every screw is graded.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Reuse: furniture and appliances that are clean, working and safe for someone else to have. We try to pass those on rather than treat them as waste",
+          "Recycling: materials that can actually be recycled from that load, such as metal from a frame or cardboard that is still dry, separated when it is practical to do so",
+          "Disposal: the rest, through proper channels. That includes what is broken, soaked, contaminated or simply not recyclable in any scheme we can use",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [junk collection](/services/junk-removal) is the visit that starts this. The crew carries the items, sweeps up, and the sort follows. You don't have to pre-sort a whole house for us to come. Separating obvious groups helps, and that is covered below.",
+      },
+      {
+        type: "p",
+        text: "Proper disposal means the load does not end on a verge, in a vacant plot, or beside a community bin. Law No. 18 of 2024 prohibits disposing of waste in public places. Beyond that, the exact site depends on the material. We do not publish one destination for every sofa, bag and appliance.",
+      },
+      { type: "h2", text: "Where e-waste goes in Dubai" },
+      {
+        type: "p",
+        text: "Electronics should not ride in a bag with food waste and then be called recycled. Public routes exist, and they are not the same as a furniture truck.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Small items, cables and household batteries can go to a Smart Sustainability Oasis when they fit the slot. Locations and limits are in our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide)",
+          "Enviroserve runs The Recycling Hub in Dubai Industrial City for electronic and specialised waste. Check its current terms before you take a load there. Our [e-waste guide](/blog/e-waste-disposal-dubai) explains that option",
+          "A television, a computer or a printer in a clearance should be named in the photos so it is not buried under sofa cushions",
+        ],
+      },
+      {
+        type: "p",
+        text: "We do not claim that every electronic item we collect is delivered to one named plant. If you need a particular facility, use the public drop-off and check it yourself. If you need the item carried out of a tower, book the collection and say that it is e-waste.",
+      },
+      { type: "h2", text: "Why some items can't be reused" },
+      {
+        type: "p",
+        text: "Reuse fails for ordinary reasons. Passing those pieces on would hand the problem to someone else.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Broken frames, soaked chipboard and upholstery that is torn or heavily stained",
+          "Anything infested. That furniture is not reused, and it should be declared before we arrive",
+          "Mattresses that are soiled. Some mattresses can be recycled depending on condition and materials. Soiled or infested ones normally go for disposal",
+          "Hazardous leftovers: paint in bulk, chemicals, gas cylinders, fuel and medical waste. Those are not part of a mixed load at all",
+        ],
+      },
+      {
+        type: "p",
+        text: "A piece you hoped would be reused might not be, once we see it. We'll say so. Hope is not a condition report.",
+      },
+      { type: "h2", text: "How you can help: separate and describe" },
+      {
+        type: "p",
+        text: "You don't need to run a sorting line. A few distinctions change what we can do.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Point out what must be reused if it is clean enough, and what must not be passed on",
+          "Keep paint, chemicals and gas cylinders out of the pile and tell us they are there",
+          "Bag small electronics and cables together, rather than inside a black sack of clothes",
+          "Leave items that are wet or infested apart from anything you want considered for reuse",
+          "Say what a heavy bag contains. Tiles and books are not the same as cushions",
+        ],
+      },
+      {
+        type: "p",
+        text: "Completion photos show the space after we leave. They are not a certificate of where each item went.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Do you give recycling certificates?" },
+      {
+        type: "p",
+        text: "No. We don't issue recycling certificates or a manifest of weights. If a building or a company requires that paperwork, you need a collector who provides it. We will say so before you book, rather than imply that a photo of an empty room is the same document.",
+      },
+      { type: "h3", text: "Does everything get recycled?" },
+      {
+        type: "p",
+        text: "No. Reuse and recycling happen where the piece and the load allow it. The rest is disposed of through proper channels. Anyone who promises that a mixed house clearance is fully recycled is describing a result we cannot show you.",
+      },
+      { type: "h3", text: "Can I ask you to keep one item for reuse?" },
+      {
+        type: "p",
+        text: "Yes. Name it in the photos. If it is clean and usable, we'll try to pass it on. If it isn't, we'll tell you, and it will be disposed of with the rest rather than given to someone who didn't ask for a broken piece.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Industrial City: Enviroserve's recycling plant",
+        url: "https://dubaiindustrialcity.ae/media/press-release/enviroserve-launches-world-largest-integrated-e-waste-and-specialised-recycling-plant",
+      },
+      {
+        label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

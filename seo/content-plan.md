@@ -98,7 +98,7 @@ Two guides a day. Dates follow the PDF and can be shifted as a block. Each guide
 | 22 | Mon 07 Dec | #43 | Where to drop off used appliances in Dubai | where to drop off used appliances dubai | `/services/appliance-removal` | Medium | Verified: Dubai Festival Plaza page says ACE on the ground floor at Festival Plaza, Jebel Ali, takes batteries (except nickel-cadmium) and home and kitchen appliances. No size list, so confirm before a large item |
 | 22 | Mon 07 Dec | #44 | How to prepare a villa for sale in Dubai: what to clear | prepare villa for sale dubai | `/services/house-villa-clearance` | Medium | – |
 | 23 | Tue 08 Dec | #45 | Downsizing in Dubai: from a villa to an apartment | downsizing dubai | `/services/house-villa-clearance` | Medium | – |
-| 23 | Tue 08 Dec | #46 | What happens to junk after collection in Dubai? | what happens to junk after collection | `/services/junk-removal` | Medium | – |
+| 23 | Tue 08 Dec | #46 | What happens to junk after collection in Dubai? | what happens to junk after collection | `/services/junk-removal` | Medium | No disposal partners named. Stays with the published line: reuse and recycling where possible, proper disposal for the rest. No recycling certificates |
 | 24 | Wed 09 Dec | #47 | Treadmill disposal in Dubai: getting rid of a home gym | treadmill disposal dubai | `/services/junk-removal` | Medium | – |
 | 24 | Wed 09 Dec | #48 | Deceased estate clearance in Dubai: a gentle guide | deceased estate clearance dubai | `/services/house-villa-clearance` | Medium | Owner: sensitive-clearance process |
 | 25 | Thu 10 Dec | #49 | Balcony junk removal in Dubai towers: what can stay | balcony junk removal dubai | `/services/junk-removal` | Medium | – |
