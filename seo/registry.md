@@ -171,8 +171,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #44 | 22 | How to prepare a villa for sale in Dubai: what to clear (55) | `/blog/prepare-villa-for-sale-dubai-clearance` | prepare villa for sale dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-05 |
 | #45 | 23 | Downsizing in Dubai: from a villa to an apartment (49) | `/blog/downsizing-villa-to-apartment-dubai` | downsizing dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-06 |
 | #46 | 23 | What happens to junk after collection in Dubai? (47) | `/blog/what-happens-to-junk-after-collection-dubai` | what happens to junk after collection | C5 General junk | /services/junk-removal | Live 2026-12-06 |
-| #47 | 24 | Treadmill disposal in Dubai: getting rid of a home gym (54) | `/blog/treadmill-disposal-dubai` | treadmill disposal dubai | C5 General junk | /services/junk-removal | Planned |
-| #48 | 24 | Deceased estate clearance in Dubai: a gentle guide (50) | `/blog/estate-clearance-dubai` | deceased estate clearance dubai | C3 Property clearances | /services/house-villa-clearance | Planned |
+| #47 | 24 | Treadmill disposal in Dubai: getting rid of a home gym (54) | `/blog/treadmill-disposal-dubai` | treadmill disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-08 |
+| #48 | 24 | Deceased estate clearance in Dubai: a gentle guide (50) | `/blog/estate-clearance-dubai` | deceased estate clearance dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-08 |
 | #49 | 25 | Balcony junk removal in Dubai towers: what can stay (51) | `/blog/balcony-junk-removal-dubai` | balcony junk removal dubai | C5 General junk | /services/junk-removal | Planned |
 | #50 | 25 | Commercial waste rules in Dubai for small companies (51) | `/blog/dubai-business-waste-rules` | commercial waste rules dubai | C3 Property clearances | /services/office-clearance | Planned |
 | #51 | 26 | Outdoor furniture disposal in Dubai: sun and sea-air damage (59) | `/blog/outdoor-furniture-disposal-dubai` | outdoor furniture disposal dubai | C1 Furniture | /services/furniture-removal | Planned |

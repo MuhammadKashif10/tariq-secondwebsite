@@ -228,4 +228,6 @@ export const postPhotos: Record<string, Photo> = {
   "prepare-villa-for-sale-dubai-clearance": photos.villaPool,
   "downsizing-villa-to-apartment-dubai": photos.moversStreet,
   "what-happens-to-junk-after-collection-dubai": photos.recycling,
+  "treadmill-disposal-dubai": photos.moverCorridor,
+  "estate-clearance-dubai": photos.packingBox,
 };

@@ -6314,6 +6314,275 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "treadmill-disposal-dubai",
+    title: "Treadmill disposal in Dubai: getting rid of a home gym",
+    description:
+      "Treadmill disposal in Dubai: fold or dismantle it, decide if it is worth selling, deal with weights and benches, and book a lift or gate.",
+    date: "2026-12-08",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Treadmill disposal in Dubai usually comes down to two people, a folded or part-dismantled frame and a booked lift. A working machine in good condition may be worth selling first. A broken or dated one is a bulky item, and it is collected like one.",
+      },
+      {
+        type: "p",
+        text: "This guide is for the home gym that has turned into a clothes rail: the treadmill in the spare room, the multi-gym in the garage, the bench and plates on the balcony. It covers what makes them awkward, what to do before collection, and when a sale is worth the effort.",
+      },
+      {
+        type: "callout",
+        title: "Send the model plate with the photo",
+        body: "On WhatsApp, send a photo of the machine, its model plate and the route out. We reply with a fixed price before anything is booked, and you pay after the job.",
+      },
+      { type: "h2", text: "Why treadmills and multi-gyms are awkward" },
+      {
+        type: "p",
+        text: "A treadmill is not just heavy. It is heavy in an awkward shape, with the weight sitting low in the motor housing and a long deck that does not bend round a corner. A multi-gym is the opposite problem: lots of parts, cables and a weight stack, bolted into one tall frame.",
+      },
+      { type: "h3", text: "Weight, motor and folding frames" },
+      {
+        type: "ul",
+        items: [
+          "The motor end is the heavy end. It is the part that scrapes a lift wall or a stair edge if it is carried badly",
+          "Folding treadmills fold up, not smaller. Folded, they are taller and often still do not fit a small lift cabin standing up",
+          "Non-folding commercial-style machines are longer and heavier, and usually need the console and rails taken off",
+          "Multi-gyms, cable towers and power racks come apart. The weight stack comes out first, plate by plate",
+          "Ellipticals and exercise bikes have flywheels that make them far heavier than they look",
+        ],
+      },
+      {
+        type: "p",
+        text: "In [Dubai Sports City](/areas/dubai-sports-city) towers, the usual problem is a compact lift. In villas in Al Furjan or Jumeirah Golf Estates, it is a machine that was assembled in an upstairs room and never meant to come down the stairs.",
+      },
+      { type: "h2", text: "Before collection: unplug, fold, dismantle" },
+      {
+        type: "p",
+        text: "You do not have to take the machine apart. Doing a little beforehand makes the job quicker and the quote more accurate.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Unplug it and leave it unplugged for the day. Take out the safety key and put it somewhere you will not lose it if you are selling",
+          "Fold it if it folds, and engage the locking pin or latch. If the latch is broken, say so, because a deck that drops open on the stairs is a hazard",
+          "Photograph the model plate, usually near the motor cover or on the frame. That tells us the size and weight before we arrive",
+          "If you still have the manual or the tools that came with it, leave them out. Bolts on gym equipment are often a size nobody has in a kitchen drawer",
+          "Clear the route: shoes, mats, boxes and anything stored on or under the deck",
+          "Book the service lift in a tower, or tell the gate in a gated community, as you would for any large item",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our crews dismantle what needs dismantling, carry from any floor and sweep up. If a machine cannot come apart without damage, we will say so from the photos, and we will not promise it will fit a lift it clearly does not.",
+      },
+      { type: "h2", text: "Is it worth selling?" },
+      {
+        type: "p",
+        text: "Sometimes. Fitness equipment has a second-hand market, but it is the newer, working, well-known pieces that sell. A ten-year-old treadmill with a slipping belt mostly does not.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Worth listing: a working machine from a known brand, clean, with the safety key and a recent photo of it running",
+          "Worth listing: adjustable dumbbells, kettlebells and plates in good condition. They hold value and are easy to hand over",
+          "Usually not worth it: a treadmill with motor, belt or console faults, a rusted bench, or a multi-gym missing parts",
+          "Not worth it on a deadline: anything a buyer has to dismantle and carry from a tower themselves. Many will not turn up",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you do list it, give the sale a cut-off date. Our guide to [selling used furniture in Dubai](/blog/sell-used-furniture-dubai) explains where to list and when a sale stops being worth the effort. The same judgement applies to gym kit.",
+      },
+      { type: "h2", text: "Weights, plates and benches" },
+      {
+        type: "p",
+        text: "Free weights are small but dense. A box of plates can weigh more than the sofa beside it. Bags tear, and cardboard boxes collapse when they are lifted.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Group the weights in one place, on the floor, not in a single sack",
+          "Tell us roughly how much there is, by plate size or total weight if you know it",
+          "Take plates off the bar and the bench before the crew arrives, if you can",
+          "Rubber floor tiles and mats can go too. Stack them and say how many there are",
+          "Resistance bands, skipping ropes and yoga mats go with the general load",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the weights are worth keeping or selling, set them aside and label them. Anything not on the keep list is treated as part of the collection.",
+      },
+      { type: "h2", text: "Booking a removal in a tower or villa" },
+      {
+        type: "p",
+        text: "A treadmill is a standard [junk collection](/services/junk-removal) job, often alongside other items. Most of the planning is access.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Towers: book the service lift with building management, and check whether a contractor pass or move-out permit is needed. Our guide to a [junk pickup from a Dubai tower](/blog/junk-pickup-from-a-dubai-tower) covers lifts and loading bays",
+          "No lift, or a lift that is too small: tell us the floor and the stair width. Two people can carry most machines down several flights, part-dismantled",
+          "Villas: say which floor the machine is on and whether it has to pass a turn in the staircase. Garage gyms are usually the easiest job",
+          "Gated communities: give the gate the vehicle details if they ask for them",
+        ],
+      },
+      {
+        type: "p",
+        text: "The price depends on the size of the machine, the access and what else is going. Our [pricing page](/pricing) explains how a quote is built. Same-day collection is sometimes possible when a slot is free. It is never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Is a treadmill e-waste?" },
+      {
+        type: "p",
+        text: "It has a motor, a control board and a console, so treat it as electrical equipment, not as plain scrap. Small electricals and cables go to the routes in our [e-waste guide](/blog/e-waste-disposal-dubai). A whole treadmill is a bulky item, so most people book a collection rather than try to take it to a drop-off point themselves.",
+      },
+      { type: "h3", text: "Can you take a treadmill that does not fold?" },
+      {
+        type: "p",
+        text: "Yes, in most cases. Non-folding machines usually need the console and handrails removed so the deck can be carried on its side. Send photos of the machine and the route so we can say beforehand whether it will fit the lift.",
+      },
+      { type: "h3", text: "Should I remove the safety key?" },
+      {
+        type: "p",
+        text: "If you are selling or giving the machine away, keep the key with it, because a buyer needs it to run the treadmill. If it is being disposed of, the key does not matter, but unplug the machine before the crew arrives.",
+      },
+    ],
+  },
+  {
+    slug: "estate-clearance-dubai",
+    title: "Deceased estate clearance in Dubai: a gentle guide",
+    description:
+      "A gentle, practical guide to deceased estate clearance in Dubai: confirm authority first, find papers and keepsakes, decide together, then clear.",
+    date: "2026-12-08",
+    readMinutes: 7,
+    tag: "Moving",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Deceased estate clearance in Dubai should start with authority and documents, not with furniture. Confirm who is entitled to deal with the home and its contents, find the papers and keepsakes, and agree as a family what stays. Only then is anything cleared.",
+      },
+      {
+        type: "p",
+        text: "If you are reading this after losing someone, we are sorry. This guide is practical and short on purpose. It does not give legal advice, and it will not rush you. Most of these steps can wait until you are ready.",
+      },
+      {
+        type: "callout",
+        title: "No pressure to book",
+        body: "If it helps to know the cost, send photos on WhatsApp whenever you are ready. We reply with a fixed price. Nothing is booked until you say so, and payment is after the job.",
+      },
+      { type: "h2", text: "Before anything moves: legal authority and documents" },
+      {
+        type: "p",
+        text: "Contents of a home can be part of an estate. Before you sell, give away or clear anything, check who has the right to do it. That depends on the will, where it was registered, the person's circumstances and the court handling the estate. It is a question for the court or a lawyer, not for a clearance company.",
+      },
+      {
+        type: "ul",
+        items: [
+          "If the will was registered with the DIFC Courts' Wills Service, the DIFC Courts publish their probate process and the forms an executor uses",
+          "If there is a will registered elsewhere, or no will, ask the court dealing with the estate, or a lawyer in the UAE, what authority is needed",
+          "If the home was rented, speak to the landlord or agent early. They will want to know the timeline, and you will want to know theirs",
+          "If the home was owned, ask the lawyer or court what can be done with the property and its contents while the estate is settled",
+        ],
+      },
+      {
+        type: "p",
+        text: "We do not decide who is entitled to instruct a clearance, and we cannot advise on inheritance. If more than one person has a say, it is better that they agree in writing before the day than that a crew finds out at the door.",
+      },
+      { type: "h2", text: "Finding papers, valuables and keepsakes" },
+      {
+        type: "p",
+        text: "Search the home yourselves, or have someone you trust do it, before any clearance. People keep important things in unexpected places, and a clearance is the wrong time to find them.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Passports, Emirates ID, residence papers, bank cards and chequebooks",
+          "Title deeds, tenancy contracts, insurance policies, car documents and any letters from banks or courts",
+          "Jewellery, watches, cash and keys, including keys to cars, safes and storage units",
+          "Phones, laptops and tablets. They may hold photos and accounts the family needs, so keep them, even if they look old",
+          "Photographs, letters, prayer books, certificates and anything handwritten",
+        ],
+      },
+      {
+        type: "p",
+        text: "Check inside drawers, coat pockets, handbags, suitcases, books, the backs of wardrobes and the tops of cupboards. In older villas in [Jumeirah](/areas/jumeirah), [Al Garhoud](/areas/al-garhoud) and Al Barsha, check the maid's room, the outdoor store and the garage too. Boxes there are often decades old.",
+      },
+      {
+        type: "p",
+        text: "Before the clearance, agree with us what should happen if the crew comes across anything that looks personal or valuable. The simplest instruction is to set it aside for the family rather than load it.",
+      },
+      { type: "h2", text: "Deciding with family members" },
+      {
+        type: "p",
+        text: "Families are often in different countries, on different timelines, and feel differently about the same things. A few simple arrangements prevent most of the hard moments.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Agree who makes the final decision on the day. Others can contribute, but one person answers the crew's questions",
+          "Share photos of each room, so relatives abroad can say what they would like to keep",
+          "Give people a clear date to claim items. After that date, anything unclaimed is cleared, donated or sold",
+          "Mark items to keep with stickers or tape, and keep a written list as well",
+          "If two people want the same piece, leave it out of the clearance until they agree. That is the family's decision, not ours",
+        ],
+      },
+      {
+        type: "p",
+        text: "If no one can be in Dubai, a relative or agent here can give access while the rest of the family follows by phone. Our guide to [clearing a Dubai property from abroad](/blog/clear-dubai-property-from-abroad) covers keys, building permits and photos of the finished job.",
+      },
+      { type: "h2", text: "Donation, sale and respectful clearance" },
+      {
+        type: "p",
+        text: "Many families want the person's things to be used again rather than thrown away. Clothes, books and furniture in good condition can be donated, given to friends or sold.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Donation: charities accept some items and not others. Our guide to [donating furniture in Dubai](/blog/donate-furniture-dubai) explains what is usually accepted and how to arrange it",
+          "Sale: valuable pieces, such as antiques, art or jewellery, deserve a proper valuation rather than a quick listing",
+          "Friends and community: neighbours, colleagues and the person's place of worship may welcome some things, especially books and clothes",
+          "Clearance: what remains is collected and taken away",
+        ],
+      },
+      {
+        type: "p",
+        text: "For what remains, our [house and villa clearance](/services/house-villa-clearance) covers every room, the garage and the garden. The crew carries from any floor and sweeps up. Usable items are passed on where their condition allows, and the rest is disposed of properly. Nothing is dumped.",
+      },
+      {
+        type: "p",
+        text: "You do not have to be there. When the clearance is finished, we send photos of the empty rooms. Payment is after the job, by whatever method is easiest for you, agreed when you accept the quote, including from abroad.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can the clearance happen while family is abroad?" },
+      {
+        type: "p",
+        text: "Yes. Someone in Dubai, such as a relative, a friend or an agent, needs to let the crew in and know what is staying. The family agrees the scope and the price by photos or a video call, and receives photos of the rooms when the work is done.",
+      },
+      { type: "h3", text: "How soon should a loved one's home be cleared?" },
+      {
+        type: "p",
+        text: "There is no right time. A tenancy end date, a sale or a landlord's timeline may set a deadline. Otherwise, it is better to take the time to search properly and agree as a family than to clear in a hurry and regret it.",
+      },
+      { type: "h3", text: "Can we clear part of the home and leave the rest?" },
+      {
+        type: "p",
+        text: "Yes. Many families clear in stages: first the things nobody wants, and later the rooms that are harder to face. Tell us what is included in each visit, and we quote for that alone.",
+      },
+    ],
+    sources: [
+      {
+        label: "DIFC Courts: probate process for wills registered with the DIFC Courts Wills Service",
+        url: "https://www.difccourts.ae/difc-courts/services/probate/probate-process",
+      },
+      {
+        label: "DIFC Courts: Wills Service FAQs",
+        url: "https://difccourts.ae/about/faq/wills-faq",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
