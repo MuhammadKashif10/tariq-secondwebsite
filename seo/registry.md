@@ -173,8 +173,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #46 | 23 | What happens to junk after collection in Dubai? (47) | `/blog/what-happens-to-junk-after-collection-dubai` | what happens to junk after collection | C5 General junk | /services/junk-removal | Live 2026-12-06 |
 | #47 | 24 | Treadmill disposal in Dubai: getting rid of a home gym (54) | `/blog/treadmill-disposal-dubai` | treadmill disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-08 |
 | #48 | 24 | Deceased estate clearance in Dubai: a gentle guide (50) | `/blog/estate-clearance-dubai` | deceased estate clearance dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-08 |
-| #49 | 25 | Balcony junk removal in Dubai towers: what can stay (51) | `/blog/balcony-junk-removal-dubai` | balcony junk removal dubai | C5 General junk | /services/junk-removal | Planned |
-| #50 | 25 | Commercial waste rules in Dubai for small companies (51) | `/blog/dubai-business-waste-rules` | commercial waste rules dubai | C3 Property clearances | /services/office-clearance | Planned |
+| #49 | 25 | Balcony junk removal in Dubai towers: what can stay (51) | `/blog/balcony-junk-removal-dubai` | balcony junk removal dubai | C5 General junk | /services/junk-removal | Live 2026-12-09 |
+| #50 | 25 | Commercial waste rules in Dubai for small companies (51) | `/blog/dubai-business-waste-rules` | commercial waste rules dubai | C3 Property clearances | /services/office-clearance | Live 2026-12-09 |
 | #51 | 26 | Outdoor furniture disposal in Dubai: sun and sea-air damage (59) | `/blog/outdoor-furniture-disposal-dubai` | outdoor furniture disposal dubai | C1 Furniture | /services/furniture-removal | Planned |
 | #52 | 26 | Soil removal in Dubai: old sand and turf after landscaping (58) | `/blog/soil-turf-removal-dubai` | soil removal dubai | C4 Outdoor & renovation | /services/garden-waste-removal | Planned |
 | #53 | 27 | Hazardous waste disposal in Dubai: paint, chemicals, gas (56) | `/blog/hazardous-household-waste-dubai` | hazardous waste disposal dubai | C5 General junk | /services/junk-removal, /faq | Planned |

@@ -6583,6 +6583,257 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "balcony-junk-removal-dubai",
+    title: "Balcony junk removal in Dubai towers: what can stay",
+    description:
+      "Balcony junk removal in Dubai towers: what building rules allow outside, how to clear dead plants and broken furniture, and getting it to the lift.",
+    date: "2026-12-09",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Balcony junk removal in a Dubai tower is mostly about what your building allows outside and how the clutter gets back through the flat to the service lift. Furniture made for outdoor use and a few healthy plants usually stay. Boxes, broken appliances, old mattresses and dead pots should go.",
+      },
+      {
+        type: "p",
+        text: "A balcony is the easiest place to put something you have not decided about. In a tower, it is also the most visible. This guide covers why that matters, what usually comes off a balcony, and how to get it out without dragging soil through the living room.",
+      },
+      {
+        type: "callout",
+        title: "Photograph it from inside the flat",
+        body: "Send a photo of the balcony and one of the route to the front door on WhatsApp. We reply with a fixed price, and you pay after the job.",
+      },
+      { type: "h2", text: "Why balcony clutter becomes a problem" },
+      {
+        type: "p",
+        text: "Three things make a cluttered balcony more than an eyesore in a tower: the rules, the view from outside and safety.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Rules: Dubai's public hygiene penalty schedule, Executive Council Resolution No. 14 of 2015, lists a fine of AED 500 for leaving goods on a balcony in a way that spoils the appearance of the city. Dubai's waste rules were updated by Law No. 18 of 2024, so check the current amounts",
+          "Building rules: many towers add their own limits on what can be kept, hung or stored outside. Your owners' association or building management has the version that applies to you",
+          "Wind: light items, flattened boxes and plastic chairs can blow off a high balcony. On a windy day that is a danger to people below",
+          "Water and drains: soil, leaves and rotting cardboard block the balcony drain. Water then pools against the door or runs to the flat below",
+          "Inspection: a landlord's move-out check includes the balcony. Our guide to the [security deposit in Dubai](/blog/security-deposit-dubai-move-out-items) covers what tenants are often charged for",
+        ],
+      },
+      {
+        type: "p",
+        text: "We are not the authority on your building's rules. If you are unsure whether something can stay, ask building management before you buy a storage box for it.",
+      },
+      { type: "h2", text: "Typical balcony junk and how to clear it" },
+      {
+        type: "p",
+        text: "In [Dubai Marina](/areas/dubai-marina) and the towers around it, the pile tends to be the same few things, left there one at a time over a couple of years.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Moving boxes kept \"just in case\" until the sun made them brittle",
+          "A broken drying rack, a rusty barbecue or a cracked plastic table",
+          "An old mattress or a sofa cushion put out to air and never brought back",
+          "A dead fan, a heater or a small appliance waiting to be repaired",
+          "Bikes, scooters and children's toys that have outgrown the flat",
+          "Leftover tiles, paint tins or offcuts from a renovation",
+        ],
+      },
+      {
+        type: "p",
+        text: "Most of this is an ordinary [junk collection](/services/junk-removal). Two exceptions: paint, chemicals and gas cylinders are hazardous and stay out of a mixed load, and renovation leftovers in quantity are debris, not junk. Tell us what is there so we can say which is which.",
+      },
+      {
+        type: "p",
+        text: "If the balcony furniture is still sound, sell or give it away first. If it has cracked in the sun or rusted in the sea air, it is part of the clear-out.",
+      },
+      { type: "h2", text: "Dead plants, pots and soil" },
+      {
+        type: "p",
+        text: "Plants are the part of a balcony clear-out that makes the most mess. A dead palm in a large pot can weigh more than a chair, and a split bag of soil spreads across a floor in seconds.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Let pots dry out for a few days before the collection. Wet soil is heavier and drips",
+          "Pull out dead plants and bag them separately from the soil",
+          "Tip loose soil into strong bags, half full, and tie them. Full bags of soil are too heavy to carry safely",
+          "Stack empty pots inside each other. Say if any are ceramic or stone, because those are heavy",
+          "Leave a dust sheet or old towel by the balcony door for the route through the flat",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not tip soil or plant waste into the balcony drain or over the edge. Both cause problems for neighbours below, and the second can be dangerous.",
+      },
+      { type: "h2", text: "Getting it through the flat and lift" },
+      {
+        type: "p",
+        text: "Everything on a tower balcony has to come back through the living room, along the corridor and down in a lift. That is the real job, more than the loading.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Book the service lift with reception or building management, and ask whether a contractor pass is needed",
+          "Measure anything large against the balcony door. If it went out through a sliding door, it should come back the same way, but check before the day",
+          "Clear a path from the balcony door to the front door, and move rugs that soil can be walked into",
+          "Never lower anything from a balcony on a rope. It is dangerous, and buildings will not allow it",
+        ],
+      },
+      {
+        type: "p",
+        text: "In [Motor City](/areas/motor-city) and other mid-rise communities, the lift is often smaller than in a Marina tower. Send photos so we can tell you beforehand if a piece has to come apart to fit. Crews carry from any floor and sweep up after themselves, the balcony included.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I store items on my balcony in Dubai?" },
+      {
+        type: "p",
+        text: "Outdoor furniture and plants in good order are normally fine. Storing boxes, appliances or goods in a way that spoils the building's appearance can lead to a fine, and many towers set stricter rules of their own. Check with your building management.",
+      },
+      { type: "h3", text: "Can you clear only the balcony?" },
+      {
+        type: "p",
+        text: "Yes. A balcony on its own is a common small job. The price depends on what is there and the access, so photos of the balcony and the route out are enough for a quote.",
+      },
+      { type: "h3", text: "Do you take soil and plant pots?" },
+      {
+        type: "p",
+        text: "Yes, if the soil is bagged and the pots are emptied or stacked. Say roughly how many bags and pots there are, because soil is heavy and it changes what a load holds.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015 (public hygiene violations and penalties)", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+    ],
+  },
+  {
+    slug: "dubai-business-waste-rules",
+    title: "Commercial waste rules in Dubai for small companies",
+    description:
+      "Commercial waste rules in Dubai for small companies: what Law No. 18 of 2024 expects, sorting waste, choosing a collector and one-off clear-outs.",
+    date: "2026-12-09",
+    readMinutes: 6,
+    tag: "Dubai guide",
+    relatedService: "office-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Commercial waste rules in Dubai make a business responsible for its own waste, from where it is produced to where it is disposed of. In practice, a small company should sort its waste, use collectors and transporters who are authorised for that type of waste, and never leave anything outside the designated places.",
+      },
+      {
+        type: "p",
+        text: "This is a summary for owners and office managers, not legal advice. The rules change, and the details depend on your activity and your licence. The sources at the end of this guide are where to check the current text.",
+      },
+      {
+        type: "callout",
+        title: "One-off clear-out, not a bin contract",
+        body: "For old furniture, IT and a one-off office clear-out, send photos on WhatsApp. We reply with a fixed price. Routine daily or weekly waste collection is a different service, covered below.",
+      },
+      { type: "h2", text: "The legal framework: Law No. 18 of 2024" },
+      {
+        type: "p",
+        text: "Dubai's main waste law is Law No. 18 of 2024 Regulating Waste Management. Administrative Resolution No. 34 of 2026 regulates waste management under it. Older penalty schedules, such as Executive Council Resolution No. 14 of 2015, are still published on the Dubai Legislation Portal.",
+      },
+      {
+        type: "ul",
+        items: [
+          "No one may dump, discard or otherwise dispose of waste in public places or in places other than those designated for it. Vacant plots count as public places",
+          "A waste producer must transport the waste from its activities to disposal sites using authorised vehicles",
+          "The law allows fines of up to AED 500,000, doubled for a repeat within a year, with the specific amounts set by resolution",
+        ],
+      },
+      {
+        type: "p",
+        text: "For a small company, the practical meaning is simple. Your waste is your responsibility until it reaches a proper site, even if someone else carries it. Our guide to the [rules on dumping furniture next to a bin](/blog/dumping-furniture-next-to-bin-dubai-rules) lists the published penalty amounts.",
+      },
+      { type: "h2", text: "Sorting waste at your premises" },
+      {
+        type: "p",
+        text: "Dubai Municipality publishes a Waste Segregation Guide that asks waste to be separated at source. For an office, a shop or a small workshop, that starts with a few clear streams.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Recyclables: dry paper, cardboard, plastics and cans, kept clean and apart from food waste",
+          "General waste: what cannot be recycled",
+          "Electronic waste: computers, monitors, cables and printers, never in general bins",
+          "Hazardous waste: chemicals, solvents, paint in quantity, used oil, batteries in quantity and anything with a hazard label",
+        ],
+      },
+      {
+        type: "p",
+        text: "Check what bins your building or business centre provides. In a tower in [Business Bay](/areas/business-bay), the landlord usually runs the bin room and decides what goes where. In a standalone unit in Al Quoz, you may need to arrange collection yourself.",
+      },
+      { type: "h2", text: "Using approved collectors, and what to ask any provider" },
+      {
+        type: "p",
+        text: "Dubai Municipality's services include a service for establishments' waste collection and transport and the approval of contracts with specialised companies, linked to issuing or renewing a trade or tourism licence. Ask the municipality or your licensing authority whether it applies to your activity.",
+      },
+      {
+        type: "p",
+        text: "For hazardous waste, the rules are stricter. The municipality's technical guidelines make the waste generator responsible for checking the transporter's credentials against its published list of approved hazardous waste transporters.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Which waste types does your licence or approval cover?",
+          "Where does the waste go after collection, and is that a designated site?",
+          "Can you show the approval for hazardous waste, if we have any?",
+          "What paperwork do we get after each collection?",
+          "What happens to electronic waste and to anything that holds data?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep the answers, the contract and any collection records together. If your landlord, auditor or the municipality asks how your waste is handled, that file is your answer.",
+      },
+      { type: "h2", text: "Bulky and one-off items vs routine waste" },
+      {
+        type: "p",
+        text: "Routine waste is the daily or weekly bags and recycling. It needs a regular arrangement, usually through the building or a waste collection contract. One-off waste is different: old desks, chairs, filing cabinets, display units, a broken fridge or the contents of a store room.",
+      },
+      {
+        type: "ul",
+        items: [
+          "One-off furniture and fittings: a clearance company that collects and takes the items for reuse, recycling or proper disposal",
+          "Electronic equipment: wipe or remove storage first. Our guide to [IT asset disposal](/blog/it-asset-disposal-dubai) explains the steps",
+          "Warehouse stock, pallets and racking: covered in our [warehouse clearance guide](/blog/warehouse-clearance-dubai)",
+          "Renovation debris: tiles, plasterboard and rubble go through construction waste routes, not general bins",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [office clearance](/services/office-clearance) is a one-off job. We collect furniture, fittings and mixed junk, carry from any floor and sweep up. Usable items are reused where possible, and the rest is disposed of properly. We do not issue waste manifests or recycling certificates, and we do not handle hazardous waste. If you need those, use a specialist.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Do licence renewals require a waste contract?" },
+      {
+        type: "p",
+        text: "It depends on your activity. Dubai Municipality lists a service for approving establishments' waste collection contracts in connection with issuing or renewing a trade or tourism licence. Ask the municipality or your licensing authority before renewal whether your business needs one.",
+      },
+      { type: "h3", text: "Can we put office furniture out with the building's bins?" },
+      {
+        type: "p",
+        text: "No. Bulky items left beside bins count as waste left outside the designated place, and building management may charge to remove them. Book a collection instead.",
+      },
+      { type: "h3", text: "Who is responsible if a collector dumps our waste?" },
+      {
+        type: "p",
+        text: "The law treats the producer as responsible for getting waste to a proper site through authorised transport. Choose a collector who can answer the questions above, and keep the records. If you are unsure of your position, ask a lawyer.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+      { label: "Dubai Legislation Portal: Administrative Resolution No. 34 of 2026 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Administrative%20Resolution%20No.%20%2834%29%20of%202026%20Regulating%20Waste%20Management.html" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+      { label: "Dubai Municipality: services (establishments' waste collection contracts)", url: "https://www.dm.gov.ae/dubai-municipality-services/" },
+      { label: "Dubai Municipality: Waste Segregation Guide", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Municipality: Technical Guidelines on Hazardous Waste Collection and Transport", url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/22-Technical-Guidelines-on-Hazardous-Waste-Collection-Transport.pdf" },
+      { label: "Dubai Municipality: approved hazardous waste transporters (July 2025)", url: "https://www.dm.gov.ae/wp-content/uploads/2025/07/Approved-Hazardous-Waste-Transporters-2025Jul17.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
