@@ -6834,6 +6834,214 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: approved hazardous waste transporters (July 2025)", url: "https://www.dm.gov.ae/wp-content/uploads/2025/07/Approved-Hazardous-Waste-Transporters-2025Jul17.pdf" },
     ],
   },
+  {
+    slug: "outdoor-furniture-disposal-dubai",
+    title: "Outdoor furniture disposal in Dubai: sun and sea-air damage",
+    description:
+      "Outdoor furniture disposal in Dubai: how sun and sea air wreck rattan, metal and cushions, and when a set should be repaired or collected.",
+    date: "2026-12-10",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Outdoor furniture disposal in Dubai is usually the end of a set that the sun, the sand and the sea air have already finished. Faded cushions, split rattan and pitted aluminium are not a repair job if the frame has gone soft or the welds have opened. If the frame is still sound, replace the fabric and keep it.",
+      },
+      {
+        type: "p",
+        text: "This is about the furniture itself. What a tower allows you to store on a balcony, and how mixed clutter gets to the lift, is in our guide to [balcony junk removal](/blog/balcony-junk-removal-dubai). A villa garden is a different carry: the set comes out through a side gate, not a passenger lift.",
+      },
+      {
+        type: "callout",
+        title: "Show the frame, not just the cushions",
+        body: "Send a photo of the whole set and a close-up of any split frame or rust, on WhatsApp. We reply with a fixed price. You pay after we collect it.",
+      },
+      { type: "h2", text: "How Dubai's climate wears outdoor furniture" },
+      {
+        type: "p",
+        text: "Three things do the damage, and they do not work at the same speed everywhere.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sun: fabric fades and plastic weave goes brittle. A set that looked fine in October can crack when you sit on it in July",
+          "Sand: grit works into hinges and into the weave, so folding chairs seize and synthetic rattan frays",
+          "Sea air: on the coast, salt pits bare metal and stains cushions even when the furniture lives under a cover",
+        ],
+      },
+      {
+        type: "p",
+        text: "On [Palm Jumeirah](/areas/palm-jumeirah) and in JBR, salt is the usual reason a two-year-old set is already finished. Around the lakes in [Emirates Living](/areas/emirates-living), and in Dubai Hills Estate, it is more often sun and irrigation spray on frames that were left out all summer.",
+      },
+      { type: "h2", text: "Repair, reuse or replace?" },
+      {
+        type: "p",
+        text: "Look at the frame before you look at the cushions. Cushions are cheap to replace. A failed frame is the piece you are disposing of.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Keep it: the frame is solid, the weave is intact, and only the covers are faded. New covers are a furniture decision, not a clearance",
+          "Pass it on: it is clean, stable and someone you know wants it. Don't leave it on the pavement as a gift",
+          "Clear it: the weave has split, the welds have opened, the timber is soft, or the metal leaves rust on your hands",
+        ],
+      },
+      {
+        type: "p",
+        text: "A set you would not sit on should not go to another home. That includes anything with a collapsed seat or a sharp broken end. A cover does not reverse that. Covers slow the fading. They do not fix a split weave or a joint that has already opened.",
+      },
+      { type: "h2", text: "Materials and what to do with each" },
+      { type: "h3", text: "Rattan and synthetic weave" },
+      {
+        type: "p",
+        text: "Natural rattan dries out and snaps. Synthetic weave lasts longer, then frays into sharp strands. If the strands are only loose at the edges, it can often be kept. If the seat has opened, bag the loose strands so they don't trail through a doorway, and treat the chair as waste.",
+      },
+      { type: "h3", text: "Metal and aluminium" },
+      {
+        type: "p",
+        text: "Aluminium frames pit and go white. Steel rusts at the joints. A light surface mark is not a reason to throw a set away. An open weld, a bent leg or a frame that rocks is. Metal can be recycled when it is separated from fabric and plastic weave. You don't have to strip it yourself. Say what the frame is made of when you send the photo.",
+      },
+      { type: "h3", text: "Cushions and parasols" },
+      {
+        type: "p",
+        text: "Cushions are bulky and they hold sand and moisture. If they are only faded, wash them and reuse the covers. If they are torn, mouldy or soaked, bag them. They are not garden waste. A parasol with a sound pole and a rotten canopy can be split: keep or bin the fabric, and decide on the pole separately. Don't leave an open parasol where the wind can take it.",
+      },
+      { type: "h2", text: "Getting a set off a tower balcony" },
+      {
+        type: "p",
+        text: "The furniture has to come back through the flat. Measure the balcony door and the lift before you assume a three-seat sofa will turn. Legs and loose arms come off inside the apartment, not in the corridor.",
+      },
+      {
+        type: "p",
+        text: "Building rules on what may stay outside are in the balcony guide. This part is only the carry. Book the service lift if the building wants one, and don't stage the set in the lobby. Our [furniture removal](/services/furniture-removal) crew dismantles what it needs to and carries it from the balcony. A villa set leaves by the garden gate. Tell us which you have.",
+      },
+      {
+        type: "p",
+        text: "Cushions and a rotten parasol can travel with the frames. Soil, dead plants and palm fronds are [garden waste](/services/garden-waste-removal), and they should be piled separately so they are not stuffed into the sofa.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can outdoor furniture go with garden waste?" },
+      {
+        type: "p",
+        text: "The plants, soil and cuttings can. The chairs, the table and the cushions are furniture. If both are going, send one photo of each pile. We can take them in the same visit when the photos show both, but they are not the same material.",
+      },
+      { type: "h3", text: "Is sun-faded furniture worth selling?" },
+      {
+        type: "p",
+        text: "Only if the frame is solid and the seats are safe. Faded covers alone are not a reason to scrap a set, and a split frame is not a bargain for someone else. If you are unsure, look at the joints. If they move when they should not, clear it.",
+      },
+      { type: "h3", text: "Can you collect from a beachfront villa the same day?" },
+      {
+        type: "p",
+        text: "Sometimes, when a slot is free. It isn't guaranteed. If you are replacing the set before guests arrive, book the collection before the delivery, and say if the gate is narrow.",
+      },
+    ],
+  },
+  {
+    slug: "soil-turf-removal-dubai",
+    title: "Soil removal in Dubai: old sand and turf after landscaping",
+    description:
+      "Soil removal in Dubai after landscaping: how to bag sand and old turf so they can be carried, and why weight and access set the quote.",
+    date: "2026-12-10",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "garden-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Soil removal in Dubai is a weight job, not a green-waste job. Old sand, a stripped lawn and the turf a landscaper has rolled up are heavier than a pile of cuttings that looks the same size. Bag them so they can be carried, keep them off the road, and show the amount in a photo before anyone prices the visit.",
+      },
+      {
+        type: "p",
+        text: "Grass, hedge cuttings and palm fronds are covered in our [garden waste guide](/blog/garden-waste-collection-dubai). This page is the spoil left after landscaping: soil, sand, stone and turf. We take those. The service prices them by weight and by how far the pile sits from the truck. What goes into a quote is on our [pricing page](/pricing). There is no dirham figure here.",
+      },
+      {
+        type: "callout",
+        title: "One wide photo of the pile",
+        body: "Send a photo of the soil, sand or rolled turf on WhatsApp, and say how far it is from where a truck can stop. We reply with a fixed price. You pay after the load is gone.",
+      },
+      { type: "h2", text: "Why soil and sand are a heavy load" },
+      {
+        type: "p",
+        text: "A wheelbarrow of dry sand looks modest and is already a two-person lift once it is in sacks. Wet soil, after irrigation or a rare rain, is heavier again. The volume on the truck is small. The effort is not.",
+      },
+      {
+        type: "p",
+        text: "That is why a photo of 'a bit of soil' is not enough. Stand back so the pile's width and height are clear, and put something familiar beside it, such as a spade or a planter. Say whether it is dry sand, wet planting soil, or mixed with stone.",
+      },
+      {
+        type: "p",
+        text: "Don't put soil or sand in a household bin. The bin splits, and the collection crew for household waste will often leave it. Don't dump it on a vacant plot or the verge. Keep it inside your boundary until it is loaded.",
+      },
+      { type: "h2", text: "Bagging soil, sand and stone" },
+      {
+        type: "p",
+        text: "Loose soil cannot be carried cleanly through a side gate, a villa lobby or a lift. Strong sacks, not thin bin liners, are what make the job possible.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Use woven sacks. Double them if the only bags you have are light",
+          "Fill each sack so one person can lift it. A sack you have to drag is too heavy, and it will split",
+          "Stop well short of the top. Soil shifts and bursts a bag that looked fine when you tied it",
+          "Keep stones and broken edging in separate sacks from fine sand, so a sharp edge does not cut the bag",
+          "Stack the sacks in one place near the gate, on boards if the paving has to stay clean",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the pile is still loose when we arrive, say so in the photos. Bagging can be part of the visit when it is included in the price. A mountain of loose sand with nowhere to stack sacks needs to be seen before we agree a time.",
+      },
+      { type: "h2", text: "Natural turf and artificial grass" },
+      {
+        type: "p",
+        text: "Natural turf that has been cut and rolled is heavy because of the soil in the roots. Leave it in rolls if the landscaper rolled it. Don't try to fold a wet roll into a small bag. A few rolls beside the gate are easier to load than a heap that has been kicked apart.",
+      },
+      {
+        type: "p",
+        text: "Artificial grass is different. It is a plastic mat with sand and rubber infill caught in it. Roll it, tape the roll so it does not unroll in the truck, and shake what sand you can onto a sheet first so you are not lifting the infill twice. It is bulky even when it looks thin. Tell us the approximate length of the roll.",
+      },
+      {
+        type: "p",
+        text: "We don't lay the new lawn, and we don't cut the old one out of the ground. The landscaper lifts it. We remove what they have already lifted.",
+      },
+      { type: "h2", text: "Coordinating with the landscaper" },
+      {
+        type: "p",
+        text: "Book the collection for the day the landscaper finishes, or the morning after, so the spoil is not sitting across the drive while the new planting starts. Ask the landscaper whether taking the waste away is already in their price. If it is not, that is the gap we fill.",
+      },
+      {
+        type: "ul",
+        items: [
+          "In [Arjan](/areas/arjan), landscaping waste often appears behind the podium, not on a villa lawn. Say whether the pile is at ground level or has to come down a ramp",
+          "In Emirates Living and Dubai Hills Estate, the usual job is a villa side yard. A single pile by the gate is faster than three piles around the pool",
+          "If the truck cannot enter the community at the time the landscaper finishes, agree a holding spot inside your plot, not on the shared road",
+          "Palm fronds from the same job can go with the soil if they are bundled. They are not a substitute for bagging the sand",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [garden waste removal](/services/garden-waste-removal) loads soil, sand, old turf, planters and the cuttings from the same tidy-up. Same-day is sometimes possible when a slot is free. It isn't guaranteed if the landscaper is already on site and the spoil is still in the ground.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can you take soil from a roof terrace?" },
+      {
+        type: "p",
+        text: "Yes, if it is bagged so it can be carried, and you tell us the floor and the route to the lift or the stairs. Loose soil in a roof planter is not a load we can tip into the corridor. Empty the planter into sacks first, or include that bagging in the photos so it is in the price. We don't leave soil in the lift.",
+      },
+      { type: "h3", text: "Can soil go in the garden waste bins?" },
+      {
+        type: "p",
+        text: "No. Community bins and green-waste bags are for cuttings, not for sand and stone. A few litres of spent compost from a pot is not the same as a bed of soil. If you are unsure what your community collects, ask them, and keep the heavy material for a pickup.",
+      },
+      { type: "h3", text: "Do you remove the irrigation pipes as well?" },
+      {
+        type: "p",
+        text: "We take pipes and edging that the landscaper has already lifted and stacked. We don't dig them out, and we don't cap a live irrigation line. That stays with the landscaper.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
