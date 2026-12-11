@@ -7042,6 +7042,230 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "hazardous-household-waste-dubai",
+    title: "Hazardous waste disposal in Dubai: paint, chemicals, gas",
+    description:
+      "Hazardous waste disposal in Dubai for paint, chemicals and gas cylinders: what stays out of a junk load, and who to ask before you throw it out.",
+    date: "2026-12-11",
+    readMinutes: 5,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Hazardous waste disposal in Dubai, for the tins and cylinders in a garage, is not a junk-removal job. Paint, solvents, pesticides, fuel and gas cylinders stay out of a mixed load. The rest of the garage can still be cleared once those items are separated and you know where they should go.",
+      },
+      {
+        type: "p",
+        text: "The short version of what we cannot take is on our [questions page](/faq). This guide is where those items go instead, and how to store them until then. It is not a list of shop addresses we have not checked.",
+      },
+      {
+        type: "callout",
+        title: "Photograph the safe pile only",
+        body: "Send a photo of the furniture and bags that are not hazardous, on WhatsApp, and say if paint or a cylinder is still in the room. We reply with a fixed price for what we can take. You pay after that job.",
+      },
+      { type: "h2", text: "What counts as hazardous at home" },
+      {
+        type: "p",
+        text: "Dubai Municipality's waste classification guide treats several ordinary garage items as household hazardous waste. You do not need a laboratory to recognise them.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Used paints, thinners and solvents, including a tin that is almost empty",
+          "Pesticide and chemical containers",
+          "Fuel, engine oil and other vehicle fluids",
+          "Gas cylinders, including LPG, and aerosols that are still pressurised",
+          "Batteries, fluorescent tubes and other mercury bulbs. Batteries have their own route, in our [battery guide](/blog/where-to-dispose-batteries-in-dubai)",
+          "Asbestos and medical waste, including needles. Those are not a household bag we will open and sort",
+        ],
+      },
+      {
+        type: "p",
+        text: "A dried, empty cardboard box from a paint delivery is ordinary waste. The tin, if it still has paint or solvent in it, is not. When you are not sure, leave it out of the pile and ask. A label you cannot read is a reason to leave the container where it is.",
+      },
+      { type: "h2", text: "Why these can't go in a mixed junk load" },
+      {
+        type: "p",
+        text: "They leak, they can ignite, and they contaminate everything they touch. A crew cannot put a cylinder or a tin of thinner on a truck with sofas and bags and call the load ordinary junk.",
+      },
+      {
+        type: "p",
+        text: "Hiding them in a black sack does not change that. Tell us they are there. We will leave them, and we will still collect the furniture, the boxes and the other items that are safe. Our [garage clearance guide](/blog/garage-clearance-dubai) is the place for sorting the rest of the room.",
+      },
+      {
+        type: "p",
+        text: "What can still go is the ordinary garage: shelves, a rusty bicycle, bags of clothes, a broken chair, cardboard. What stays is anything that can spill, burn or leak. If a sack feels wet or smells of solvent, do not add it to the photo as 'just bags'. Open it, or leave it out and say you have not checked it.",
+      },
+      { type: "h2", text: "Official and retailer routes" },
+      {
+        type: "p",
+        text: "There is no single public counter we can send every tin to. The published routes depend on the material.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Paint and pesticide containers: Dubai Municipality's Waste Segregation Guide says the household should contact an approved hazardous-waste collection company. It does not list those tins as something for a Smart Sustainability Oasis slot",
+          "Gas cylinders: return them to the supplier. They are listed among cylinders that are not ordinary recyclable metal. We do not collect them",
+          "Used engine oil: the same segregation guide points used oil to used-oil collectors, not to the household bin",
+          "Small electronics and ordinary household batteries: the Oasis network and the routes in the battery guide and our [e-waste guide](/blog/e-waste-disposal-dubai). A swollen battery is not a tin of paint, and it still does not go in the rubbish",
+        ],
+      },
+      {
+        type: "p",
+        text: "For a few household tins, call Dubai Municipality on 800900 and ask what applies to the items and the amount you have. Arrangements change, and a phone call is better than a guessed address. A business with drums, not a shelf of leftover paint, is a different process: Dubai Municipality's hazardous-waste disposal guideline is written for licensed establishments and uses a waste-disposal permit. That is not the route for one garage.",
+      },
+      { type: "h2", text: "Storing safely until disposal" },
+      {
+        type: "p",
+        text: "Until you have a destination, keep the items where they cannot spill onto the clearance pile.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Leave products in their own containers, lids tight, labels readable",
+          "Do not mix leftovers to save space, and do not pour them down a drain or onto sand",
+          "Stand cylinders upright, valves closed, out of the sun and away from the truck route",
+          "Keep fuel away from chargers, power tools and anything that sparks",
+          "In a villa garage in Mirdif or Arabian Ranches, that usually means one corner, not the pile by the door. In Al Quoz, a workshop shelf of chemicals is the business route, not a house clearance",
+        ],
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take old paint?" },
+      {
+        type: "p",
+        text: "No. Not a full tin, and not a stack of them. Dried empty cardboard packaging can go with ordinary waste. Liquid paint, thinner and solvent stay behind for a hazardous-waste route. If you are holding one almost-empty tin and are unsure, ask 800900 rather than hiding it in a bag.",
+      },
+      { type: "h3", text: "Can empty paint tins go in the bin?" },
+      {
+        type: "p",
+        text: "Only if they are truly empty and dry, and your building allows them with household waste. A tin that still sloshes is not empty. Metal containers that held chemicals are listed separately from ordinary cans in the segregation guide. When in doubt, keep them with the paint.",
+      },
+      { type: "h3", text: "What if the cylinder belongs to the landlord?" },
+      {
+        type: "p",
+        text: "Leave it. Do not put a landlord's cylinder on a clearance list. Ask them which supplier collects it. We will not take it to make the garage look empty.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), paint, pesticides and cylinders",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+      {
+        label: "Dubai Municipality: Technical Guidelines No. 5, Waste Classification (household hazardous waste)",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2022/01/Technical-Guidelines-no.5-Waste-Classification.pdf",
+      },
+      {
+        label: "Dubai Municipality: Technical Guideline No. 8, Disposal of Hazardous Waste (November 2025), for business generators",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2025/11/Technical-Guideline-No-8-Hazardous-Waste-Disposal-November-2025.pdf",
+      },
+    ],
+  },
+  {
+    slug: "holiday-home-furniture-replacement-dubai",
+    title: "Holiday home furniture replacement in Dubai",
+    description:
+      "Holiday home furniture replacement in Dubai: when to swap sofas and mattresses between guests, and how to time removal with the next check-in.",
+    date: "2026-12-11",
+    readMinutes: 5,
+    tag: "Moving",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Holiday home furniture replacement in Dubai is a short gap between guests, not a tenancy handover. You swap the sofa, the bed or the mattress that no longer survives another check-in, and the apartment has to be ready again the same day or the next. The old piece has to leave before the new one arrives.",
+      },
+      {
+        type: "p",
+        text: "This is not a long-let turnaround between tenants, and it is not a guide to clearing a home from overseas. Those are different jobs. Here the furniture is on a guest calendar, usually in a tower in JBR, Dubai Marina, Downtown Dubai or a short-stay flat in Al Garhoud.",
+      },
+      {
+        type: "callout",
+        title: "Book the gap, not the guess",
+        body: "Send a photo of the piece that is going, on WhatsApp, with the floor, the lift and the hour the next guest arrives. We reply with a fixed price. You pay after the collection.",
+      },
+      { type: "h2", text: "Signs it is time to refresh" },
+      {
+        type: "p",
+        text: "Replace what a guest will notice, not the whole apartment on a schedule nobody published.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A mattress that sags, smells, or is stained. There is no official guest-count we can cite for when a holiday-home mattress must be changed. Use condition",
+          "A sofa with a torn arm or a cushion that will not recover. Covers can be washed. A failed frame cannot",
+          "A dining set that wobbles, or outdoor chairs on a Marina balcony that the sun has split",
+          "Anything with bed bugs. Do not pass that to the next guest. Say so before you book a collection",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the piece is still sound, keep it. A refresh is the tired item, not a new interior every month. On a four-hour gap between guests, one mattress is realistic. A sofa plus a bed plus a balcony set is not, unless the collection was booked before checkout and the building has already given you the lift.",
+      },
+      { type: "h2", text: "Coordinating removal with delivery and guest calendars" },
+      {
+        type: "p",
+        text: "The old furniture has to be out before the new delivery, and both have to finish before the cleaner and the guest. One service lift cannot hold two crews and a housekeeping trolley in the same half hour.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Look at the calendar first. The empty window is after checkout and before the next check-in",
+          "Book the collection at the start of that window, not at the end",
+          "Book the new delivery after the collection, with time to place it and for the apartment to be cleaned",
+          "If the window is only a few hours, say so. A single mattress is a different job from a sofa and a bed on the same morning",
+        ],
+      },
+      {
+        type: "p",
+        text: "Same-day collection is sometimes possible when a slot is free. It isn't guaranteed. Don't promise a guest a new bed if the collection is not already booked.",
+      },
+      { type: "h2", text: "Building rules for frequent bulky deliveries" },
+      {
+        type: "p",
+        text: "Towers treat a sofa as a move, even when you do it every few months. In [JBR](/areas/jumeirah-beach-residence), and in Marina and Downtown towers, that usually means a service lift, a time slot, and sometimes protection on the lift walls. How to book that is in our guide to [getting bulky items out of a tower](/blog/junk-pickup-from-a-dubai-tower).",
+      },
+      {
+        type: "p",
+        text: "A co-host or the building can meet the crew if you send the access details ahead. We need someone who can open the door. Completion photos are sent when the piece is gone, which is the record most hosts keep. We don't promise a paper receipt.",
+      },
+      {
+        type: "p",
+        text: "Don't leave the old sofa in the corridor between checkout and our arrival. Housekeeping cannot work around it, and the building will not treat a holiday let as an exception. If the next guest is already in the lift queue, the piece is late.",
+      },
+      { type: "h2", text: "Mattress hygiene and replacement cycles" },
+      {
+        type: "p",
+        text: "We could not find a Dubai rule that says a holiday-home mattress must be replaced after a set number of guests or months. Don't invent one for a listing. Replace it when it is stained, sagging, smelling, or part of a pest problem, and follow any house rule your building actually gives you in writing.",
+      },
+      {
+        type: "p",
+        text: "A mattress comes out of the bedroom, not via the balcony. [Mattress removal](/services/mattress-removal) collects it from the room, and the bed frame can go in the same visit if that is worn out too. Tell us if you want it wrapped. The new mattress should arrive after the old one has left, so the bedroom is not holding both.",
+      },
+      {
+        type: "p",
+        text: "Sofas and beds that are only being replaced, not a full clear-out, are [furniture removal](/services/furniture-removal). One item is a normal job. You do not have to strip the apartment.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can removal and delivery happen on the same slot?" },
+      {
+        type: "p",
+        text: "Not in the same lift booking, if the building gives you one slot. Put the collection first and the delivery after. On a day with a long gap between guests, both can happen the same day if each team has its own time. Agree that with the building before you tell the guest the bed is new.",
+      },
+      { type: "h3", text: "Can a co-host handle it without me there?" },
+      {
+        type: "p",
+        text: "Yes, if they can open the apartment and know which piece goes. Send them the photo you sent us, so the right sofa leaves. We send completion photos to you.",
+      },
+      { type: "h3", text: "Do you take the old furniture if I am keeping the apartment furnished?" },
+      {
+        type: "p",
+        text: "Yes. Point out the one piece, or the few pieces, that are being replaced. We leave the rest. Say if the new items are already in the hall so we don't take those.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
