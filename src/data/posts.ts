@@ -7266,6 +7266,228 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "dining-table-disposal-dubai",
+    title: "Dining table disposal in Dubai: glass, marble and wood",
+    description:
+      "Dining table disposal in Dubai for glass, marble and wood: wrap the top, measure the doors, and choose a sale or a collection.",
+    date: "2026-12-12",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Dining table disposal in Dubai starts with the top, not the chairs. A glass sheet, a marble slab and a solid-wood frame each leave the room a different way, and the doorway decides whether the set comes out in one piece.",
+      },
+      {
+        type: "p",
+        text: "Photograph the top, the base and the route to the door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Glass, stone or wood",
+        body: "Say which it is in the first photo. A glass top needs wrapping. A stone top needs a plan for the stairs. A wood table may come apart.",
+      },
+      { type: "h2", text: "Why heavy tables need planning" },
+      {
+        type: "p",
+        text: "A dining set is wide, and the top is the part that sticks in the door. Measure the narrowest point on the way out: the room door, the corridor, the lift and the turn on the landing. Write the numbers on the photo, or stand a tape in the frame so we can see them.",
+      },
+      {
+        type: "p",
+        text: "Chairs are a separate load. Stack them, and keep the table clear so the top can be lifted without catching a chair back. If the table has an extension leaf, take the leaf out before you measure. A closed table often fits a lift that an open one will not.",
+      },
+      {
+        type: "p",
+        text: "In older flats in [Bur Dubai](/areas/bur-dubai), the stairs are the constraint. The lift, where there is one, is often too short for a full-length top, so the table has to be tilted or taken apart. In villas in Arabian Ranches and on Palm Jumeirah the doors are wider, and the problem moves outside: garden steps, a tight side gate, or a marble top that two people should not try to carry down alone.",
+      },
+      {
+        type: "p",
+        text: "Book the goods lift with building management the day before if your tower uses one. Rules differ by building, so ask reception rather than assuming a slot. Our guide to [moving heavy furniture when there is no lift](/blog/heavy-furniture-removal-without-lift-dubai) covers stairs, landings and what to clear before a crew arrives.",
+      },
+      { type: "h2", text: "Glass tops: safe handling and wrapping" },
+      {
+        type: "p",
+        text: "Keep a glass top upright only while it is still fixed to a stable frame. A loose sheet laid flat on tile will slide, and a loose sheet leant on a wall can fall. Put cardboard on both faces, tape the edges, and do not leave the corners bare.",
+      },
+      {
+        type: "p",
+        text: "Tell us the top is glass when you send the photos. We dismantle furniture where it needs to come apart, carry it from any floor and sweep up afterwards. A sheet of glass in a dark corridor should not be a surprise on the day.",
+      },
+      {
+        type: "p",
+        text: "Tempered glass can still shatter if a corner hits a door frame. If the top is already cracked, do not try to walk it to the lift. Wrap the sheet, or the pieces, in cardboard and tape, and keep them out of bags of clothes and cushions.",
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide treats glass bottles and jars as recyclable, and drinking glasses, vases and glass cookware as not. A table top is neither a bottle nor a jar. It does not belong in the recycling bin. It leaves as bulky furniture.",
+      },
+      { type: "h2", text: "Marble and stone tops: weight and access" },
+      {
+        type: "p",
+        text: "Marble and other stone tops are often heavier than the base they sit on. Many are a slab on a wooden or metal frame. If the slab is only resting on the frame, it can come off. If it is glued or bolted, do not hammer it free. A cracked slab is harder to carry, and the chips cut.",
+      },
+      {
+        type: "p",
+        text: "Protect the floor before anyone drags the base. A stone edge will mark tile and wood. Clear rugs from the path. On a stair, the person below takes the weight, and there needs to be room to rest the slab on a landing. If the stair is too tight, the slab stays upstairs until there is a plan, rather than being forced around a bend.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the stairs or the lift, not only of the table. A villa in Arabian Ranches may have a straight run to the driveway. A tower may have a right-angle turn that a long slab will not make. We agree the price from those photos before the crew starts, and payment is after the job.",
+      },
+      { type: "h2", text: "Solid wood and extending tables" },
+      {
+        type: "p",
+        text: "Solid wood usually comes apart. Look under the top for bolts where the legs meet the apron. Pedestal tables often have one central column that unscrews. Bag the bolts in a small pouch and tape it to the underside, so nothing is left on the floor for someone to tread on.",
+      },
+      {
+        type: "p",
+        text: "An extending table has a leaf, or two, stored inside or beside the frame. Remove them before the move. A leaf on its own is easy to scratch, so wrap it. If the winding handle or the metal slides are loose, say so. A table that collapses while it is being carried is a different job from a table that is already in pieces.",
+      },
+      {
+        type: "p",
+        text: "A complete wood set in good condition is worth listing before you book a collection. Our guide to [selling used furniture](/blog/sell-used-furniture-dubai) covers when a listing is worth the wait. Water rings, a split joint or a missing leaf usually mean it will not sell before a handover. Then it is a removal, not a sale.",
+      },
+      { type: "h2", text: "Reuse, resale or removal" },
+      {
+        type: "p",
+        text: "If someone can collect a usable set, that is the simplest route. The buyer has to get it through the same doors, so be honest about the size and about whether it comes apart. A buyer who arrives with a small car and no tools will leave the table where it is.",
+      },
+      {
+        type: "p",
+        text: "The other routes for unwanted furniture, including the free municipal pickup where it applies, are compared in our guide to [disposing of old furniture](/blog/how-to-dispose-of-old-furniture-in-dubai). This page stays with the handling: glass, stone and wood, and the way out of the room.",
+      },
+      {
+        type: "p",
+        text: "When the set is stained, broken or has to go on a set day, a collection is the practical option. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Usable pieces are reused or recycled where possible. Nothing is dumped. The crew sweeps up after the table has gone.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can broken glass go in a mixed load?" },
+      {
+        type: "p",
+        text: "Not loose. Shards in an open bag cut the person who lifts it, and they hide among cushions and clothes. Wrap broken glass in cardboard, tape it, and say so in the photos. A glass top that is still in one piece, wrapped, can travel with the rest of the set.",
+      },
+      { type: "h3", text: "Do you take the chairs as well as the table?" },
+      {
+        type: "p",
+        text: "Yes. A table and its chairs are one job. Count the chairs in the photo, including any that are in another room, so the price covers all of them. A bench counts too.",
+      },
+      { type: "h3", text: "Will you separate a marble top from the base?" },
+      {
+        type: "p",
+        text: "Where the top lifts off, yes. Where it is fixed, and forcing it would crack the stone, we take the piece as it is. If you would rather a fitter split it first, say so when you send the photos, and we will collect whatever is ready.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), glass bottles and jars versus drinking glasses",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+    ],
+  },
+  {
+    slug: "dubai-waste-segregation-rules",
+    title: "Waste segregation in Dubai: the bin system explained",
+    description:
+      "Waste segregation in Dubai for homes and offices: green, black and brown bins, clear bags for recyclables, and what still needs its own collection.",
+    date: "2026-12-12",
+    readMinutes: 6,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Waste segregation in Dubai means sorting waste where it is made, before it reaches a bin room. Dubai Municipality's Waste Segregation Guide, December 2024, sets a minimum of three containers: a green bin for dry mixed recyclables, a black bin for general waste that is not recycled, and a brown bin for organic waste.",
+      },
+      {
+        type: "p",
+        text: "The guide applies across the emirate, to homes, villas, offices, shops and other workplaces. The bin room you actually have may offer fewer containers than that. Use the ones that are labelled. Do not invent a stream your building does not collect.",
+      },
+      {
+        type: "callout",
+        title: "Two bags, if you have no coloured bins",
+        body: "Where bags are used, the guide asks for at least two: a black bag for general waste and a clear bag for recyclables.",
+      },
+      { type: "h2", text: "What the DM Waste Segregation Guide requires" },
+      {
+        type: "p",
+        text: "The guide supports Dubai's Integrated Waste Strategy 2041 and sets a standard for waste generators in the commercial, residential, industrial and institutional sectors. Residential buildings, villas and residential complexes are on that list, and so are offices, shops and hotels.",
+      },
+      {
+        type: "p",
+        text: "Containers should be coloured and labelled for what goes in them, with the wording in Arabic and English. A building may add more bins, for paper or metal on their own, as long as the colours follow the guide. The written minimum is still the three: green, black and brown.",
+      },
+      {
+        type: "p",
+        text: "The colour-code page of the same PDF marks organic waste with a note about future implementation. Read that beside the three-bin page, not instead of it. If your building has no brown bin, do not start a food-waste pile in a corridor or a fire escape. Keep food waste in the general stream the building already takes, and ask management whether organic collection is in place.",
+      },
+      {
+        type: "p",
+        text: "Dry recyclables, in the green bin or the clear bag, are the clean items the guide lists as recyclable. In practice that is office paper, newspapers, magazines and books once plastic wrap is removed; clean cardboard and cartons that are not coated with food; rinsed plastic bottles, shampoo bottles and yogurt pots, with the lids put back on; drink cans and food tins, rinsed; and glass bottles and jars.",
+      },
+      {
+        type: "p",
+        text: "Leave out what the guide lists as not part of that mix. Food-soiled paper, paper cups and tissues go with general waste. So do plastic bags, bubble wrap, packing foam, polystyrene, toys, crisp packets and toothpaste tubes. Drinking glasses, vases and ceramics are not recycled with bottles and jars. Aerosol cans, and any metal tin that held paint, chemicals or oil, stay out of the can stream.",
+      },
+      { type: "h2", text: "Applying it at home and in the office" },
+      {
+        type: "p",
+        text: "At home, one clear bag and one black bag still help when the bin room has coloured containers. You can see a problem in a clear bag before it goes downstairs. A greasy pizza box in with the cardboard spoils the paper. Rinse the bottle, crush it if it crushes, and put the lid back on.",
+      },
+      {
+        type: "p",
+        text: "In a tower, the bin room belongs to the building. In Dubai Marina and Business Bay, management usually decides which chute or which cage takes which stream. Follow the labels on the door. Bags left in the corridor, or beside the cages, are not sorting. They are items in the wrong place, and the building can charge to clear them.",
+      },
+      {
+        type: "p",
+        text: "In a villa, including communities such as [Mirdif](/areas/mirdif), you are more likely to set the containers yourself. Give yourself enough volume for a week, keep the lids on, and put the bins where the collector can reach them. Recyclables, general waste and organic waste still stay apart. The setting changes. The split does not.",
+      },
+      {
+        type: "p",
+        text: "A small office can use the same colours. Paper and clean cardboard in the clear stream, food and tissues in the black bag, and nothing hazardous in either. Contracts, approved collectors and licence questions are a different subject. Those sit in our guide to [commercial waste rules](/blog/dubai-business-waste-rules). This page is about the bins.",
+      },
+      { type: "h2", text: "Where bulky and special waste fits" },
+      {
+        type: "p",
+        text: "A sofa, a mattress, a fridge or a dining table does not go in a green bin, however recyclable the material sounds. The segregation guide points furniture and white goods to Dubai Municipality's bulky-waste collection, on 800900. That service has its own limits, including places it does not cover. It is not a stand-in for the daily bins, and the daily bins are not a stand-in for it.",
+      },
+      {
+        type: "p",
+        text: "Small sorted recyclables, including household batteries and lamps, can go to a Smart Sustainability Oasis. What those stations take, and what will not fit the slot, is in our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide). Do not leave a surplus beside the kiosk.",
+      },
+      {
+        type: "p",
+        text: "Paint tins, pesticides and gas cylinders are not a bin colour. The guide tells a household to contact an approved hazardous-waste company for paint and pesticide containers. Cylinders go back to the supplier. Keep both out of the black bag and out of a mixed junk load.",
+      },
+      {
+        type: "p",
+        text: "After a collection with us, reuse and recycling happen where the item allows it, and the rest is disposed of properly. We do not replace your building's bin contract, and we do not issue recycling certificates. Our guide to [what happens after collection](/blog/what-happens-to-junk-after-collection-dubai) explains that limit. A junk-removal visit is for the bulky and the one-off, not for Tuesday's kitchen bag.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Are residents fined for not segregating?" },
+      {
+        type: "p",
+        text: "The guide does not publish a fine for a resident who puts one bottle in the wrong bag. The amounts it does publish are for organisations. It lists AED 5,000 where private organisations, institutions, commercial, residential and industrial complexes, and hotels fail to provide containers that meet the rules. It lists AED 1,000 where they ignore a direction to replace containers, or fail to plan waste reduction when the department says the activity produces too much. It cites Local Order No. 11 of 2003 and Executive Council Resolution No. 58 of 2017, and it says those are not the only fines. If you manage a building, read that page. If you live in one, use the bins you are given.",
+      },
+      { type: "h3", text: "What if my building has only two bins?" },
+      {
+        type: "p",
+        text: "Use those two, and match them to the bags the guide describes: black for general waste, clear for dry recyclables. Do not start a third pile because the PDF mentions a brown bin. Ask management whether organic waste is collected. Until it is, food waste stays with general waste.",
+      },
+      { type: "h3", text: "Can cardboard from a move go in the green bin?" },
+      {
+        type: "p",
+        text: "Clean, flattened cardboard can. Tape-heavy, greasy or plastic-coated cartons should not. A room of unbroken boxes will not fit a household bin, or the slot at a drop-off kiosk. Flatten what is clean, and book a collection for the volume that is left.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), three-bin system, bag colours and fines",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

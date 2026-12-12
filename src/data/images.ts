@@ -236,4 +236,6 @@ export const postPhotos: Record<string, Photo> = {
   "soil-turf-removal-dubai": photos.garden,
   "hazardous-household-waste-dubai": photos.garageClutter,
   "holiday-home-furniture-replacement-dubai": photos.bedroom,
+  "dining-table-disposal-dubai": photos.diningRoom,
+  "dubai-waste-segregation-rules": photos.recycling,
 };
