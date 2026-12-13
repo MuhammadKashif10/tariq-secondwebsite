@@ -7488,6 +7488,206 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "trampoline-kids-furniture-disposal-dubai",
+    title: "Trampoline disposal in Dubai, plus outgrown kids' furniture",
+    description:
+      "Trampoline disposal in Dubai for outgrown frames and kids' furniture: what is safe to pass on, and when a villa collection is the practical route.",
+    date: "2026-12-13",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Trampoline disposal in Dubai is usually a garden problem, not a bin problem. The frame, the springs and the mat have to come apart, fit through a side gate, and then go to another family or onto a truck. Outgrown cots, bunks and small desks follow the same choice: pass them on only if they are safe, or book a collection when they are not.",
+      },
+      {
+        type: "p",
+        text: "Photograph the frame, the gate and anything else in the playroom. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "If you would not let a child use it, do not give it away",
+        body: "A split mat, a bent leg or a cot with a loose side is a collection, not a gift.",
+      },
+      { type: "h2", text: "Safety-check before passing anything on" },
+      {
+        type: "p",
+        text: "Look at the piece as if another family will use it next week. A trampoline that has lost springs, a pad that no longer covers the springs, or a net that does not close should stay out of a residents' group. Rust at a weld, a bent leg, or plastic that snaps when you flex it are the same decision.",
+      },
+      {
+        type: "p",
+        text: "Sun in a Dubai garden does this faster than a catalogue suggests. A mat that was fine last winter can be brittle by the end of summer. If you cannot see every joint, do not describe the frame as solid in a listing.",
+      },
+      {
+        type: "p",
+        text: "Cots, bunks and small desks need the same look. A missing slat, a side that wobbles, or a mattress stained through is not something to pass on. Wipe what is clean and complete. If the fix is a new part you do not have, treat it as unwanted furniture.",
+      },
+      {
+        type: "p",
+        text: "We do not treat pests. If a mattress or a pile of soft toys has bed bugs, say so in the message. Infested furniture is not reused. A clean cot mattress can travel with the cot. A stained one should be named separately so the quote includes it.",
+      },
+      { type: "h2", text: "Dismantling trampolines, swings and pools" },
+      {
+        type: "p",
+        text: "Take the net off first, then the springs. Put the springs in a bucket or a sturdy bag. Left in the grass, they disappear into the lawn and into someone's foot. Roll the mat, unbolt the legs, and keep the bolts in a pouch taped to the frame. A round top ring often will not fit a side gate until it is in sections.",
+      },
+      {
+        type: "p",
+        text: "A freestanding swing is a kit if the feet unbolt. An A-frame that comes apart can go through a villa gate in two or three pieces. If the feet are set in concrete, say so in the photos before we quote. That is the same note we ask for on play equipment in [Umm Suqeim](/areas/umm-suqeim). Do not assume a concreted footing is a five-minute unscrew.",
+      },
+      {
+        type: "p",
+        text: "Above-ground pools are not a service we have published as its own job. Drain the pool yourself. We do not take water, and we do not pump a pool out. A liner that is still full of sand or sludge is not a furniture load. If the shell is empty and already in panels, send photos and we will say whether those panels fit an ordinary clearance. Do not book it as pool disposal.",
+      },
+      {
+        type: "p",
+        text: "Slides and small plastic playhouses come apart at the screws. Bag the screws. A slide that is brittle will crack on the way to the truck if it is dragged across tile. Carry it, or leave it for the crew. We dismantle what needs to come apart, carry it out and sweep up afterwards.",
+      },
+      { type: "h2", text: "Where kids' items find second homes" },
+      {
+        type: "p",
+        text: "A complete, safe set can go to a neighbour, a residents' group or a charity. What charities in Dubai actually accept, and whether they collect, is covered in our guide to [donating furniture](/blog/donate-furniture-dubai). Check before you promise the piece. Many will not take damaged garden equipment or anything that needs a repair.",
+      },
+      {
+        type: "p",
+        text: "In [Town Square](/areas/town-square), families outgrow cots and compact nursery furniture on a school-term rhythm, and a neighbour can often use what you have finished with. The same happens in Umm Suqeim villas and in JVT townhouses. The person who wants it still has to collect it, and their car has to take a dismantled frame, not a fully built one.",
+      },
+      {
+        type: "p",
+        text: "Give a listing a deadline. If nobody has collected by the day you need the garden or the bedroom back, stop waiting. A handover, a repaint or a new tenant will not pause for a buyer who might come on Friday.",
+      },
+      { type: "h2", text: "Removal for broken or sun-damaged pieces" },
+      {
+        type: "p",
+        text: "Faded mats, cracked slides and frames that failed the safety look are a collection. They are not garden waste. Palm fronds, cuttings and bagged soil are [garden waste](/services/garden-waste-removal). A trampoline is metal, springs and a mat. Putting the frame beside the fronds does not make it green waste, and it will not go in a household bin.",
+      },
+      {
+        type: "p",
+        text: "A playroom plus the garden set is one address and one visit. Count the cots, the bunk, the small desk and the outdoor frame in the photos, including pieces already leaning in the garage. The price is agreed from those photos. Payment is after the job.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Usable pieces are reused where they are safe to reuse. Nothing is dumped. Clear cars off the driveway before the crew arrives, especially on a narrow villa street.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can a trampoline go with garden waste?" },
+      {
+        type: "p",
+        text: "No. Garden waste is plant material, and soil or old turf when that is the job. A frame, a mat and a bag of springs are bulky items. Book them with the furniture, not with the cuttings.",
+      },
+      { type: "h3", text: "Can you take a cot and a bunk on the same visit?" },
+      {
+        type: "p",
+        text: "Yes, if they are at the same address. Say how they come apart, and whether a mattress is included. Two homes mean two bookings, even if they are in the same community.",
+      },
+      { type: "h3", text: "Will you remove an above-ground pool?" },
+      {
+        type: "p",
+        text: "Not as a pool job. Empty it first. We do not take the water. Photos of an empty shell, already in panels, are enough for us to say whether that shell fits a normal clearance. A full pool, or a liner of wet sand, stays where it is.",
+      },
+    ],
+  },
+  {
+    slug: "exhibition-event-leftovers-dubai",
+    title: "Exhibition stand disposal in Dubai: booths and props",
+    description:
+      "Exhibition stand disposal in Dubai after a show: frames, props and packaging, how venue timing works, and when a same-day slot is actually free.",
+    date: "2026-12-13",
+    readMinutes: 6,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Exhibition stand disposal in Dubai is the pile left when the hall closes: frames, print, props and packaging the venue will not store. It is a timed clear-out from a loading bay, a studio or a warehouse, not a weekly bin round.",
+      },
+      {
+        type: "p",
+        text: "We have not published a separate exhibition strike service. The job is ordinary junk removal once the stand is down, or once a freestanding frame is ready to come apart. Send photos of the actual pile and we reply with a fixed price before the crew is booked. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Photograph the pile, not the render",
+        body: "A floor plan does not show how much is left. Photos of the stacked frames, the print and the cases do.",
+      },
+      { type: "h2", text: "Plan the take-down before the event opens" },
+      {
+        type: "p",
+        text: "Decide during the build what is hired, what you will use again, and what is rubbish. Label the cases. A hired wall that goes back to the contractor is not yours to put on a truck. A one-show graphic usually is.",
+      },
+      {
+        type: "p",
+        text: "Book the collection against the venue's breakdown window, not against the morning someone calls because the dock is closing. Ask the organiser, in writing, when the bay is yours, whether a morning slot exists, and what must be gone before the hall is handed back. Those rules differ by venue. We do not keep a list of them, and a rule from one hall does not apply to the next.",
+      },
+      {
+        type: "p",
+        text: "If the stand is still wired into the building, the venue's contractor disconnects power first. We do not disconnect electrics, gas or plumbing. Paint, solvents, aerosols and gas cylinders stay out of the load. Say if any of that is in the store, and keep it separate.",
+      },
+      { type: "h2", text: "What can be stored, reused or recycled" },
+      {
+        type: "p",
+        text: "Aluminium frames, reusable lights you own, and graphics that roll cleanly are worth keeping. Store them in your own unit. We do not store stands for a later show. If the cases are going back to Al Quoz, that is a move you arrange. If they are scrap, that is a collection.",
+      },
+      {
+        type: "p",
+        text: "Flatten clean cardboard. Do not mix it with foam, vinyl banners and carpet offcuts and call the bundle recycling. Dubai Municipality's Waste Segregation Guide lists packing foam, bubble wrap and plastic film as plastics that are not recycled with ordinary packaging. A green bin will not take a strike pile, and leaving it beside a bin is not a collection.",
+      },
+      {
+        type: "p",
+        text: "Props that are broken, branded for one event, or too large for the next brief are removal. Usable pieces are reused where that is realistic. Nothing is dumped. We do not issue recycling certificates or waste manifests. If the venue or your client requires those, use a contractor who provides them.",
+      },
+      { type: "h2", text: "Collection from studios, warehouses and venues" },
+      {
+        type: "p",
+        text: "Most of this work is not inside the hall. It is the next day, in a yard. [Al Quoz](/areas/al-quoz) units already produce exhibition leftovers: foam board, plinths, crate timber and frames after a gallery hang or a build. Roller-door access is usually straightforward. Tell us if a forklift is on site, and declare any solvents before we arrive.",
+      },
+      {
+        type: "p",
+        text: "Pop-ups around [Meydan](/areas/meydan) leave temporary furniture and light walls once the event is over. Event traffic changes the approach roads. A non-event evening is easier. If the only window is during an event, say so, because the drive and the loading time both change the slot.",
+      },
+      {
+        type: "p",
+        text: "A pop-up at Dubai Festival City has the same constraint as a hall. The mall or the venue sets the dock time. We need a contact who can open the door, a pin for the service entrance, and photos of what is actually there. Freestanding frames and shelving we can take down, then load and remove. A structure that is still fixed to the building, or still on hire, waits until that is released.",
+      },
+      { type: "h2", text: "Venue rules and timelines" },
+      {
+        type: "p",
+        text: "Ask the venue three things before you promise a client the stand will be gone: when breakdown may start, when the dock closes, and whether anything can stay overnight. Write the answers into the booking. If the dock closes at 6pm, a crew that can work until 10pm does not help. The earlier time wins.",
+      },
+      {
+        type: "p",
+        text: "Our hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. We do not work through the night after a show. If the hall wants a midnight strike, that is outside these hours, and it needs a contractor who has agreed that window.",
+      },
+      {
+        type: "p",
+        text: "Payment is after the job, by the method agreed with the quote. We send completion photos. A receipt is not promised. If accounts need a document the venue named in the contract, check that before build week, not when the truck is at the dock.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Is a same-day collection possible after a show?" },
+      {
+        type: "p",
+        text: "Only when a slot is free. [Same-day junk removal](/services/same-day-junk-removal) is never guaranteed. Message us as soon as the pile is down, with photos and the dock deadline. If that deadline has already passed, book the next window the venue will allow, or the warehouse the cases move to.",
+      },
+      { type: "h3", text: "Will you dismantle a stand that is still standing?" },
+      {
+        type: "p",
+        text: "Freestanding frames, yes. We take down freestanding racking and shelving, and a pop-up wall that unbolts is the same kind of job. If it is wired into the hall, or it belongs to a hire company, that party releases it first. We collect what we are told is yours.",
+      },
+      { type: "h3", text: "Can the leftovers go from a warehouse the next day?" },
+      {
+        type: "p",
+        text: "Yes. One unit, one address. Photos of the stacked frames, the print and the packaging are enough for a price. Tell us the yard rules and whether the roller door needs a code.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), packing foam and plastic film",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

@@ -181,8 +181,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #54 | 27 | Holiday home furniture replacement in Dubai (43) | `/blog/holiday-home-furniture-replacement-dubai` | holiday home furniture replacement dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-11 |
 | #55 | 28 | Dining table disposal in Dubai: glass, marble and wood (54) | `/blog/dining-table-disposal-dubai` | dining table disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-12 |
 | #56 | 28 | Waste segregation in Dubai: the bin system explained (52) | `/blog/dubai-waste-segregation-rules` | waste segregation dubai | C5 General junk | /services/junk-removal | Live 2026-12-12 |
-| #57 | 29 | Trampoline disposal in Dubai, plus outgrown kids' furniture (59) | `/blog/trampoline-kids-furniture-disposal-dubai` | trampoline disposal dubai | C3 Property clearances | /services/house-villa-clearance | Planned |
-| #58 | 29 | Exhibition stand disposal in Dubai: booths and props (52) | `/blog/exhibition-event-leftovers-dubai` | exhibition stand disposal dubai | C5 General junk | /services/junk-removal | Planned |
+| #57 | 29 | Trampoline disposal in Dubai, plus outgrown kids' furniture (59) | `/blog/trampoline-kids-furniture-disposal-dubai` | trampoline disposal dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-13 |
+| #58 | 29 | Exhibition stand disposal in Dubai: booths and props (52) | `/blog/exhibition-event-leftovers-dubai` | exhibition stand disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-13 |
 | #59 | 30 | Hoarder house clearance in Dubai: helping a family member (57) | `/blog/hoarder-house-clearance-dubai` | hoarder house clearance dubai | C3 Property clearances | /services/house-villa-clearance | Planned |
 | #60 | 30 | Carpet disposal in Dubai: rugs, curtains and flooring (53) | `/blog/carpet-rug-disposal-dubai` | carpet disposal dubai | C5 General junk | /services/junk-removal | Planned |
 
