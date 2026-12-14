@@ -7688,6 +7688,219 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "hoarder-house-clearance-dubai",
+    title: "Hoarder house clearance in Dubai: helping a family member",
+    description:
+      "Hoarder house clearance in Dubai, explained gently: agree what can go, work room by room, and keep the person who lives there involved.",
+    date: "2026-12-14",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Hoarder house clearance in Dubai works when the person who lives there, or someone with the right to decide for them, has agreed what can go. It is done in stages. It is not a surprise clear-out, and it is not a judgement about how the home became hard to live in.",
+      },
+      {
+        type: "p",
+        text: "We are a removal crew. We have not published a separate process for this kind of home. The practical parts are the same as any other clearance: photos, a fixed price before work starts, payment after the job, and only the items you have agreed. There is no call-out fee, and nothing is booked until you ask.",
+      },
+      {
+        type: "callout",
+        title: "You do not owe us an explanation",
+        body: "Photos of the rooms are enough for a price. You can send them when you are ready. We will not ask how the home got this way.",
+      },
+      { type: "h2", text: "Start with the person, not the pile" },
+      {
+        type: "p",
+        text: "If someone still lives in the home, they should know a crew is coming and what that crew will take. Ask them, in a calm conversation, which room feels possible to start with. A first visit that removes things they were not ready to lose will make the next conversation harder.",
+      },
+      {
+        type: "p",
+        text: "Clearing the home while they are out, against their wishes, is not a job to book with us. If they cannot decide for themselves, who may instruct a clearance is a question for the family and, where it applies, a lawyer. We do not decide that, and we do not give legal advice.",
+      },
+      { type: "h3", text: "When to involve a mental health professional" },
+      {
+        type: "p",
+        text: "This page is not medical advice, and we are not clinicians. If letting things go causes severe distress, or you are worried about someone's safety, speak to a doctor they trust. Dubai Health Authority publishes a contact page where you can ask to be directed to its services. For an emergency, call 999. A clearance visit is not a substitute for care.",
+      },
+      { type: "h2", text: "Agree the plan and boundaries" },
+      {
+        type: "p",
+        text: "Choose one person to answer questions on the day. Others can help beforehand. On the day itself, mixed instructions slow the work and upset the person whose home it is.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Walk the rooms together, if they are willing, and mark what stays with tape or a note",
+          "Set aside ID, passports, papers, medicines, phones and anything personal before we arrive",
+          "Tell us to stop and ask if we find documents, cash, jewellery or photos in a bag",
+          "Leave a written list of what is being kept, so a sticker that falls off is not the only record",
+        ],
+      },
+      {
+        type: "p",
+        text: "Medicines and other medical items are not part of a junk load. The family removes them. We also do not take chemicals, fuel, gas cylinders or anything else hazardous. Ordinary furniture, bags, boxes and appliances that are already disconnected can go, once they are on the agreed list.",
+      },
+      {
+        type: "p",
+        text: "If the resident has already left and you are the landlord between tenants, that is a different job. Our guide to [clearance between tenants](/blog/landlord-property-clearance-dubai) covers that situation. This page is for a home where the person, or their family, is still part of the decision.",
+      },
+      { type: "h2", text: "Safety: blocked exits, pests, fire risk" },
+      {
+        type: "p",
+        text: "Before a crew can carry anything, there needs to be a path. A route from the room to the front door, wide enough to walk, matters more than how full the rest of the room is. If you can clear that path with the person, do it before the day. In older flats in [Deira](/areas/deira), [Bur Dubai](/areas/bur-dubai) and Al Qusais, the stairs and landings are already narrow. A path through the flat keeps those stairs usable for the people who still live there.",
+      },
+      {
+        type: "p",
+        text: "Tell us about pests before we arrive. We do not treat them. Infested furniture is not reused. Our guide to [bed bug furniture](/blog/bed-bug-furniture-disposal-dubai) explains what to say about sofas and frames. A mattress should be named on its own, and wrapped only if you have told us beforehand.",
+      },
+      {
+        type: "p",
+        text: "Piles against a cooker, a heater or a blocked balcony door are a risk to reduce before more people are moving through the home. We do not inspect for fire safety, and we do not certify a home as safe. If you are worried about the electrics or a smell of gas, ask a qualified person before you book a clearance. We do not disconnect gas or electrics.",
+      },
+      { type: "h2", text: "Working in stages" },
+      {
+        type: "p",
+        text: "One room is a complete job. Photograph that room, including the path out, and we price what is in the photos. The next room can be another day. A single huge day is sometimes what a handover needs. It is often harder on the person who lives there than two or three shorter visits.",
+      },
+      {
+        type: "p",
+        text: "They can stay in the home while we work. They can point to what stays. We will not take what is marked keep. If they want to pause, we pause. The price covers the items shown, not a race to empty the flat.",
+      },
+      {
+        type: "p",
+        text: "We dismantle furniture where it needs to come apart, carry it from any floor and sweep up the area we have cleared. Usable pieces that are safe to pass on are reused where possible. Nothing is dumped. We send completion photos to you. A receipt is not promised. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Same-day help exists only when a slot is free. It is not guaranteed, and it is a poor fit when the person needs time to decide.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Is a crew discreet?" },
+      {
+        type: "p",
+        text: "We do not publish the address, and we do not need the story of the home. Photos are for the quote, and completion photos come back to you. We have not published a separate discreet package, unmarked vehicles, or a confidentiality contract. The crew's job is to carry what was agreed.",
+      },
+      { type: "h3", text: "Can we book if my relative is unsure?" },
+      {
+        type: "p",
+        text: "You can ask for a price from photos at any time. Booking the crew should wait until they, or someone entitled to decide, has agreed what leaves. A price is not a booking.",
+      },
+      { type: "h3", text: "Do you sort the whole home for us?" },
+      {
+        type: "p",
+        text: "No. Sorting what is kept is the family's task, because only you know what matters. We remove what you have already decided can go. If we find papers or valuables in a bag, we set them aside for you.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Health Authority: contact page (ask to be directed to services; not a clinical guide)",
+        url: "https://www.dha.gov.ae/en/ContactUs",
+      },
+    ],
+  },
+  {
+    slug: "carpet-rug-disposal-dubai",
+    title: "Carpet disposal in Dubai: rugs, curtains and flooring",
+    description:
+      "Carpet disposal in Dubai for rugs, curtains and old flooring: what can be passed on, how to roll it, and when it belongs with renovation waste.",
+    date: "2026-12-14",
+    readMinutes: 6,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Carpet disposal in Dubai depends on what is on the floor. A loose rug can be rolled and carried. A fitted carpet comes up in heavy lengths, often with underlay and tack strips. Curtains are light by comparison, but the rails may belong to the landlord. Vinyl that is still glued down is a renovation task, not a bag for the household bin.",
+      },
+      {
+        type: "p",
+        text: "Photograph the rolls, the room, and the way out. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Roll it before you quote it",
+        body: "A carpet flat on the floor hides how much there is. A rolled length, with the underlay beside it, is what we price.",
+      },
+      { type: "h2", text: "Rugs: clean, donate or dispose" },
+      {
+        type: "p",
+        text: "A loose rug in sound condition can go to a neighbour or a charity if someone will collect it. Shake it, note stains and moth damage honestly, and measure it. A buyer who arrives for a small rug and finds a 4-metre one will leave it behind.",
+      },
+      {
+        type: "p",
+        text: "Stains, a curled edge, or a smell that washing has not shifted usually mean it will not be taken as a gift. That rug is a collection, with the rest of the unwanted furniture. Do not leave it beside the bins. In a tower, the bin room is not a textile drop-off.",
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide points clothing to a Smart Sustainability Oasis, or to an approved organisation. Our guide to [recycling centres](/blog/dubai-recycling-centres-guide) describes those stations as slots for small sorted loads, including textiles and fabric scraps, not for bulky furniture. A couple of bags of clothes can fit that idea. A rolled living-room rug will not. Do not leave it beside the kiosk.",
+      },
+      { type: "h2", text: "Wall-to-wall carpet and vinyl after renovation" },
+      {
+        type: "p",
+        text: "Fitted carpet that is already up is a roll, plus the underlay, plus the tack strips. Keep those three apart. The strips have nails. Bag them. Loose nails in a carpet roll are what catch hands on the stairs.",
+      },
+      {
+        type: "p",
+        text: "If the carpet is still stuck down, the renovation crew or a fitter lifts it. We collect flooring that is already waste. We do not advertise ourselves as flooring fitters. Vinyl and carpet are both on our [renovation debris](/services/construction-debris-removal) list once they are up, along with doors and offcuts from the same job. A single rug from a furnished flat is an ordinary junk load, not a rubble job.",
+      },
+      {
+        type: "p",
+        text: "Wet carpet is heavy and it soaks everything it touches. Do not pack it into the same bags as tiles or gypsum. If you suspect asbestos in an older floor, stop and speak to an approved specialist. It cannot be handled as ordinary debris. We will say so if the photos look like a job for that specialist rather than for us.",
+      },
+      { type: "h2", text: "Curtains and textiles" },
+      {
+        type: "p",
+        text: "Take the curtains down and fold them. Put hooks and rings in a small bag so they are not scattered in the stair. Leave rails, tracks and wall fittings in place when they belong to the landlord or the building. Unscrew only what you are sure is yours to remove.",
+      },
+      {
+        type: "p",
+        text: "Clean curtains in good fabric can be offered with a usable rug. Sun-rotted lining, bathroom mould, or curtains stiff with dust are a disposal, not a donation. Small bags of fabric are the sort of textile a public drop-off is built for. A full set of floor-to-ceiling drapes from a villa is a collection.",
+      },
+      {
+        type: "p",
+        text: "In [Bur Dubai](/areas/bur-dubai), older flats often come with heavy carpets and curtains that have to leave by a narrow stair. In Al Barsha villas the volume is the issue: several rooms at once. In Dubai Marina the limit is the lift. A rolled length has to fit the cabin, or it is cut or folded before it reaches the lobby. Measure the lift if the roll is long, and send that photo with the carpet.",
+      },
+      { type: "h2", text: "Rolling and tying for collection" },
+      {
+        type: "p",
+        text: "Roll with the dirty side in, so the stair and the lift stay cleaner. Tie the roll in two places, or tape it, so it does not open on the landing. A roll that unspools in a corridor becomes a trip hazard for the people who live there.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Clear the path: rugs that can slip, and furniture that blocks the door",
+          "Roll carpet and underlay separately, and bag tack strips",
+          "Fold curtains and keep the hardware with them",
+          "Stack rolls where they can be lifted, not against a glass door",
+        ],
+      },
+      {
+        type: "p",
+        text: "We carry from any floor and sweep up after the rolls have gone. Usable textiles are reused where that is realistic. Nothing is dumped. We do not name a textile recycler, and we do not issue recycling certificates. Payment is after the job. Same-day collection happens only when a slot is free. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can carpet go with renovation debris?" },
+      {
+        type: "p",
+        text: "Yes, when it is already lifted and it is part of the same refurbishment as the tiles, doors or kitchen. Show the rolls and the bags in one set of photos. A rug on its own, with household furniture, is a normal collection rather than a debris load.",
+      },
+      { type: "h3", text: "Do you lift a carpet that is still fitted?" },
+      {
+        type: "p",
+        text: "No. Have it taken up first, including the underlay if that is going too. We collect the waste. If the photos show a bare floor and the rolls, the price is straightforward.",
+      },
+      { type: "h3", text: "Can I put old curtains in the household bin?" },
+      {
+        type: "p",
+        text: "A small bag may fit the bin your building allows. A room of drapes will not, and the bin room is the wrong place for them. Fold them and add them to the collection, or take a small clean bag of fabric to a drop-off that actually lists textiles.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), clothing to an Oasis or an approved organisation",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
