@@ -7901,6 +7901,198 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "storage-unit-clearance-dubai",
+    title: "Storage unit clearance in Dubai: when the contract ends",
+    description:
+      "Storage unit clearance in Dubai when a self-storage contract ends: facility access, what to photograph, and how a lock-up differs from a warehouse.",
+    date: "2026-12-15",
+    readMinutes: 6,
+    tag: "Moving",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Storage unit clearance in Dubai is the job of emptying a rented lock-up before the facility's end date. It is household furniture, boxes and odd bulky items in a corridor of identical doors. It is not a warehouse of racking and stock, and it is not the storage cage under a residential tower.",
+      },
+      {
+        type: "p",
+        text: "Photograph the pile, the door, and the route to the loading point. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "The facility's clock wins",
+        body: "If their loading door closes at 6pm, a crew that can work until 10pm does not extend that. Ask them the hours before you book us.",
+      },
+      { type: "h2", text: "A lock-up, not a warehouse or a tower cage" },
+      {
+        type: "p",
+        text: "A self-storage unit is a room you rent. The goods are usually what did not fit in a flat: sofas, mattresses, boxed kitchenware, a bicycle, a dismantled bed. Our [warehouse clearance](/blog/warehouse-clearance-dubai) guide is the other job: pallet racking, stock and a forklift. Do not book a lock-up as if it were a warehouse, and do not book a warehouse as if it were a few boxes.",
+      },
+      {
+        type: "p",
+        text: "A cage in the basement of a tower is different again. That sits with the flat, the balcony and the parking bay at the end of a tenancy. Our guide to [items left at move-out](/blog/security-deposit-dubai-move-out-items) covers those cages. This page is only the standalone storage building.",
+      },
+      {
+        type: "p",
+        text: "A home garage is different too. You control the door and the driveway. In a storage building, the operator controls the gate, the lift and the hours. The clearance plan starts with their rules, not with ours.",
+      },
+      { type: "h2", text: "What to confirm with the facility" },
+      {
+        type: "p",
+        text: "Ask the operator, in writing, before you book a crew. Facilities do not all work the same way, and we do not keep a list of their rules.",
+      },
+      {
+        type: "ul",
+        items: [
+          "The date the unit must be empty, and what they do if it is not",
+          "The hours a collection truck is allowed, and where it may stop",
+          "Whether there is a goods lift, and the size of the cabin",
+          "Whether a contractor needs ID, a gate pass or to be named on your account",
+          "Whether goods may sit in the corridor for a few minutes, or must go straight to the truck",
+        ],
+      },
+      {
+        type: "p",
+        text: "We cannot tell you their late fee, their insurance rule, or whether they will dispose of leftovers for you. Those answers come from the contract and from the office on site. If the unit is not empty on their date, that is between you and them. Our job is the collection you book inside the window they allow.",
+      },
+      { type: "h2", text: "Before the crew arrives" },
+      {
+        type: "p",
+        text: "Open the unit and look. Storage rooms collect things people meant to sort later. Pull out passports, jewellery, cash, hard drives and anything you still want before the day. Once a box is on the truck, it is part of the clearance.",
+      },
+      {
+        type: "p",
+        text: "Tell us about anything hazardous before we arrive. Paint, solvents, fuel and gas cylinders do not go in a mixed load. A mattress with pests should be named. We do not treat pests, and infested furniture is not reused.",
+      },
+      {
+        type: "p",
+        text: "Stack what is going near the door if you can, without blocking the corridor for other customers. A unit photographed from the doorway, with a second photo of the heaviest piece, is enough for a price. Count mattresses and sofas. A 'few boxes' that fills the room is a different load from a 'few boxes' you can see the back wall behind.",
+      },
+      { type: "h2", text: "Lifts, corridors and where the truck can wait" },
+      {
+        type: "p",
+        text: "Many of these buildings are in industrial areas such as [Al Quoz](/areas/al-quoz), where yards and roller doors are normal. A storage site in the same district can still be a multi-storey block with a small lift and a public loading bay, not a warehouse yard. Send a photo of that bay and of the corridor width.",
+      },
+      {
+        type: "p",
+        text: "If the truck cannot come to the unit door, the carry along the corridor is part of the job. Say how far it is. A ground-floor unit onto a yard is a short carry. A unit on an upper floor, with a lift that shuts at a set time, needs that time in the booking.",
+      },
+      {
+        type: "p",
+        text: "Our hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. If the facility closes earlier, their closing time is the deadline. Same-day collection happens only when a slot is free, and only if the facility will let a crew in that day. It is not guaranteed. We dismantle furniture that has to come apart, carry it out and sweep the unit. Payment is after the job. Usable pieces are reused where possible. Nothing is dumped.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can you clear the unit if I am not in Dubai?" },
+      {
+        type: "p",
+        text: "Only if someone the facility will admit can open the door, and you have told us what goes. Photos from that person, matching the ones you sent, keep the right pile on the truck. We send completion photos to you. We do not hold a key for a facility we have not been authorised to enter.",
+      },
+      { type: "h3", text: "Will you take one sofa and leave the rest?" },
+      {
+        type: "p",
+        text: "Yes. Point out what stays, or mark it, and we leave it in the unit. Say so in the photos so the price matches the pieces that are actually going.",
+      },
+      { type: "h3", text: "Is a tower storage cage the same booking?" },
+      {
+        type: "p",
+        text: "No. Book a cage with the flat it belongs to, as part of the move-out. A self-storage building is its own address, its own gate and its own hours.",
+      },
+    ],
+  },
+  {
+    slug: "water-heater-disposal-dubai",
+    title: "Water heater disposal in Dubai: after disconnection",
+    description:
+      "Water heater disposal in Dubai for electric tanks and gas geysers: who disconnects it, why the tank must be empty, and how the unit leaves.",
+    date: "2026-12-15",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Water heater disposal in Dubai starts after the unit is disconnected, cooled and empty. An electric tank in a cupboard and a gas geyser on a balcony are both heavy metal cylinders full of water until someone qualified isolates them and drains them. We collect the empty unit. We do not disconnect water, power or gas.",
+      },
+      {
+        type: "p",
+        text: "Photograph the heater where it is, the pipes, and the way out of the room. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Empty and cool, or it stays",
+        body: "A tank that is still full of water is not a carry. Have it drained, and leave it long enough that the metal is cool, before the crew arrives.",
+      },
+      { type: "h2", text: "Electric tank or gas geyser" },
+      {
+        type: "p",
+        text: "Say which you have in the first message. An electric storage tank is usually a cylinder in a kitchen cupboard, a bathroom void or a laundry niche, on its own circuit. A gas geyser is often smaller and fixed to a wall, with a flue and a gas pipe, sometimes on a balcony or in a service shaft.",
+      },
+      {
+        type: "p",
+        text: "The collection is the same shape either way: a technician finishes first, then we carry the dead unit. It is not the same job as an old air conditioner. Our [AC disposal](/blog/ac-unit-disposal-dubai) guide is about refrigerant and a unit a technician has already taken off the wall. A water heater has no refrigerant to recover. It has water, and sometimes gas.",
+      },
+      {
+        type: "p",
+        text: "It is also not a washing machine. A washer is a box on a floor with a hose. A heater is often bolted into a cupboard and still weighs as much as the water inside it. Our guide to [washing machine disposal](/blog/how-to-dispose-washing-machine-in-dubai) covers that appliance. Use this page for the tank or the geyser.",
+      },
+      { type: "h2", text: "Disconnect and drain before collection" },
+      {
+        type: "p",
+        text: "Ask a qualified technician, or the building's maintenance team, to isolate the supply and disconnect the unit. That means the electrical connection on an electric tank, and the gas supply on a geyser. It also means the water pipes. Our crew is not a plumbing, gas or electrical service. The appliance page says the same thing for anything plumbed in or gas-fed.",
+      },
+      {
+        type: "p",
+        text: "Draining is part of that visit, not something to improvise on the morning of the collection. A tank still full of hot water can scald, and a full tank is far heavier than the shell looks. We will not carry a unit that is still live, still on the gas, or still full.",
+      },
+      {
+        type: "p",
+        text: "If the geyser uses a gas cylinder rather than the building supply, the cylinder goes back to the supplier. It does not ride with the heater. Cylinders are not a mixed junk item. If you are replacing the heater as part of a kitchen strip-out, the kitchen guide explains who lifts the cabinets and who takes the appliances once they are free.",
+      },
+      { type: "h2", text: "Cupboards, balconies and the way out" },
+      {
+        type: "p",
+        text: "Measure the cupboard opening, not just the tank. A cylinder that fitted in when the kitchen was built may need the shelf or the door off before it will come out. Do not cut pipework yourself to make a gap. Leave that to the person who disconnected it.",
+      },
+      {
+        type: "p",
+        text: "A balcony or roof tank needs a photo of the stairs or the ladder, and of the door it must pass. We carry from any floor once there is a safe route. We do not lower a tank off a balcony on a rope. If the only way out is a shaft you cannot stand in, say so. The quote depends on it.",
+      },
+      {
+        type: "p",
+        text: "Move a cylinder only when two people can hold it. A tank that gets away on a stair is worse than waiting. If it will not turn on a landing, stop and say so in the photos. Do not cut the shell open to make it lighter.",
+      },
+      {
+        type: "p",
+        text: "Protect the floor on the path you can clear: a metal base will mark tile. Tell us the floor number and whether there is a service lift. A ground-floor villa laundry is a short carry. A high floor in a tower is a booked lift and a turned corridor.",
+      },
+      { type: "h2", text: "What happens to the old unit" },
+      {
+        type: "p",
+        text: "An empty heater is scrap metal and insulation, not something for the household bin or the recycling kiosk. We take it with the appliance load. Metal is recycled where that is possible. We do not issue a recycling certificate, and we do not promise a particular plant.",
+      },
+      {
+        type: "p",
+        text: "A working heater you are replacing only because the kitchen changed can sometimes be passed to someone who can use it. They would still need a technician to refit it. If nobody is collecting it before your deadline, it is a removal, not a listing. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you disconnect the water heater?" },
+      {
+        type: "p",
+        text: "No. A technician or the building maintenance team isolates power, water and gas, and drains the tank. We collect it after that. If we arrive and it is still connected or still full, we leave it.",
+      },
+      { type: "h3", text: "Can the heater go with the old kitchen?" },
+      {
+        type: "p",
+        text: "Yes, once it is disconnected and empty, and you have shown it in the photos with the rest of the [kitchen removal](/blog/old-kitchen-removal-dubai). A heater that is still on the wall is not part of a cabinet load.",
+      },
+      { type: "h3", text: "Do you take the gas cylinder as well?" },
+      {
+        type: "p",
+        text: "No. Return a cylinder to the supplier. We take the empty heater only.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
