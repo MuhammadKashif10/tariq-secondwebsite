@@ -159,6 +159,15 @@ These would compete with existing or planned pages, or add nothing:
 | Abu Dhabi or Sharjah pages | Outside the service area |
 | Thin "junk removal in <tiny community>" pages | Must meet the area page standard: genuinely local and at least 250 unique words |
 
+### After the 30-day calendar
+
+The calendar ended with #60. Later guides are chosen the same way: one primary keyword not already owned, a question rather than a service keyword, and a pillar that already exists. Record the separation from the nearest live guide before writing.
+
+| Date | # | Title | Primary keyword | Pillar | Separation |
+|---|---|---|---|---|---|
+| Tue 15 Dec | #61 | Storage unit clearance in Dubai: when the contract ends | storage unit clearance dubai | `/services/junk-removal` | A rented self-storage lock-up. Not warehouse racking and stock (#11), not a home garage (#24), not a tower basement cage (the move-out deposit guide). Facility rules are asked, not invented |
+| Tue 15 Dec | #62 | Water heater disposal in Dubai: after disconnection | water heater disposal dubai | `/services/appliance-removal` | The tank or geyser only, after a technician isolates and drains it. Not the AC guide (#39), not the washing-machine guide (#19), not a kitchen strip-out (#26). No gas, plumbing or electrical disconnection by the crew. Cylinders go back to the supplier |
+
 ## After day 30
 
 1. Pull Search Console queries for each new URL and record real impressions in [keyword-map.md](keyword-map.md). Replace "Not verified" only with measured data.

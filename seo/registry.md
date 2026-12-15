@@ -185,6 +185,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #58 | 29 | Exhibition stand disposal in Dubai: booths and props (52) | `/blog/exhibition-event-leftovers-dubai` | exhibition stand disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-13 |
 | #59 | 30 | Hoarder house clearance in Dubai: helping a family member (57) | `/blog/hoarder-house-clearance-dubai` | hoarder house clearance dubai | C3 Property clearances | /services/house-villa-clearance | Live 2026-12-14 |
 | #60 | 30 | Carpet disposal in Dubai: rugs, curtains and flooring (53) | `/blog/carpet-rug-disposal-dubai` | carpet disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-14 |
+| #61 | – | Storage unit clearance in Dubai: when the contract ends (55) | `/blog/storage-unit-clearance-dubai` | storage unit clearance dubai | C5 General junk | /services/junk-removal | Live 2026-12-15 |
+| #62 | – | Water heater disposal in Dubai: after disconnection (51) | `/blog/water-heater-disposal-dubai` | water heater disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-15 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 

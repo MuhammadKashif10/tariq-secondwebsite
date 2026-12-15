@@ -246,6 +246,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #58 | `/blog/exhibition-event-leftovers-dubai` | **exhibition stand disposal dubai** | event waste removal dubai; event leftovers clearance; booth dismantling waste; props disposal; pop-up clearance | Office & commercial | `/services/junk-removal` |
 | #59 | `/blog/hoarder-house-clearance-dubai` | **hoarder house clearance dubai** | hoarder cleanup; hoarding clearance; help someone declutter; compulsive hoarding support; heavy clutter clearance | Property clearance | `/services/house-villa-clearance` |
 | #60 | `/blog/carpet-rug-disposal-dubai` | **carpet disposal dubai** | rug disposal dubai; curtain disposal; carpet removal after renovation; vinyl flooring disposal; textile recycling dubai | Furniture | `/services/junk-removal` |
+| #61 | `/blog/storage-unit-clearance-dubai` | **storage unit clearance dubai** | self storage clearance dubai; empty storage unit dubai; storage facility junk removal; lock-up clearance dubai | Moving | `/services/junk-removal` |
+| #62 | `/blog/water-heater-disposal-dubai` | **water heater disposal dubai** | geyser disposal dubai; electric water heater removal; gas geyser disposal dubai; old water tank disposal | Appliances & e-waste | `/services/appliance-removal` |
 
 ## Open decisions
 
