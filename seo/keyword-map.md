@@ -251,6 +251,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #63 | `/blog/christmas-tree-disposal-dubai` | **christmas tree disposal dubai** | christmas tree recycling dubai; artificial christmas tree disposal; real christmas tree drop-off; christmas lights disposal | Seasonal | `/services/junk-removal` |
 | #64 | `/blog/get-rid-of-books-dubai` | **get rid of books dubai** | donate books dubai; sell used books dubai; book recycling dubai; old textbooks disposal | Furniture | `/services/junk-removal` |
 | #65 | `/blog/bicycle-disposal-dubai` | **bicycle disposal dubai** | old bike disposal dubai; e-scooter disposal dubai; donate bicycle dubai; abandoned bike building | Furniture | `/services/junk-removal` |
+| #66 | `/blog/dishwasher-disposal-dubai` | **dishwasher disposal dubai** | built-in dishwasher removal; freestanding dishwasher disposal; old dishwasher pickup dubai | Appliances & e-waste | `/services/appliance-removal` |
+| #67 | `/blog/barbecue-disposal-dubai` | **barbecue disposal dubai** | gas barbecue disposal dubai; charcoal grill disposal; bbq removal dubai; old grill collection | Furniture | `/services/junk-removal` |
 
 ## Open decisions
 

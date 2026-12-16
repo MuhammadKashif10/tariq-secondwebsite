@@ -8479,6 +8479,198 @@ export const posts: Post[] = [
       { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
     ],
   },
+  {
+    slug: "dishwasher-disposal-dubai",
+    title: "Dishwasher disposal in Dubai: built-in or freestanding",
+    description:
+      "Dishwasher disposal in Dubai for built-in and freestanding machines: who shuts off the water, what to empty, and how the unit leaves the kitchen.",
+    date: "2026-12-16",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Dishwasher disposal in Dubai depends on how the machine is fixed. A freestanding one stands on the floor and comes out once the water is shut off and the hoses are free. A built-in one is screwed into the cabinet run. We collect the machine after it is free of the plumbing. We do not disconnect water.",
+      },
+      {
+        type: "p",
+        text: "Photograph the front, the kickboard if there is one, and the path to the door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Free of the pipes, or it stays",
+        body: "If water is still connected, we do not pull the machine. A technician or the building's maintenance team isolates it first.",
+      },
+      { type: "h2", text: "Freestanding or built in" },
+      {
+        type: "p",
+        text: "Say which you have in the first photo. A freestanding dishwasher looks like a complete box, with its own top and sides, often at the end of a run or in a laundry niche. You can see the hoses behind it once it is pulled forward a few centimetres.",
+      },
+      {
+        type: "p",
+        text: "A built-in, or integrated, machine wears the same cabinet door as the rest of the kitchen. The door may be a panel clipped to the appliance. The sides are the cabinets, not the machine. Unscrewing that panel, and the brackets that hold the unit in the carcass, is what makes it a box you can carry. Leave that to the person who is happy to work on the cabinet. We are not kitchen fitters.",
+      },
+      {
+        type: "p",
+        text: "This is not a washing machine, even though both have a hose. Our guide to [washing machine disposal](/blog/how-to-dispose-washing-machine-in-dubai) is the laundry appliance, including stacked dryers. Use this page for the machine under the kitchen counter. A water heater is a tank or a geyser, covered on its own page, and it is a different disconnect.",
+      },
+      { type: "h2", text: "Shut the water off, then free the machine" },
+      {
+        type: "p",
+        text: "Turn off the water supply to the dishwasher before anyone pulls it. There is usually a small valve on the inlet hose under the sink. If you cannot find it, or the valve is seized, stop and ask a technician or building maintenance. Our crew moves appliances. We do not do plumbing.",
+      },
+      {
+        type: "p",
+        text: "Unplug the machine, or have the spur isolated if it is wired to a fused switch rather than a plug. Do not cut the cable to make the pull easier. Coil the cable and tape it to the back.",
+      },
+      {
+        type: "p",
+        text: "The inlet hose and the drain hose both have to come off, over a tray or a towel, because a little water will sit in them. Cap the drain or point it into a bowl. A wet trail through a marble kitchen is the thing neighbours notice in the lift afterwards.",
+      },
+      {
+        type: "p",
+        text: "On a built-in unit, the brackets at the top and sides come out before the box will slide. If the decor door is still clipped on, it makes the unit wider than the opening. Take that panel off and set it aside if you are keeping the kitchen. If the whole kitchen is going, the panel can travel with the machine, screwed flat or wrapped so the corners do not catch.",
+      },
+      { type: "h2", text: "Empty it and protect the floor" },
+      {
+        type: "p",
+        text: "Run a last cycle only if the machine still works and you have time. Then empty the filter, the salt reservoir if you can, and the bottom tray. Loose cutlery in the basket becomes a rattle and a puncture risk. Take the racks out if they slide, and carry them separately so the box is lighter.",
+      },
+      {
+        type: "p",
+        text: "A dishwasher is heavier than it looks once the door is full of water that did not drain. If it will not pump out, scoop what you can and say so in the photos. We would rather know it is still wet than find a flood on the landing.",
+      },
+      {
+        type: "p",
+        text: "Slide it on a blanket or a towel, not on bare tile, and not on a marble edge. The feet adjust. Wind them in so they do not gouge the floor on the way to the door. Clear the path: chairs, a bin, a rug that can slip.",
+      },
+      { type: "h2", text: "Getting it out of the kitchen" },
+      {
+        type: "p",
+        text: "Measure the narrowest door, not the kitchen. A freestanding machine often fits a standard doorway on its side only if two people control the tilt. Do not tip it onto the door. The door is the weak face. Keep it upright, or tilt it back onto the rear panel if the hallway demands it, and only for as long as the move takes.",
+      },
+      {
+        type: "p",
+        text: "Tell us the floor and whether there is a service lift. A villa kitchen onto a driveway is a short carry. A tower needs the lift booked the day before if the building requires it. We carry from any floor and sweep the kitchen floor we have crossed. We do not refit a plinth or a new machine.",
+      },
+      {
+        type: "p",
+        text: "If the dishwasher is leaving because the whole kitchen is being stripped, show it in the same photos as the cabinets. Our [kitchen removal](/blog/old-kitchen-removal-dubai) guide is the sequence for that job. A single machine, already free of the pipes, is an ordinary appliance collection. Same-day help exists only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. Metal is recycled where that is possible. We do not issue a recycling certificate.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you disconnect the dishwasher?" },
+      {
+        type: "p",
+        text: "No. Shut off the water, or have a technician do it, and have the hoses off before we arrive. If it is still plumbed in, we leave it.",
+      },
+      { type: "h3", text: "Can a broken dishwasher still be collected?" },
+      {
+        type: "p",
+        text: "Yes. It does not need to run. It does need to be disconnected, and you should say if it is leaking or if the door will not latch. Tape a door that swings open.",
+      },
+      { type: "h3", text: "Do you take the cabinet door as well?" },
+      {
+        type: "p",
+        text: "If you want it gone, yes, once it is off the machine or still fixed to it and the whole unit is free. If you are keeping the kitchen, leave the panel in the flat and tell us not to take it.",
+      },
+    ],
+  },
+  {
+    slug: "barbecue-disposal-dubai",
+    title: "Barbecue disposal in Dubai: the grill, not the cylinder",
+    description:
+      "Barbecue disposal in Dubai for gas, charcoal and electric grills: the cylinder goes back to the supplier, and the grill itself is a collection.",
+    date: "2026-12-16",
+    readMinutes: 5,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Barbecue disposal in Dubai is the grill, the trolley and the cover. A gas cylinder is not part of that load. It goes back to the supplier. We collect the metal once the cylinder is off and any ash is cold. We do not buy scrap, and we do not take gas.",
+      },
+      {
+        type: "p",
+        text: "Photograph the grill from the side so the size is clear, and photograph the path from the garden or balcony to the gate. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Cylinder off, ash cold",
+        body: "Leave the gas bottle with the supplier. Do not hide it in the grill cabinet and call the whole thing a trolley.",
+      },
+      { type: "h2", text: "Gas, charcoal or electric" },
+      {
+        type: "p",
+        text: "Say which fuel it uses. A gas barbecue has a regulator and a hose, and often a cylinder in the cabinet. A charcoal kettle is a bowl on legs, full of old coals. An electric grill has a plug and a cable, and no gas at all. The carry is similar. The preparation is not.",
+      },
+      {
+        type: "p",
+        text: "Built-in outdoor kitchens, with a grill set into a stone counter, are a different job from a trolley you can wheel. If the grill is cemented or screwed into masonry, a fitter or the person who built the counter releases it. We collect the unit once it is free. We do not cut stone or disconnect a piped gas line.",
+      },
+      {
+        type: "p",
+        text: "This is not a set of sun-bleached sofas. Our guide to [outdoor furniture](/blog/outdoor-furniture-disposal-dubai) is rattan, loungers and cushions. A grill can leave on the same day as that furniture, but price it as its own piece, with the cylinder already gone.",
+      },
+      { type: "h2", text: "The cylinder does not come with the grill" },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide lists LPG cylinders with the items that are not ordinary recyclable metal, and it points cylinders back to the supplier. Our [hazardous waste guide](/blog/hazardous-household-waste-dubai) says the same for a household cylinder. Unclip the regulator, close the valve, and return the bottle. Do not put it in a car boot in the sun while you wait for a quote, and do not stand it in the lobby.",
+      },
+      {
+        type: "p",
+        text: "If the grill is connected to a fixed gas point rather than a bottle, a qualified person isolates that point. We will not undo a gas fitting. If we arrive and the cylinder is still in the cabinet, or the hose is still on a live outlet, the grill stays where it is.",
+      },
+      {
+        type: "p",
+        text: "The hose and the regulator can come with the grill once they are off the bottle. Bag them so the metal end does not tear a seat or a sack. A regulator is small and easy to lose in the garden. It is not hazardous on its own once it is disconnected.",
+      },
+      { type: "h2", text: "Ash, grease and the path out" },
+      {
+        type: "p",
+        text: "Empty cold ash into a bag you can tie. Hot coals are not a collection. Grease in the tray will spill when the grill tilts on a step, so scrape what you can or tape the tray shut. Take the grates and the warming rack out if they lift, and stack them. They are sharp.",
+      },
+      {
+        type: "p",
+        text: "Wheel a trolley only as far as the ground is flat. On steps, two people lift. A large gas grill is wider than a side gate until the side shelves fold. Fold them, and measure the gate. In villa communities such as [Mirdif](/areas/mirdif), the side passage is often the narrow point, not the garden.",
+      },
+      {
+        type: "p",
+        text: "A balcony grill in a tower has to fit the lift. Do not lower it over the rail. Book the goods lift if the building asks for one, and tell us the floor. We carry from any floor and sweep the path we have used. Cover a marble floor if the feet are rusty. Sea air in coastal villas eats the frame. A seized wheel is normal. Say so, and we will carry rather than drag.",
+      },
+      { type: "h2", text: "What is worth passing on" },
+      {
+        type: "p",
+        text: "A clean gas grill, with a working ignition and no cylinder included, sometimes finds a neighbour. Be honest about rust and a cracked burner. A charcoal bowl with a hole in it will not sell. Give a listing a few days, then book the collection. A handover will not wait on a buyer. Fold a torn cover and tie it to the trolley so it does not trail on the stairs.",
+      },
+      {
+        type: "p",
+        text: "We do not buy the metal. Usable grills are reused where that is realistic, and the rest is disposed of properly. Nothing is dumped. We do not issue a recycling certificate. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the gas cylinder?" },
+      {
+        type: "p",
+        text: "No. Return it to the supplier. We take the grill, the trolley, the cover and the hose once they are off the bottle.",
+      },
+      { type: "h3", text: "Can a built-in grill come out with the counter?" },
+      {
+        type: "p",
+        text: "Only the parts that are already free. If the grill is still set in stone or still on a piped gas line, that release happens before we arrive. Show the loose unit in the photo, not the counter you hope we will demolish.",
+      },
+      { type: "h3", text: "Do you take a rusty charcoal kettle?" },
+      {
+        type: "p",
+        text: "Yes, once the ash is cold and bagged. A small kettle is a normal single item. Tell us if the lid is jammed shut with ash still inside.",
+      },
+    ],
+    sources: [
+      {
+        label: "Dubai Municipality: Waste Segregation Guide (December 2024), LPG cylinders return to the supplier",
+        url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
