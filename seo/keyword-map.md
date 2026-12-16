@@ -248,6 +248,9 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #60 | `/blog/carpet-rug-disposal-dubai` | **carpet disposal dubai** | rug disposal dubai; curtain disposal; carpet removal after renovation; vinyl flooring disposal; textile recycling dubai | Furniture | `/services/junk-removal` |
 | #61 | `/blog/storage-unit-clearance-dubai` | **storage unit clearance dubai** | self storage clearance dubai; empty storage unit dubai; storage facility junk removal; lock-up clearance dubai | Moving | `/services/junk-removal` |
 | #62 | `/blog/water-heater-disposal-dubai` | **water heater disposal dubai** | geyser disposal dubai; electric water heater removal; gas geyser disposal dubai; old water tank disposal | Appliances & e-waste | `/services/appliance-removal` |
+| #63 | `/blog/christmas-tree-disposal-dubai` | **christmas tree disposal dubai** | christmas tree recycling dubai; artificial christmas tree disposal; real christmas tree drop-off; christmas lights disposal | Seasonal | `/services/junk-removal` |
+| #64 | `/blog/get-rid-of-books-dubai` | **get rid of books dubai** | donate books dubai; sell used books dubai; book recycling dubai; old textbooks disposal | Furniture | `/services/junk-removal` |
+| #65 | `/blog/bicycle-disposal-dubai` | **bicycle disposal dubai** | old bike disposal dubai; e-scooter disposal dubai; donate bicycle dubai; abandoned bike building | Furniture | `/services/junk-removal` |
 
 ## Open decisions
 

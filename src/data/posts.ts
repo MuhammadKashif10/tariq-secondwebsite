@@ -8093,6 +8093,392 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "christmas-tree-disposal-dubai",
+    title: "Christmas tree disposal in Dubai: real and artificial",
+    description:
+      "Christmas tree disposal in Dubai: free drop-offs for real trees in January, what to do with an artificial tree, and where the lights should go.",
+    date: "2026-12-16",
+    readMinutes: 5,
+    tag: "Dubai guide",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Christmas tree disposal in Dubai depends on what the tree is made of. A real tree can usually go to a free recycling drop-off in early January, as long as every decoration is off. An artificial tree is plastic and metal, so it is kept, given away or collected as bulky junk.",
+      },
+      {
+        type: "p",
+        text: "This guide covers both, plus the lights, stands and boxes that come down at the same time. Drop-off schemes run for a few weeks each year and change between seasons, so check this year's dates before you load the car.",
+      },
+      {
+        type: "callout",
+        title: "Clearing more than the tree?",
+        body: "If the tree is going out with an old sofa or a pile of boxes, send one photo of everything on WhatsApp. We reply with a fixed price, and you pay after the job.",
+      },
+      { type: "h2", text: "Real trees: free recycling drop-offs" },
+      {
+        type: "p",
+        text: "Imported real trees are a seasonal stream, and a few organisations collect them for composting after the holidays. In January 2026, What's On reported that Spinneys and Waitrose stores took real trees until 15 January and sent them to Al Ma Organic Fertilizer Industries and Recycling for composting. ACE has run a similar Tree-Cycle scheme at its Dubai stores in past years.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check the dates for this season. Previous schemes have closed in mid-January, and some years later",
+          "Take off every decoration, hook, strand of tinsel and light. Composting schemes want the bare tree",
+          "Remove the stand, any nails and the metal base plate",
+          "Wrap the tree in an old sheet for the car. It sheds needles in the boot and on the lift floor",
+        ],
+      },
+      {
+        type: "p",
+        text: "A real tree is green waste, the same as cut branches. If a drop-off is not practical, it can go with garden waste. Our guide to [garden waste collection in Dubai](/blog/garden-waste-collection-dubai) explains what the community bins take and when a bin is the wrong size.",
+      },
+      { type: "h2", text: "Artificial trees: keep, give away or clear" },
+      {
+        type: "p",
+        text: "Many trees in Dubai homes are artificial. Their whole point is to be used again, so the first question is whether yours still has another year in it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Keep it: if the branches hold their shape and the hinges are sound, pack it in its box or a large bag before it gets crushed in storage",
+          "Give it away: a working tree with its stand is easy to pass to a neighbour, a school or a community group. Offer it in December, not in March",
+          "Clear it: a tree with snapped hinges, missing sections or a broken pre-lit circuit is junk. The composting schemes above take only real trees",
+        ],
+      },
+      {
+        type: "p",
+        text: "An artificial tree does not belong in a recycling bin. It is a mix of PVC needles, wire and a metal pole. Fold it as far as it goes, bag the loose branches together and keep the sections in one place for collection.",
+      },
+      { type: "h2", text: "Lights, decorations and the boxes" },
+      {
+        type: "p",
+        text: "The tree is rarely the only thing that goes. The decoration boxes come out of storage too, and some of what is inside has not worked for years.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fairy lights and pre-lit wires are electrical waste. Small electricals can go to the routes in our [e-waste guide](/blog/e-waste-disposal-dubai)",
+          "Battery-powered lights: take the batteries out. Loose household batteries go to a drop-off, not in a bag of decorations",
+          "Broken glass baubles: wrap them in paper and tape the bundle before it goes in any bag",
+          "Tinsel and glittered paper don't belong with dry recyclables. Put them with general waste",
+          "Cardboard boxes that are clean and dry can be flattened for recycling",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are keeping decorations, sort them the day the tree comes down. Anything broken or tangled beyond saving goes now, before it travels back into a cupboard for another year.",
+      },
+      { type: "h2", text: "Getting a tree out of a tower or villa" },
+      {
+        type: "p",
+        text: "A two-metre tree that came up in a box often goes down without one. In a tower, that means a trail of needles across the lobby and a tree that does not stand up in the lift.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Take the tree down where it stands, top section first if it is artificial",
+          "Wrap a real tree in a sheet or a tree bag before it leaves the room",
+          "Use the service lift for a large tree, and ask reception if you need to book it",
+          "Never leave a tree beside the building's bins. Dubai treats goods left near a waste container as a violation",
+        ],
+      },
+      {
+        type: "p",
+        text: "We collect artificial trees, stands and decoration boxes as part of a [junk collection](/services/junk-removal), often with whatever else has piled up over the holidays. Crews carry from any floor and sweep up, needles included. Same-day is sometimes possible when a slot is free. It is never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I put a real Christmas tree in the general bin?" },
+      {
+        type: "p",
+        text: "It will not fit, and it should not be left beside the bin either. Cut it down for green waste, or take it bare to one of the seasonal drop-offs. Check what your community's bins accept first.",
+      },
+      { type: "h3", text: "Will you take a pre-lit artificial tree?" },
+      {
+        type: "p",
+        text: "Yes. Tell us it is pre-lit and whether it has a battery pack. Remove any batteries you can reach. The tree itself is collected with the rest of the load.",
+      },
+      { type: "h3", text: "When should a real tree go?" },
+      {
+        type: "p",
+        text: "Before the drop-off schemes close in January, and before it dries out. A dry tree drops needles every time it is moved, and indoor air conditioning dries it quickly.",
+      },
+    ],
+    sources: [
+      { label: "What's On Dubai (January 2026): Christmas tree recycling in Dubai", url: "https://whatson.ae/2026/01/christmas-tree-recycling-dubai/" },
+      { label: "Zawya: Al-Futtaim ACE Tree-Cycle programme (press release)", url: "https://www.zawya.com/en/press-release/al-futtaim-ace-turns-a-white-christmas-green-with-its-tree-cycle-program-wo6vln0x" },
+      { label: "Gulf News: where Christmas trees in the UAE go after the festivities", url: "https://gulfnews.com/uae/where-do-the-xmas-trees-in-uae-disappear-after-the-christmas-festivities-1.100232162" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "get-rid-of-books-dubai",
+    title: "How to get rid of books in Dubai: donate, sell or recycle",
+    description:
+      "How to get rid of books in Dubai: which library takes donations, what second-hand shops want, how to recycle paper, and why boxes of books are heavy.",
+    date: "2026-12-16",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "To get rid of books in Dubai, donate the good ones, sell the few that are worth something, and recycle the rest as paper. Dubai Public Library has accepted used book donations at its branches, and second-hand bookshops take some titles. Textbooks, old magazines and damaged books usually end up in recycling.",
+      },
+      {
+        type: "p",
+        text: "Books are easy to give away one at a time and hard to move by the hundred. This guide is for the second case: a shelf, a study or a whole family library that has to go before a move or a clear-out.",
+      },
+      {
+        type: "callout",
+        title: "Boxes of books are heavier than they look",
+        body: "Send a photo of the shelves or the boxes on WhatsApp, and say roughly how many there are. We reply with a fixed price, and you pay after the job.",
+      },
+      { type: "h2", text: "Check every book before it goes" },
+      {
+        type: "p",
+        text: "People keep things in books. Before anything is boxed for donation or recycling, flick through each one.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cash, cheques, receipts and gift cards used as bookmarks",
+          "Photographs, letters and pressed flowers",
+          "Passwords, account numbers and notes written inside the cover",
+          "Signed or first editions that deserve a second look before they go",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a book has your name and address inside, tear out that page before it goes to a stranger.",
+      },
+      { type: "h2", text: "Donating: libraries and second-hand shops" },
+      {
+        type: "p",
+        text: "Gulf News reports that Dubai Public Library accepts used book donations at its branches during working hours, but not textbooks, magazines or pamphlets. Second-hand bookshops and community book swaps also take books. Each one sets its own rules.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Call before you go. Shops and libraries stop accepting when their shelves are full",
+          "Clean, recent fiction and children's books are the easiest to place",
+          "Old textbooks, outdated guides and encyclopaedias are the hardest. Most places refuse them",
+          "Books with water damage, mould or loose pages are not donations",
+        ],
+      },
+      {
+        type: "p",
+        text: "Children's books often have a second home close by. In villa communities, such as [Arabian Ranches](/areas/arabian-ranches), little free libraries and school book drives pass them on. Our guide to [donating furniture in Dubai](/blog/donate-furniture-dubai) covers the same questions for the shelves themselves.",
+      },
+      { type: "h2", text: "Selling: when books are worth it" },
+      {
+        type: "p",
+        text: "Most second-hand books sell for very little. A sale is worth the effort for a small number of titles, not for a full shelf.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Worth listing: collectable, signed or rare books, complete sets in good condition, and recent art or design books",
+          "Worth listing as a bundle: a series of children's books or a run of popular fiction",
+          "Not worth listing: mass-market paperbacks one at a time, old editions of textbooks and anything worn",
+        ],
+      },
+      {
+        type: "p",
+        text: "Set a cut-off date if you are moving. Our guide to [selling used furniture in Dubai](/blog/sell-used-furniture-dubai) explains where people list and when a sale stops being worth it. The same judgement applies to books.",
+      },
+      { type: "h2", text: "Recycling books as paper" },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide lists books among the dry recyclables once the plastic wrapping is removed. Keep them dry and away from food waste. A soaked book is general waste.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Take off plastic covers and shrink wrap",
+          "Hardback covers with heavy board or cloth can be torn off if your recycling point asks for it",
+          "Put books in the recycling bin a few at a time. A full box can split a bin bag and is too heavy for one lift",
+          "For more than a bin can take, a Smart Sustainability Oasis station or a collection is easier. Our guide to [recycling centres in Dubai](/blog/dubai-recycling-centres-guide) explains what the stations accept",
+        ],
+      },
+      { type: "h2", text: "Moving a whole library" },
+      {
+        type: "p",
+        text: "Books are dense. A large box of hardbacks can be too heavy for one person to lift safely, and a study full of them changes what a load holds. That is why we ask about books when we quote.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Use small boxes, not large ones. A large box of books is too heavy to carry safely",
+          "Tape the bottom twice, and do not use bin bags. They tear",
+          "Leave the shelves empty if they are going too, so they can be dismantled",
+          "Keep the donate, sell and keep boxes apart from the ones that are going",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [junk collection](/services/junk-removal) takes boxed books with the shelves and anything else that is going. Usable items are reused where possible, and the rest is recycled or disposed of properly. Crews carry from any floor and sweep up.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I leave boxes of books beside the recycling bins?" },
+      {
+        type: "p",
+        text: "No. Dubai treats goods left near a waste container as a violation, and wet cardboard soon spills across the bin room. Put books in the bin a few at a time, drop them off, or book a collection.",
+      },
+      { type: "h3", text: "What about old magazines and newspapers?" },
+      {
+        type: "p",
+        text: "Recycle them. Dubai Municipality's Waste Segregation Guide lists newspapers and magazines with the dry recyclables, once any plastic wrap is removed. Libraries and shops rarely want back issues, so don't spend a trip offering them.",
+      },
+      { type: "h3", text: "Do libraries take textbooks?" },
+      {
+        type: "p",
+        text: "Dubai Public Library has said it does not take textbooks, magazines or pamphlets. Some schools and second-hand shops take recent textbooks that are still on a syllabus. Ask before you take them.",
+      },
+      { type: "h3", text: "Will you take loose books that are not boxed?" },
+      {
+        type: "p",
+        text: "Yes, but boxing them first makes the job quicker and safer. If they are still on the shelves, say so in the photos so the quote allows for it.",
+      },
+    ],
+    sources: [
+      { label: "Gulf News: how to donate used books at public libraries and bookshops in Dubai", url: "https://gulfnews.com/living-in-uae/ask-us/dubai-how-to-donate-used-books-at-public-libraries-book-shops-1.1700830592605" },
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "bicycle-disposal-dubai",
+    title: "Bicycle disposal in Dubai: old bikes and e-scooters",
+    description:
+      "Bicycle disposal in Dubai: pass on a bike that still rides, clear one from a tower bike store, and deal with an e-scooter's battery safely first.",
+    date: "2026-12-16",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Bicycle disposal in Dubai is simple for a plain bike: give it away if it still rides, or have it collected with other junk if it doesn't. E-scooters and e-bikes are different, because the battery has to be checked first. A swollen or leaking battery never goes in a bag or a truck with the rest.",
+      },
+      {
+        type: "p",
+        text: "This guide covers bikes and scooters on their own: the one chained in a tower's bike store, the scooter on the balcony, and the children's bikes the family has outgrown. Garage clear-outs, where a bike is one item among many, are covered in a separate guide.",
+      },
+      {
+        type: "callout",
+        title: "Tell us about the battery",
+        body: "Send a photo of the bike or scooter on WhatsApp, and say whether it is electric. We reply with a fixed price, and you pay after the job.",
+      },
+      { type: "h2", text: "Does it still ride? Pass it on" },
+      {
+        type: "p",
+        text: "A bike that looks finished often needs air and a little oil. Before you decide, pump up the tyres, check the brakes and spin the wheels.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Easy to pass on: children's bikes, balance bikes and scooters in working order. Families look for them as children grow",
+          "Worth selling: a good-quality road, mountain or folding bike, cleaned, with clear photos and the frame size",
+          "Probably not worth selling: a rusted frame, a bent wheel, or a cheap bike that needs more parts than it is worth",
+          "Not for passing on: anything with a cracked frame or brakes that do not work",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our guide to [selling used furniture in Dubai](/blog/sell-used-furniture-dubai) explains where people list and when a sale stops being worth the effort. A bike sells the same way: clean, honest photos and a cut-off date.",
+      },
+      { type: "h2", text: "E-scooters and e-bikes: the battery first" },
+      {
+        type: "p",
+        text: "Most e-scooters and e-bikes run on lithium-ion batteries. An old one that has been left in the sun, dropped or charged after it started to swell can catch fire. Check it before anyone moves it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Look at the deck and the battery case. A bulge, a split or a sweet chemical smell means stop",
+          "Do not charge a damaged battery to test it, and do not open the pack",
+          "If the battery is removable and intact, take it out and keep it apart from the scooter",
+          "If it is swollen or leaking, keep it on a hard surface away from anything that burns, and ask where it can go. Our guide to [disposing of batteries in Dubai](/blog/where-to-dispose-batteries-in-dubai) covers what to do",
+        ],
+      },
+      {
+        type: "p",
+        text: "A scooter with an intact battery can be collected if you tell us about it. A swollen or leaking lithium battery stays out of the truck, because it is a fire risk. We can still take the rest of the load.",
+      },
+      { type: "h2", text: "Bikes in tower bike stores and on balconies" },
+      {
+        type: "p",
+        text: "Tower bike stores fill up with bikes nobody claims: flat tyres, rusted chains and a lock with no key. If one of them is yours, it is your job to remove it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Find the key before the day, or cut the lock yourself. A bike still locked to a rack can't be collected",
+          "Tell building management if the bike store is locked, and ask them to open it on the day",
+          "Bikes on balconies come back through the flat. Lay a sheet down if the tyres are dusty or wet",
+          "Never leave a bike beside the bins or chained to a railing when you move out",
+        ],
+      },
+      {
+        type: "p",
+        text: "Bikes left in public places get removed. Gulf News has reported the RTA removing bicycles abandoned at Dubai Metro station racks. Do not wait for that to happen to yours.",
+      },
+      { type: "h2", text: "Helmets, seats and accessories" },
+      {
+        type: "ul",
+        items: [
+          "Helmets: don't pass on a helmet that has taken a hard knock, even if it looks fine. The foam inside may already be crushed",
+          "Child seats and trailers: check the straps and buckles before you offer them to another family",
+          "Pumps, locks with keys and spare tubes are worth handing over with the bike. They make it easier to give away",
+          "Lights and bike computers usually have batteries. Take those out before anything is bagged",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the bike is coming off a tower balcony with plant pots and boxes, our guide to [balcony junk removal](/blog/balcony-junk-removal-dubai) covers the rest of that clear-out.",
+      },
+      { type: "h2", text: "Getting it collected" },
+      {
+        type: "p",
+        text: "A bike is a standard item in a [junk collection](/services/junk-removal). It is often one of several things going from a flat, a store or a villa.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Say how many bikes and scooters there are, and which are electric",
+          "Take off child seats, baskets and lights you want to keep",
+          "Unlock every bike, or have the key ready",
+          "Book the service lift in a tower, and tell the gate in a gated community",
+        ],
+      },
+      {
+        type: "p",
+        text: "Usable bikes are passed on where their condition allows, and the rest goes for recycling or proper disposal. We do not buy bikes or scrap metal. If a bike is worth money, sell it first.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I put a broken bike in the building's bin room?" },
+      {
+        type: "p",
+        text: "No. A bike is bulky waste, not household rubbish. Dubai treats goods left near a waste container as a violation, and building management may charge to remove it.",
+      },
+      { type: "h3", text: "Do you take electric scooters?" },
+      {
+        type: "p",
+        text: "Yes, when the battery is intact and you tell us before the day. We do not take swollen, leaking or damaged lithium batteries.",
+      },
+      { type: "h3", text: "Can I get rid of an abandoned bike in my building?" },
+      {
+        type: "p",
+        text: "Not on your own say-so. A bike someone left in the bike store still belongs to someone. Tell building management, and let them decide what happens to it.",
+      },
+    ],
+    sources: [
+      { label: "Gulf News: abandoned bicycles removed from Dubai Metro stations", url: "https://gulfnews.com/uae/transport/uae-abandoned-bicycles-removed-from-dubai-metro-stations-1.90551394" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
