@@ -190,6 +190,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #63 | – | Christmas tree disposal in Dubai: real and artificial (53) | `/blog/christmas-tree-disposal-dubai` | christmas tree disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
 | #64 | – | How to get rid of books in Dubai: donate, sell or recycle (57) | `/blog/get-rid-of-books-dubai` | get rid of books dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
 | #65 | – | Bicycle disposal in Dubai: old bikes and e-scooters (51) | `/blog/bicycle-disposal-dubai` | bicycle disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
+| #66 | – | Dishwasher disposal in Dubai: built-in or freestanding (54) | `/blog/dishwasher-disposal-dubai` | dishwasher disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-16 |
+| #67 | – | Barbecue disposal in Dubai: the grill, not the cylinder (55) | `/blog/barbecue-disposal-dubai` | barbecue disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 
