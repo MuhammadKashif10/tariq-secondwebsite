@@ -8671,6 +8671,184 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "oven-disposal-dubai",
+    title: "Oven disposal in Dubai: gas cooker or electric",
+    description:
+      "Oven disposal in Dubai for a gas cooker or an electric oven: who isolates the supply, when the hob comes off, and how the unit leaves the kitchen.",
+    date: "2026-12-17",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Oven disposal in Dubai starts only after the cooker is dead. A gas hob stays on the supply until a qualified person isolates it. An electric oven is either unplugged or still on a cooker switch. We collect the appliance once it is free. We do not disconnect gas, and we do not touch a hard-wired circuit.",
+      },
+      {
+        type: "p",
+        text: "Photograph the front, the fuel type, and the gap it has to pass. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Isolated, or it stays in the run",
+        body: "A hose still on the gas, or a cable still in a live switch, means we do not pull the cooker.",
+      },
+      { type: "h2", text: "Gas cooker or electric oven" },
+      {
+        type: "p",
+        text: "Say which you have. A gas cooker has a hose and a regulator, or a fixed pipe, and burners on top. An electric oven may be a full range with a ceramic top, or a built-in oven in a tall housing with a separate hob above it. The photo of the connection is what tells us the job is ready.",
+      },
+      {
+        type: "p",
+        text: "This is not the [dishwasher](/blog/dishwasher-disposal-dubai) under the counter, and it is not the water heater. A dishwasher is a plumbed box with hoses. A heater is a tank or a geyser. A cooker is the appliance you bake and fry on. If the whole kitchen is coming out, our [kitchen removal](/blog/old-kitchen-removal-dubai) guide is the sequence. This page is the oven on its own.",
+      },
+      { type: "h2", text: "Isolate it before anyone lifts" },
+      {
+        type: "p",
+        text: "For gas, ask a qualified person or the building's maintenance team to close the supply and disconnect the cooker. Do not undo a gas fitting yourself. If the cooker uses a cylinder, that bottle goes back to the supplier. It does not travel with the oven. Tell us in the photo if a bottle is still in the kitchen so we do not arrive expecting a clear run.",
+      },
+      {
+        type: "p",
+        text: "For electric, a plug can come out of the socket. A cooker on a large switch in the wall is hard-wired. Leave that switch to an electrician. Do not cut the cable to free the unit. Coil whatever cable remains and tape it to the back so it cannot catch a foot.",
+      },
+      {
+        type: "p",
+        text: "Let the oven cool. A cabinet that was on an hour ago will burn whoever grips the door. Empty the cavity. Take out trays, racks and a rotisserie spit. A forgotten tray turns into a slide when the oven tilts in a corridor.",
+      },
+      { type: "h2", text: "The oven and the hob are not always one piece" },
+      {
+        type: "p",
+        text: "A freestanding range is one box: hob on top, oven below, sometimes a grill. It rolls if the feet are not seized. A built-in oven is a separate box in a housing, and the hob is a glass or gas panel in the worktop. They leave as two items. Say so, and photograph both.",
+      },
+      {
+        type: "p",
+        text: "The housing shelves and the cupboard door are kitchen furniture. If you are keeping the kitchen, leave them. If they are waste, they can go in the same visit once they are unscrewed. We are not fitters. We do not cut a worktop to release a hob that is still clamped in.",
+      },
+      {
+        type: "p",
+        text: "A range with a griddle plate is heavier than a plain oven. Grease in that plate will spill. Scrape what you can, or tape a tray under it. Tell us if the door will not latch. Tape it shut. If the storage drawer under the oven still has pans in it, empty that too. A drawer that flies open on the stairs drops metal onto the landing.",
+      },
+      { type: "h2", text: "Getting it out of the run" },
+      {
+        type: "p",
+        text: "Measure the kitchen door and the turn into the hall, not just the oven width. A range often needs the feet wound in, and two people, before it will pass. Do not tip it onto the glass lid. Slide it on a blanket if the floor is marble or tile that marks. In a tower, check the lift as well. A cabin that looks wide can still be too shallow for a range on its side. Photograph the open lift if you can. A one-piece cooker does not split to fit. Only a separate hob and oven come apart.",
+      },
+      {
+        type: "p",
+        text: "Tell us the floor and whether the building wants the service lift booked. We carry from any floor and sweep the kitchen we have crossed. We do not install the replacement. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      {
+        type: "p",
+        text: "Metal is recycled where that is possible. We do not issue a recycling certificate, and we do not buy the cooker as scrap. A working range sometimes finds a buyer if you have time. A cracked glass top, or a cooker you cannot honestly describe as safe to reconnect, is a collection.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you disconnect the gas?" },
+      {
+        type: "p",
+        text: "No. A qualified person isolates the supply and disconnects the cooker. We collect it after that. If the hose is still live, we leave the cooker where it is.",
+      },
+      { type: "h3", text: "Can the hob and the oven go on the same visit?" },
+      {
+        type: "p",
+        text: "Yes, if both are already free and both are in the photos. A hob still clamped in the worktop is not ready.",
+      },
+      { type: "h3", text: "Do you take a cooker that no longer heats?" },
+      {
+        type: "p",
+        text: "Yes. It does not need to work. It needs to be disconnected, cool, and empty of trays. Say if a door has come off its hinge.",
+      },
+    ],
+  },
+  {
+    slug: "shower-screen-disposal-dubai",
+    title: "Shower screen disposal in Dubai: glass after a refit",
+    description:
+      "Shower screen disposal in Dubai once the glass is off the wall: how to wrap panels, what happens to the frame, and why a fixed screen waits for a fitter.",
+    date: "2026-12-17",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Shower screen disposal in Dubai is the glass and the frame after they are off the wall. A panel that is still screwed to the tile, or still holding a door on its hinges, is a fitter's job first. We collect the pieces once they are down, wrapped, and out of the shower tray. We do not glaze, and we do not rip a screen off a finished wall.",
+      },
+      {
+        type: "p",
+        text: "Photograph each panel, the frame, and the path to the front door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Down, dry and wrapped",
+        body: "Glass still on the wall stays there. Loose panels need cardboard on both faces and tape on the edges before they go near a stair.",
+      },
+      { type: "h2", text: "A fixed screen or a freestanding enclosure" },
+      {
+        type: "p",
+        text: "A fixed screen is a panel, or a panel and a door, bolted to the wall and sometimes to the tray. A freestanding enclosure is a frame you can see all the way around, often in a corner. Either way, if it is still doing the job of a shower, it is not waste yet.",
+      },
+      {
+        type: "p",
+        text: "This is not a [glass dining table](/blog/dining-table-disposal-dubai). That is a piece of furniture with a top you can lift off a base. A shower panel is tall, thin, and usually tempered. It leaves the bathroom on its edge. Our guide to [renovation waste rules](/blog/renovation-waste-rules-dubai) is who is responsible for the wider refit. This page is only the screen.",
+      },
+      { type: "h2", text: "Take it down before collection" },
+      {
+        type: "p",
+        text: "Have the person doing the bathroom remove the screen. That means the screws in the wall channel, the hinges, and any bracket on the tray. We arrive to carry what is already a stack of glass and metal. If the photos show a screen still in use, we will say it is not ready. A screen that comes down the same morning as the collection needs an earlier start, so the glass is wrapped before we are at the door.",
+      },
+      {
+        type: "p",
+        text: "Do not hit a panel to crack it out. Tempered glass can go from one sheet to a pile of cubes if a corner takes the blow. That pile is harder to wrap, and it cuts. Leave the sheet whole.",
+      },
+      {
+        type: "p",
+        text: "The tray, if it is acrylic or stone and you want it gone, is a separate piece. A tray still plumbed to the waste is not ours to disconnect. A tray already lifted, with the waste capped by your fitter, can sit with the glass in the same quote.",
+      },
+      { type: "h2", text: "Wrapping the glass" },
+      {
+        type: "p",
+        text: "Cardboard on both faces, tape across the edges, and a note that says glass. Stand the wrapped panel where it cannot fall. Do not lay a long panel flat across a tiled floor and then try to pick it up from the middle. Two people, on the edges.",
+      },
+      {
+        type: "p",
+        text: "A door with a handle still on it will catch a door frame. Take the handle off or pad it. Hinges that stick out do the same. Bag the screws and the hinges with the frame so the stair is not full of small metal.",
+      },
+      {
+        type: "p",
+        text: "Wet glass is slippery. Dry the panel before you wrap it. A bathroom that is still being used should not have a bare panel leaning on the towel rail overnight. Move it to a clear corner, or book the collection for the day it comes down. Count the panels in the message. A door plus a fixed side is two sheets, and a missing count is how a piece gets left in the flat.",
+      },
+      { type: "h2", text: "Frames, and the way out" },
+      {
+        type: "p",
+        text: "Aluminium frames bend if you twist them through a narrow bathroom door. Slide them on the flat. In a tower, the service lift is the right route. Tell us the floor and whether the building wants that lift booked. A villa ground floor is a short carry to the truck. A high floor is the same glass with more corners.",
+      },
+      {
+        type: "p",
+        text: "We carry from any floor and sweep the bathroom we have crossed. We do not retile, reseal, or fit the new screen. Sharp offcuts and broken cubes, if the glass did fail, go in a taped box, not in an open bag of tiles. Mixed renovation waste is fine in one visit when the photos show both. Do not park a bare panel in the corridor while you wait. In a tower that corridor is the building's, and a sheet of glass there is a hazard for everyone else on the floor.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. We do not issue a recycling certificate for the glass or the frame.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take a shower screen off the wall?" },
+      {
+        type: "p",
+        text: "No. Have it taken down first. We collect the panels and the frame once they are off, wrapped, and clear of the tray.",
+      },
+      { type: "h3", text: "Can broken glass go in with the bags of tiles?" },
+      {
+        type: "p",
+        text: "Only in a closed, taped box, and only if you have said there is broken glass. Loose shards in an open rubble bag cut the person who lifts it.",
+      },
+      { type: "h3", text: "Do you take the old tray as well?" },
+      {
+        type: "p",
+        text: "Yes, if it is already lifted and the waste pipe is not our job to cap. Show it in the photo next to the glass so the price includes it.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
