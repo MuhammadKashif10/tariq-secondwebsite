@@ -8849,6 +8849,188 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "piano-disposal-dubai",
+    title: "Piano disposal in Dubai: getting it through the door",
+    description:
+      "Piano disposal in Dubai for an upright or a grand you no longer want: measure the door first, and know we collect it rather than tune or move it.",
+    date: "2026-12-18",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Piano disposal in Dubai is a collection of an instrument you are finished with, not a move to another room in playing order. An upright is a tall heavy box. A grand is wider than most apartment doors until the lid and the legs are dealt with. We carry it out once you have shown us the door and the route. We do not tune it, and we do not deliver it as a playing piano.",
+      },
+      {
+        type: "p",
+        text: "Photograph the whole instrument, the keyboard side, and the narrowest door on the way out. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "The door decides the job",
+        body: "If the piano will not pass the door in the photos, say so. Do not tip it onto the keys to force a corner.",
+      },
+      { type: "h2", text: "Upright or grand" },
+      {
+        type: "p",
+        text: "Say which it is in the first line. An upright stands against a wall, with the keyboard at sitting height and the works above it. A grand or a baby grand sits on three legs, with a lid that props open. They do not leave a flat the same way.",
+      },
+      {
+        type: "p",
+        text: "Close the lid and the fallboard on an upright before anyone grips it. Lock the fallboard if it has a key, and keep that key, or tape the fallboard shut. Loose sheet music, a metronome and a lamp on top come off first. They are not part of the instrument's weight, and they fall.",
+      },
+      {
+        type: "p",
+        text: "On a grand, the music desk and the lid come off only if they lift without tools you do not have. The legs unscrew on some instruments and not on others. If you have never taken a leg off, leave them on and say so. A leg that comes out halfway is worse than a piano that stays whole. We will not rebuild it at the other end.",
+      },
+      { type: "h2", text: "Measure the door before you book" },
+      {
+        type: "p",
+        text: "Measure the piano at its widest point and the door at its narrowest, including the frame, not the painted opening. An upright often needs a tilt to pass, and that tilt needs height in the hall as well as width in the door. A low ceiling on a landing can stop a tilt that worked in the living room.",
+      },
+      {
+        type: "p",
+        text: "Photograph a tape in the door if you can. Corners matter as much as the opening. A right-angle turn into a Dubai apartment corridor is where uprights stick. Clear shoes, a console table and any rug that can slip before the day.",
+      },
+      {
+        type: "p",
+        text: "Stairs are a separate question from the door. Our guide to [furniture when there is no lift](/blog/heavy-furniture-removal-without-lift-dubai) is the general method for landings and what to clear. A piano is heavier and more awkward than a sofa. If the building has no lift and the stair is tight, the photos of the stair matter more than the photos of the polish.",
+      },
+      { type: "h2", text: "What we will and will not do" },
+      {
+        type: "p",
+        text: "We dismantle furniture where it needs to come apart to pass a door, and we carry from any floor. For a piano, that means the parts that already come off without forcing the case: a loose lid, a bench, a music desk. We do not take the action out, and we do not split the soundboard to make a lighter load.",
+      },
+      {
+        type: "p",
+        text: "We do not tune, store, or set the piano up in a new home as an instrument. If you want it to play somewhere else, that is a piano mover's job, booked by you, before you decide it is waste. If nobody will take it as an instrument, it is a collection. A buyer from a residents' group still has to get it through their own door. Our guide to [selling used furniture](/blog/sell-used-furniture-dubai) is the point at which a listing stops being worth the wait.",
+      },
+      {
+        type: "p",
+        text: "The bench goes with the piano if you want it gone. Pedals that stick, a cracked key cover, or a missing wheel should be in the message. We would rather know it does not roll than drag a seized caster across marble.",
+      },
+      { type: "h2", text: "Lifts, and the day itself" },
+      {
+        type: "p",
+        text: "Tell us the floor and whether the building wants the service lift booked. A piano in a villa on the ground floor is a door and a path to the truck. A piano on a high floor is the same instrument plus the lift cabin. Measure the cabin if the piano is a grand. Do not book a passenger lift that the building has banned for goods.",
+      },
+      {
+        type: "p",
+        text: "Protect the floor on the path you can. A blanket under the lower edge helps on tile. Do not tip the instrument onto the keyboard to spin it. Two people is the minimum for an upright on the flat. A stair needs a plan from the photos, not a hope on the day.",
+      },
+      {
+        type: "p",
+        text: "We sweep up where we have carried. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. We do not buy the piano as scrap, and we do not promise it will be reused as an instrument.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the piano to another flat so it can still be played?" },
+      {
+        type: "p",
+        text: "No. We collect instruments that are leaving as unwanted furniture. A move that has to arrive in tune is a specialist you book yourself.",
+      },
+      { type: "h3", text: "Can you split an upright to get it down a tight stair?" },
+      {
+        type: "p",
+        text: "No. If the case will not pass, the job waits until there is a route, or you decide on a specialist. We do not take the works out of the case.",
+      },
+      { type: "h3", text: "Do you take a digital piano as well?" },
+      {
+        type: "p",
+        text: "Yes. A digital piano on a stand is a normal furniture piece, lighter than an upright. Unplug it, and bag the pedals and the stand screws. Say if it is a full upright-style cabinet or a keyboard on a metal frame.",
+      },
+    ],
+  },
+  {
+    slug: "aquarium-disposal-dubai",
+    title: "Aquarium disposal in Dubai: empty the tank first",
+    description:
+      "Aquarium disposal in Dubai after the fish are rehomed: empty the tank, bag the gravel, and send photos of the glass, the stand and the kit.",
+    date: "2026-12-18",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Aquarium disposal in Dubai starts when the tank is empty. The fish need a home that is not our truck. The water has to be gone before anyone lifts the glass. We collect a dry tank, the stand and the kit. We do not take live animals, and we do not carry a tank that still holds water.",
+      },
+      {
+        type: "p",
+        text: "Photograph the empty tank, the stand, and the bags of gravel. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Empty, or it stays",
+        body: "A tank with water in it is not a furniture carry. Drain it, and let the glass dry, before the crew is booked.",
+      },
+      { type: "h2", text: "Rehome the fish first" },
+      {
+        type: "p",
+        text: "Find a home for the fish, the snails and any other livestock before you think about the glass. A neighbour, a shop that will take them, or someone in a residents' group. We will not transport them, and we will not decide where they should go. If they are still in the tank on the day, we leave the tank.",
+      },
+      {
+        type: "p",
+        text: "Plants you want to keep come out with the fish. Plants you are finished with can sit in a bag with the gravel, not loose and wet on a sofa. Do not tip a live tank off a balcony to empty it. That water, and whatever is in it, lands on someone else.",
+      },
+      { type: "h2", text: "Empty the water and the gravel" },
+      {
+        type: "p",
+        text: "Drain into a drain the building allows, a bucket at a time if the tank has no valve. Do not run a hose out of a high-floor window. Do not empty a hundred litres across a corridor. Salt water and fresh water are the same rule for us: the tank arrives dry. We do not pump it out.",
+      },
+      {
+        type: "p",
+        text: "Gravel and sand are heavy even when the water is gone. Scoop them into strong bags you can tie, and do not overfill a bag you cannot lift. Wet gravel in a thin sack splits on the stair. If the stand is particle board, years of splashes may have softened it. Say so. A stand that folds when it is lifted is a different carry from a stand that is sound.",
+      },
+      {
+        type: "p",
+        text: "Leave the filter, the heater, the lights and the pump unplugged and dry. Bag the cables. A glass heater tube is easy to break in a box of ornaments. This heater is the small one from the tank, not the household water heater in the cupboard.",
+      },
+      { type: "h2", text: "The tank, the stand and the kit" },
+      {
+        type: "p",
+        text: "A small tank is one piece. A large one may have a cabinet stand, a sump underneath, and a canopy with lights. Photograph them as separate items if they come apart. We take what is in the photos. A canopy left in the bedroom is not included because the tank was in the living room.",
+      },
+      {
+        type: "p",
+        text: "Glass that is still a box should stay a box until it is outside. Do not smash it to fit a bin. Edges get taped or wrapped so they do not catch a door. This is not a shower screen. Those panels come off a bathroom wall, and that job is in our [shower screen guide](/blog/shower-screen-disposal-dubai). An aquarium is a tank that used to hold water.",
+      },
+      {
+        type: "p",
+        text: "If a seam has already failed and the tank is in pieces, stack the panels, wrap them, and say there is broken glass. Loose shards do not go in an open bag with the gravel. A cracked panel that is still in the frame can travel as one unit if you have told us.",
+      },
+      { type: "h2", text: "Getting it out of the flat" },
+      {
+        type: "p",
+        text: "Measure the tank against the door before you assume it leaves in one piece. A long tank often needs to be turned on its end, and that needs height. The stand may be wider than the tank once the doors are open. Take the stand doors off if they lift, and bag the hinges. A rim around the top of the glass catches on the door frame even when the tank itself looks narrow enough. Photograph that rim if the fit is close.",
+      },
+      {
+        type: "p",
+        text: "Tell us the floor and whether there is a service lift. We carry from any floor and sweep where we have walked. We do not lower a tank off a balcony. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      {
+        type: "p",
+        text: "A dry, clean tank in one piece sometimes finds another hobbyist. Give that a short deadline. If nobody collects it before you need the room, book the clearance. We do not buy the glass, and we do not issue a certificate for it. Leave a note on the tank if the stand is staying, so the crew does not take a cabinet you still use.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the fish?" },
+      {
+        type: "p",
+        text: "No. Rehome them before we arrive. If they are still in the water, the tank stays.",
+      },
+      { type: "h3", text: "Can you empty the tank on the day?" },
+      {
+        type: "p",
+        text: "No. We do not pump out aquarium water, and we do not carry a tank that still has water in it. Drain it, bag the gravel, and then send the photos.",
+      },
+      { type: "h3", text: "Do you take the cabinet under the tank?" },
+      {
+        type: "p",
+        text: "Yes, if it is in the photos and you want it gone. Say if the board is swollen from old spills, so we know it may not hold together on the stairs.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
