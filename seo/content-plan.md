@@ -174,6 +174,8 @@ The calendar ended with #60. Later guides are chosen the same way: one primary k
 | Wed 16 Dec | #67 | Barbecue disposal in Dubai: the grill, not the cylinder | barbecue disposal dubai | `/services/junk-removal` | The grill and trolley. Not outdoor sofas and loungers (#51). Cylinders go back to the supplier, as in the segregation guide and #53. No piped-gas disconnection. No scrap buying |
 | Thu 17 Dec | #68 | Oven disposal in Dubai: gas cooker or electric | oven disposal dubai | `/services/appliance-removal` | The cooker only, after gas or a hard-wired supply is isolated. Not the dishwasher (#66), not the water heater (#62), not a full kitchen strip-out (#26). No gas or electrical disconnection by the crew. Cylinders go back to the supplier |
 | Thu 17 Dec | #69 | Shower screen disposal in Dubai: glass after a refit | shower screen disposal dubai | `/services/construction-debris-removal` | Panels and frame once they are off the wall. Not a glass dining table (#55). Not the renovation-rules guide, which it links for who is responsible for the wider refit. Crews do not uninstall a screen that is still fixed |
+| Fri 18 Dec | #70 | Piano disposal in Dubai: getting it through the door | piano disposal dubai | `/services/furniture-removal` | An unwanted upright or grand, collected as furniture. Not the general no-lift guide (#35), which it links for stairs. No tuning, no delivery as a playing instrument, and the case is not split |
+| Fri 18 Dec | #71 | Aquarium disposal in Dubai: empty the tank first | aquarium disposal dubai | `/services/junk-removal` | A dry tank, stand and kit after the fish are rehomed. Water is not taken or pumped out. Not a shower screen (#69). Not the household water heater. No live animals |
 
 ## After day 30
 

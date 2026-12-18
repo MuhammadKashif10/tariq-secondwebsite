@@ -255,6 +255,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #67 | `/blog/barbecue-disposal-dubai` | **barbecue disposal dubai** | gas barbecue disposal dubai; charcoal grill disposal; bbq removal dubai; old grill collection | Furniture | `/services/junk-removal` |
 | #68 | `/blog/oven-disposal-dubai` | **oven disposal dubai** | gas cooker disposal dubai; electric oven removal; built-in oven disposal; old hob disposal dubai | Appliances & e-waste | `/services/appliance-removal` |
 | #69 | `/blog/shower-screen-disposal-dubai` | **shower screen disposal dubai** | shower glass disposal dubai; shower enclosure removal; bathroom glass panel disposal; shower door disposal | Renovation & garden | `/services/construction-debris-removal` |
+| #70 | `/blog/piano-disposal-dubai` | **piano disposal dubai** | upright piano removal dubai; grand piano disposal; get rid of a piano dubai; digital piano disposal | Furniture | `/services/furniture-removal` |
+| #71 | `/blog/aquarium-disposal-dubai` | **aquarium disposal dubai** | fish tank disposal dubai; empty aquarium removal; fish tank stand disposal; old aquarium collection | Furniture | `/services/junk-removal` |
 
 ## Open decisions
 
