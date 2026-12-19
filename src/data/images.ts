@@ -253,4 +253,6 @@ export const postPhotos: Record<string, Photo> = {
   "shower-screen-disposal-dubai": photos.renovationRoom,
   "piano-disposal-dubai": photos.moversDoorway,
   "aquarium-disposal-dubai": photos.diningRoom,
+  "cooker-hood-disposal-dubai": photos.renovation,
+  "bathtub-disposal-dubai": photos.renovationRoom,
 };
