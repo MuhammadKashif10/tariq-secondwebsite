@@ -9031,6 +9031,176 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "cooker-hood-disposal-dubai",
+    title: "Cooker hood disposal in Dubai: after it's off the wall",
+    description:
+      "Cooker hood disposal in Dubai once the hood is off the wall: chimney, cabinet or island, who isolates the power, and how the metal leaves.",
+    date: "2026-12-19",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Cooker hood disposal in Dubai starts when the hood is already off the wall or out of the cabinet. A chimney hood, a cabinet hood and an island hood all leave as metal and filters, not as part of the oven underneath. We collect the hood once the power is dead and it is in your hands, or on the floor. We do not unbolt it from the tiles, and we do not disconnect a hard-wired spur.",
+      },
+      {
+        type: "p",
+        text: "Photograph the hood where it is, or the pieces if it is already down, and the path to the door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Down, and electrically dead",
+        body: "A hood still screwed to the wall, or still on a live cable, stays up. Have it released first.",
+      },
+      { type: "h2", text: "Chimney, cabinet or island" },
+      {
+        type: "p",
+        text: "Say which shape you have. A chimney hood is a canopy with a decorative flue to the ceiling. The flue is usually two pieces that slide apart. A cabinet hood sits inside a cupboard above the hob, with a door or a panel in front. An island hood hangs from the ceiling over a peninsular, and the fixings are in the ceiling, not the wall.",
+      },
+      {
+        type: "p",
+        text: "This is not the cooker. Our [oven guide](/blog/oven-disposal-dubai) is the gas or electric range. The hood is the fan above it. If the whole kitchen is coming out, the sequence for cabinets and worktops is in the [kitchen removal guide](/blog/old-kitchen-removal-dubai). This page is only the hood.",
+      },
+      {
+        type: "p",
+        text: "Some hoods only recirculate through a charcoal filter. Others duct to an outside wall or the roof. We do not remove the external cowl, and we do not make good the hole in the wall. Cap or cover that opening yourself, or have the person who took the duct down do it, before cooking grease blows back into the flat.",
+      },
+      { type: "h2", text: "Power off, then off the wall" },
+      {
+        type: "p",
+        text: "A plug can come out of a socket. A hood on a fused spur in the wall is hard-wired. Leave that to an electrician or the building's maintenance team. Do not cut the cable to free the canopy. Coil what is left and tape it to the metal so it cannot catch a hand on the stair.",
+      },
+      {
+        type: "p",
+        text: "The person taking it down removes the screws in the wall bracket and supports the weight before the last screw comes out. A canopy that drops onto a glass hob will crack the hob. Two people, and a cover on the hob if it is staying.",
+      },
+      {
+        type: "p",
+        text: "Take the grease filters out. They are metal mesh, often full of oil. Bag them. A glass visor on the front of some hoods should be padded or left on only if it is secure. Say if the glass is already cracked. Oil on the mesh will mark a white cabinet if you set the filters on the worktop. Put them straight into the bag.",
+      },
+      { type: "h2", text: "The flue and the filters" },
+      {
+        type: "p",
+        text: "Slide the chimney sections apart if they are meant to separate, and tape the edges. A long flue will not turn on a landing in one piece. Do not bend it in half. Dents are fine for a hood that is waste. A kink that leaves a sharp corner is what catches a door frame. Stack the short sections inside the canopy if they fit, so you are not carrying three loose tubes.",
+      },
+      {
+        type: "p",
+        text: "Charcoal filters are small and can travel in the same bag as the grease filters. Do not leave them in the cupboard and assume we will find them. The duct hose, if it is the flexible kind and it is already off the outside grille, can be coiled and taped. A rigid duct still fixed through the ceiling is not part of this collection.",
+      },
+      { type: "h2", text: "Getting the metal out" },
+      {
+        type: "p",
+        text: "Measure the canopy against the kitchen door. Most hoods pass if the flue is separate. A canopy that still has the chimney attached will catch the top of the frame. Split those sections before the day if they slide. Tell us the floor and whether the building wants the service lift booked. We carry from any floor and sweep the kitchen we have crossed. We do not fit the new hood, and we do not plaster the screw holes. In a tower, do not leave the canopy in the corridor while you wait for the lift. It blocks the landing, and the edges are sharp.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. Metal is recycled where that is possible. We do not buy the hood as scrap, and we do not issue a recycling certificate.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the hood off the wall?" },
+      {
+        type: "p",
+        text: "No. Have it unplugged or isolated, and taken down, before we arrive. We collect the pieces once they are on the floor or stacked out of the way.",
+      },
+      { type: "h3", text: "Can the hood go with the old oven?" },
+      {
+        type: "p",
+        text: "Yes, if both are already free and both are in the photos. A hood still on the wall is not part of an oven collection.",
+      },
+      { type: "h3", text: "Do you take the outside vent as well?" },
+      {
+        type: "p",
+        text: "No. The cowl on the outside wall stays, unless your own contractor has already removed it and left it with the hood. We do not work on the exterior.",
+      },
+    ],
+  },
+  {
+    slug: "bathtub-disposal-dubai",
+    title: "Bathtub disposal in Dubai: once the tub is free",
+    description:
+      "Bathtub disposal in Dubai after the tub is free of the waste and the wall: acrylic or metal, how it leaves a small bathroom, and what we will not disconnect.",
+    date: "2026-12-19",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Bathtub disposal in Dubai is the tub itself, once a fitter has freed it from the waste, the taps and the wall. Acrylic, steel and cast iron do not weigh the same, and they do not flex the same way through a bathroom door. We collect the tub when it is loose. We do not disconnect the plumbing, and we do not jack a tub out of a tiled surround.",
+      },
+      {
+        type: "p",
+        text: "Photograph the tub, the doorway, and the path to the front door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Loose, or it stays in the bathroom",
+        body: "A tub still on the waste pipe, or still built into the tiles, is not ready. Have it released first.",
+      },
+      { type: "h2", text: "Acrylic, steel or cast iron" },
+      {
+        type: "p",
+        text: "Say what it is made of. An acrylic tub is light enough for two people if the path is clear, and it cracks if it is dropped on a corner. A pressed-steel tub is stiffer. A cast-iron tub is a different job again: it does not flex, and it needs a clear, straight route and enough people. Do not guess that every tub is the light modern kind. A photo of the underside, or of the rim, is enough for us to tell.",
+      },
+      {
+        type: "p",
+        text: "This is not the shower screen. That guide is the glass panels once they are off the wall. A screen can leave on the same day as the tub, but they are different pieces. Show both if both are going. Our [shower screen guide](/blog/shower-screen-disposal-dubai) is only the glass and the frame.",
+      },
+      { type: "h2", text: "Free it before collection" },
+      {
+        type: "p",
+        text: "A plumber or the bathroom fitter disconnects the waste and the taps, and caps what must stay live. We do not do that. If water is still connected, we leave the tub. The same person cuts or lifts the tub out of the tiled apron. Silicone and a row of tiles are part of releasing it, not part of carrying it.",
+      },
+      {
+        type: "p",
+        text: "Do not smash a tub in the bathroom to make it smaller. Acrylic shatters into sharp curls. Cast iron does not break into handy pieces. A whole tub, turned on its side if the door allows, is safer than a pile of shards in the bath.",
+      },
+      {
+        type: "p",
+        text: "The panel on the front of the tub, if it is a plastic or tiled skin, comes off with the release. Bag loose tiles. A tap you are keeping should already be off the rim and set aside. A tap you are throwing can be taped to the tub or bagged so it does not drop on the stair. Feet or a plinth still bolted to the underside should be in the photo, because they change how the tub sits on the stair.",
+      },
+      { type: "h2", text: "The bathroom door is the limit" },
+      {
+        type: "p",
+        text: "Measure the door, not the bathroom. Many Dubai apartment bathrooms have a door narrower than the tub is long. The tub then has to stand on end, which needs ceiling height and a turn into the hall. If that turn is a right angle into a corridor, photograph it. A tub that fits the bathroom door can still stick at the flat's front door.",
+      },
+      {
+        type: "p",
+        text: "Clear the path. A bath mat, a bin and a glass shelf are what get broken when a tub swings. Protect marble in the hall if the rim will scrape. We carry from any floor. Tell us the floor and whether the building wants the service lift booked. A tub does not go in a passenger lift the building has closed to goods, and it does not go over a balcony rail. If the only route is a spiral stair in an older flat, say so in the photos. A long tub will not turn inside a tight spiral, and the quote has to allow for that before anyone lifts it.",
+      },
+      {
+        type: "p",
+        text: "Who is responsible for the rest of a bathroom refit, including tiles and old fittings, sits in the [renovation waste rules](/blog/renovation-waste-rules-dubai). This page is the tub. Bagged tiles can share the visit when the photos show them. We do not retile, and we do not fit the new bath.",
+      },
+      { type: "h2", text: "After it is out" },
+      {
+        type: "p",
+        text: "We sweep the bathroom we have crossed. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. We do not buy the tub as scrap, and we do not issue a recycling certificate for the metal or the acrylic.",
+      },
+      {
+        type: "p",
+        text: "A sound acrylic tub sometimes finds a buyer if it is out, clean, and not yellowed. Give that a short deadline before the fitter needs the room. A cracked rim, or a cast-iron tub you cannot honestly lift to a buyer's door, is a collection.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you disconnect the bath waste?" },
+      {
+        type: "p",
+        text: "No. A plumber or your fitter does that, and caps the pipe. We collect the tub after it is free.",
+      },
+      { type: "h3", text: "Can the shower screen and the tub go together?" },
+      {
+        type: "p",
+        text: "Yes, if the screen is already off the wall and wrapped, and the tub is already free, and both are in the photos. One still fixed does not ride with the other.",
+      },
+      { type: "h3", text: "Do you take a jacuzzi tub?" },
+      {
+        type: "p",
+        text: "Only the shell, once the pump and the pipework are disconnected by your contractor and the tub is empty of water. Tell us if a motor is still attached. We do not drain it, and we do not unwire it.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
