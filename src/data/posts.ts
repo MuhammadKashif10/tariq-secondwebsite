@@ -9201,6 +9201,184 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "ceiling-fan-disposal-dubai",
+    title: "Ceiling fan disposal in Dubai: after it's down",
+    description:
+      "Ceiling fan disposal in Dubai once the fan is off the ceiling: blades, a light kit, and who isolates a hard-wired supply before collection.",
+    date: "2026-12-20",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Ceiling fan disposal in Dubai starts when the fan is already off the ceiling. Blades, a motor housing and sometimes a light kit come down as one small load. We collect those pieces once the power is dead. We do not unscrew a fan from a high ceiling, and we do not disconnect a hard-wired cable.",
+      },
+      {
+        type: "p",
+        text: "Photograph the fan, or the parts if they are already down, and the room they are in. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Down, and the cable safe",
+        body: "A fan still on the ceiling stays there. Bare wires in the rose are an electrician's job, not a bag for the crew.",
+      },
+      { type: "h2", text: "What kind of fan it is" },
+      {
+        type: "p",
+        text: "Say whether it is blades only, or blades with a light. A pull-chain fan, a remote-control fan and a fan on a wall switch all leave the same way once they are down. The difference is who isolates them. A plug is rare. Most Dubai fans are wired into a ceiling rose.",
+      },
+      {
+        type: "p",
+        text: "This is not a cooker hood. A hood is metal above a hob, and that job is in the [cooker hood guide](/blog/cooker-hood-disposal-dubai). A fan is the set of blades in a bedroom or a majlis. It is also not an air conditioner. Our [AC guide](/blog/ac-unit-disposal-dubai) is about refrigerant and a unit a technician has already taken off the wall. A ceiling fan has no gas to recover.",
+      },
+      {
+        type: "p",
+        text: "A fan with a long downrod, common in villas with high ceilings, is longer than it looks in a photo taken from the floor. Include the rod in the picture if it is still attached, or lay it next to the motor if it is already off.",
+      },
+      { type: "h2", text: "Isolate it, then take it down" },
+      {
+        type: "p",
+        text: "Switch off the breaker for that room, or have an electrician do it, before anyone opens the canopy. If you are not sure the cable is dead, stop. We will not test it, and we will not tape a live conductor. The person who takes the fan down leaves the wires safe in the rose. A blank plate, or the new fitting, is their work. We do not make good the ceiling.",
+      },
+      {
+        type: "p",
+        text: "Two people should hold a fan while the last screw comes out. A motor that drops onto a tiled floor cracks, and the blades swing. Do not stand on a chair on a bed. If the ceiling is too high for a normal ladder, that ladder and the person using it are arranged by you. We arrive after the fan is on the floor.",
+      },
+      {
+        type: "p",
+        text: "Take the blades off if they unbolt, and bag the screws. Blades still on the motor catch a door. A glass shade on the light kit should be wrapped, or removed and boxed. Say if the shade is already broken. Coil the cable and tape it to the housing.",
+      },
+      { type: "h2", text: "Blades, shades and the downrod" },
+      {
+        type: "p",
+        text: "Stack the blades flat. They bend if you lean them in a corner and then load other furniture on them. A bent blade is still waste, but a sharp edge from a cracked blade needs a wrap. The downrod is a thin tube. Do not leave it where someone will trip. Tape it to the motor or lay it with the blades.",
+      },
+      {
+        type: "p",
+        text: "Remote controls and wall senders are small. Bag them with the screws if they are going. A receiver still stuffed inside the canopy can stay there. You do not need to open the housing to find it. A wall plate you are keeping should already be back on the switch. Do not leave the switch hanging by its wires for us to find.",
+      },
+      {
+        type: "p",
+        text: "If several fans are coming out of one villa, count them. A 'few fans' that is six motors and eighteen blades is a different pile from one fan in a bedroom. Photograph the stack, not only the first ceiling.",
+      },
+      { type: "h2", text: "Getting the pieces out" },
+      {
+        type: "p",
+        text: "A single fan fits a car, and it also fits a mixed collection if we are already there for other items. Tell us the floor. We carry from any floor and sweep where we have picked the pieces up. We do not fit a replacement fan, and we do not plaster screw holes. In a villa, fans from the majlis and the bedrooms can go in one visit if they are all down and stacked in one room. Leave them scattered on five ceilings and the visit is five ladders we will not climb.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. We do not buy the motor as scrap, and we do not issue a recycling certificate. A working fan sometimes finds a neighbour if the blades are straight and the wiring is still safe to reconnect. That reconnect is their electrician, not us.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the fan off the ceiling?" },
+      {
+        type: "p",
+        text: "No. Have it isolated and taken down first. We collect the motor, the blades and the rod once they are down.",
+      },
+      { type: "h3", text: "Can a fan with a broken blade still go?" },
+      {
+        type: "p",
+        text: "Yes. Wrap the broken blade so the edge is covered, and say so in the photo. It does not need to spin.",
+      },
+      { type: "h3", text: "Do you take the light fitting as well?" },
+      {
+        type: "p",
+        text: "Yes, if it is part of the fan or it is already off the ceiling and in the same photos. A separate chandelier still hanging is not included.",
+      },
+    ],
+  },
+  {
+    slug: "water-cooler-disposal-dubai",
+    title: "Water cooler disposal in Dubai: bottle or plumbed",
+    description:
+      "Water cooler disposal in Dubai for a bottled or plumbed unit: empty it first, return a hired bottle, and keep it separate from a fridge.",
+    date: "2026-12-20",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Water cooler disposal in Dubai is the freestanding cabinet that chills drinking water, not the tank that heats a shower. A bottle cooler and a plumbed cooler both have to be empty before they move. We collect the cabinet once it is unplugged, drained, and off any water pipe. We do not disconnect plumbing.",
+      },
+      {
+        type: "p",
+        text: "Photograph the cooler, the bottle if one is still on it, and the drip tray. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Empty, and off the pipe",
+        body: "A full bottle, or a unit still plumbed in, stays where it is. Drain it, and have a plumber release a plumbed one, before the crew arrives.",
+      },
+      { type: "h2", text: "Bottle cooler or plumbed cooler" },
+      {
+        type: "p",
+        text: "A bottle cooler has a large bottle on top, or a bottle in the bottom cabinet. The bottle may belong to the company that refills it. Return it to them if it is hired. We do not collect a stack of hired bottles as if they were junk, and we do not pay a deposit on them.",
+      },
+      {
+        type: "p",
+        text: "A plumbed cooler is connected to the kitchen or pantry water supply, often under a sink or in an office pantry. A plumber or the building's maintenance team isolates that pipe and caps it. We will not undo the fitting. If we arrive and it is still connected, the cooler stays.",
+      },
+      {
+        type: "p",
+        text: "This is not the geyser or the storage tank for the bathroom. That job is the [water heater guide](/blog/water-heater-disposal-dubai). It is also not the ice and water dispenser built into a fridge. Our [fridge guide](/blog/how-to-dispose-of-a-fridge-in-dubai) covers that appliance, including a plumber for a plumbed ice maker. Use this page for the standalone cooler.",
+      },
+      { type: "h2", text: "Empty it before it moves" },
+      {
+        type: "p",
+        text: "Take the bottle off. Drain the cold tank and the hot tank if the cooler has both, using the taps, into a bucket. A cooler that still holds water will leak in a lift the moment it tilts. Leave the drip tray empty. Unplug the machine and coil the cable. Do not cut the cable.",
+      },
+      {
+        type: "p",
+        text: "Let a hot tank cool before you drain it. The water from that tap can scald. If you are not sure which tap is hot, wait and run a little into a cup before you commit a bucket. Do not tip the whole cabinet to hurry it.",
+      },
+      {
+        type: "p",
+        text: "Wipe the bottle seat. Standing water there drips down someone's back on the stairs. If the cooler smells because a bottle sat empty for months, say so. We still take it. We would rather know than open a cupboard in the truck and find it. Cups, a spare tap and a leaked bottle ring belong in a bag, not loose in the drip tray where they rattle out.",
+      },
+      { type: "h2", text: "Home, office and the way out" },
+      {
+        type: "p",
+        text: "A cooler in a villa pantry is a short carry if the path is clear. A cooler in an office pantry may need the goods lift and a time the building allows contractors. Tell us the floor, and whether reception has to book the lift. We carry from any floor and sweep where we have taken it from.",
+      },
+      {
+        type: "p",
+        text: "The cabinet is taller than it is wide. It passes most doors upright. Do not lay it on its hot-tank side if you can avoid it, even after draining. The compressor, if you can hear one at the back, sits low. Keep that end down when you must tilt it through a door. A cooler wedged beside a fridge needs the fridge door shut and the gap clear. Measure that gap if the cooler has to come out sideways. Say if the feet are rusted to the floor tiles, because a seized foot changes the lift.",
+      },
+      {
+        type: "p",
+        text: "If the cooler is leaving with a desk and a chair, show all of them. One photo of a white box in a corner is not the desk. Cups, a kettle and a spare bottle are easy to leave behind a door. Point them out if they are going.",
+      },
+      { type: "h2", text: "What we will not take with it" },
+      {
+        type: "p",
+        text: "We do not take a full bottle of water as waste, and we do not pump a plumbed line. We do not buy the compressor as scrap. Metal and plastic are recycled where that is possible. We do not issue a recycling certificate. A stained drip tray is still part of the cabinet. You do not need to replace it before we collect.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. A cooler that still chills, and is not hired, sometimes finds another pantry. Give that a few days. A leaking tap, or a cabinet you cannot describe as clean inside, is a collection.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you disconnect a plumbed water cooler?" },
+      {
+        type: "p",
+        text: "No. A plumber or building maintenance isolates the supply and caps the pipe. We collect the cabinet after that, once it is drained and unplugged.",
+      },
+      { type: "h3", text: "Do you take the large water bottle?" },
+      {
+        type: "p",
+        text: "Only if it is yours, empty, and you want it gone. A hired bottle goes back to the supplier. Do not leave a full bottle for us to carry as junk.",
+      },
+      { type: "h3", text: "Is this the same as a fridge with a water dispenser?" },
+      {
+        type: "p",
+        text: "No. A dispenser built into a fridge leaves with the fridge, after any water pipe on that fridge is disconnected. This page is the separate cooler cabinet.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
