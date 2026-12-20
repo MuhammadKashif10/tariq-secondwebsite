@@ -178,6 +178,8 @@ The calendar ended with #60. Later guides are chosen the same way: one primary k
 | Fri 18 Dec | #71 | Aquarium disposal in Dubai: empty the tank first | aquarium disposal dubai | `/services/junk-removal` | A dry tank, stand and kit after the fish are rehomed. Water is not taken or pumped out. Not a shower screen (#69). Not the household water heater. No live animals |
 | Sat 19 Dec | #72 | Cooker hood disposal in Dubai: after it's off the wall | cooker hood disposal dubai | `/services/appliance-removal` | The hood only, once it is off the wall and electrically dead. Not the oven (#68), not a full kitchen strip-out (#26). No hard-wired disconnection. The outside cowl stays unless the contractor has already removed it |
 | Sat 19 Dec | #73 | Bathtub disposal in Dubai: once the tub is free | bathtub disposal dubai | `/services/construction-debris-removal` | The tub once it is free of the waste and the tiled surround. Not the shower screen (#69), which it links. No plumbing disconnection. A jacuzzi is the empty shell only, after the contractor isolates the pump |
+| Sun 20 Dec | #74 | Ceiling fan disposal in Dubai: after it's down | ceiling fan disposal dubai | `/services/junk-removal` | The fan once it is off the ceiling and the cable is safe. Not a cooker hood (#72), not an AC unit (#39). No hard-wired disconnection and no work at height by the crew |
+| Sun 20 Dec | #75 | Water cooler disposal in Dubai: bottle or plumbed | water cooler disposal dubai | `/services/appliance-removal` | The freestanding cooler, emptied first. Not the water heater (#62), not a fridge with an ice maker (#06). Hired bottles go back to the supplier. No plumbing disconnection |
 
 ## After day 30
 

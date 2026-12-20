@@ -198,6 +198,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #71 | – | Aquarium disposal in Dubai: empty the tank first (48) | `/blog/aquarium-disposal-dubai` | aquarium disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-18 |
 | #72 | – | Cooker hood disposal in Dubai: after it's off the wall (54) | `/blog/cooker-hood-disposal-dubai` | cooker hood disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-19 |
 | #73 | – | Bathtub disposal in Dubai: once the tub is free (47) | `/blog/bathtub-disposal-dubai` | bathtub disposal dubai | C4 Outdoor & renovation | /services/construction-debris-removal | Live 2026-12-19 |
+| #74 | – | Ceiling fan disposal in Dubai: after it's down (46) | `/blog/ceiling-fan-disposal-dubai` | ceiling fan disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-20 |
+| #75 | – | Water cooler disposal in Dubai: bottle or plumbed (49) | `/blog/water-cooler-disposal-dubai` | water cooler disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-20 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 
