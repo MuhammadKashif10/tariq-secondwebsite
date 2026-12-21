@@ -9549,6 +9549,189 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "toilet-disposal-dubai",
+    title: "Toilet disposal in Dubai: after the plumber's done",
+    description:
+      "Toilet disposal in Dubai once the pan, cistern or basin is off the pipes: drain and clean it, keep the ceramic whole, and know what we will not disconnect.",
+    date: "2026-12-22",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Toilet disposal in Dubai starts after a plumber has shut off the water, freed the pan and cistern, and capped the pipes. The same goes for a wash basin, its pedestal and the vanity under it. We collect the pieces once they are loose, drained and clean. We do not disconnect plumbing, and we do not break ceramic out of a floor or a wall.",
+      },
+      {
+        type: "p",
+        text: "Photograph each piece, the bathroom door, and the route to the front door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Off the pipes, and empty",
+        body: "A toilet that still flushes, or a basin still on its tap, stays where it is. Have it released and capped first.",
+      },
+      { type: "h2", text: "Pan, cistern, basin or vanity" },
+      {
+        type: "p",
+        text: "A close-coupled toilet is a floor pan with the cistern bolted on top. It comes off as two pieces, and it should travel as two pieces. A wall-hung pan sits on a steel frame hidden in the wall, with the cistern behind a panel. The pan can come away. The frame and the concealed cistern are part of the wall, so they belong to whoever is opening it up.",
+      },
+      {
+        type: "p",
+        text: "A pedestal basin is a bowl on a ceramic leg. A vanity is a cabinet, often with a stone or composite top and a basin set into it. Say which you have. A marble top on a vanity is heavier than the cabinet under it and goes as a separate piece once it is lifted. We collect the cabinet as bathroom furniture, emptied of toiletries and cleaning bottles.",
+      },
+      {
+        type: "p",
+        text: "This page is the sanitary ware. A bath has its own [bathtub guide](/blog/bathtub-disposal-dubai), and glass panels are in the [shower screen guide](/blog/shower-screen-disposal-dubai). If the whole bathroom is being stripped, they can all leave on one visit when the photos show everything.",
+      },
+      { type: "h2", text: "Disconnected, drained and clean" },
+      {
+        type: "p",
+        text: "The plumber or the bathroom fitter closes the isolation valve, unhooks the supply, and frees the pan from the soil pipe. They also cap or plug that pipe so the bathroom does not smell of drains for the rest of the refit. We do not do any of that. If a tap still turns on at the basin, the basin is not ready.",
+      },
+      {
+        type: "p",
+        text: "Flush the cistern dry before it comes off, then sponge out what is left in the pan's trap. A pan always holds some water. Tip it into the open pipe before it is capped, not across the bathroom floor. Clean the bowl and the rim. A toilet is fine to collect once it has been cleaned like any other day. It is not fine with a bowl of standing water.",
+      },
+      {
+        type: "p",
+        text: "Unscrew the seat and bag it, or tape the lid shut. A loose lid swings open on a stair and snaps at the hinge. Put the bolts, washers and brackets in one bag and tape it to the cistern, so small metal is not left on the bathroom floor for the tiler to kneel on.",
+      },
+      { type: "h2", text: "Keep the ceramic whole" },
+      {
+        type: "p",
+        text: "Do not smash a toilet to make it lighter. Vitreous china breaks into thick blades with edges as sharp as glass, and a bag of them cuts through the plastic and the hand under it. A whole pan has a shape you can hold. Broken pieces do not.",
+      },
+      {
+        type: "p",
+        text: "The cistern lid is the part that breaks first, because it sits loose. Take it off, wrap it in cardboard and stand it on its edge. If something is already cracked, tape the crack and tell us in the message. Shards that have already come off go in a closed, taped box marked as broken ceramic, not in an open rubble bag. Our guide to [bagging rubble and tiles](/blog/how-to-bag-rubble-for-collection) covers the rest of the bathroom floor.",
+      },
+      { type: "h2", text: "Getting it out of the building" },
+      {
+        type: "p",
+        text: "A ceramic pan is heavy for its size and awkward to grip, because nothing on it is a handle. Carry it upright, never by the rim. Clear the path of bath mats and wet tiles first. In a tower, tell us the floor and whether the building wants the service lift booked. Sanitary ware is renovation waste, so follow your building's rule on which lift it may use.",
+      },
+      {
+        type: "p",
+        text: "We carry from any floor and sweep the route we have used. We do not fit the new toilet, seal the floor, or replace a cistern panel. Who is responsible for the wider refit, and what a contractor should be removing themselves, is in our [renovation waste rules guide](/blog/renovation-waste-rules-dubai). On a villa refit the old suite often waits in the garden for days. Keep it off the drive and away from the gate, so it is not mistaken for something left out for the municipal truck.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. A used toilet seldom finds a buyer. A boxed, unused basin left over from the fit-out sometimes does, so give that a listing before it goes on our truck.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the toilet off the floor?" },
+      {
+        type: "p",
+        text: "No. A plumber or your fitter disconnects it and caps the soil pipe. We collect it once it is free and drained.",
+      },
+      { type: "h3", text: "Can a wall-hung frame go with the pan?" },
+      {
+        type: "p",
+        text: "Yes, if your contractor has already taken it out of the wall and it is in the photos. We do not open the wall to reach it.",
+      },
+      { type: "h3", text: "Does the vanity have to be empty?" },
+      {
+        type: "p",
+        text: "Yes. Take out toiletries, medicines and cleaning products first. Half-used chemicals are not part of the collection, and a leaking bottle inside a cabinet soaks the board.",
+      },
+    ],
+  },
+  {
+    slug: "mirror-disposal-dubai",
+    title: "Mirror disposal in Dubai: wall mirrors and big frames",
+    description:
+      "Mirror disposal in Dubai for wall, floor and wardrobe mirrors: who takes it down, how to tape and wrap the glass, and what to do with a broken one.",
+    date: "2026-12-22",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Mirror disposal in Dubai is easy once the mirror is off the wall, taped and wrapped. Then it is a careful carry, not a risk. We collect wall mirrors, floor mirrors and mirrored doors once they are down and on the floor. We do not prise a glued mirror off a wall, and we do not disconnect a lit bathroom cabinet.",
+      },
+      {
+        type: "p",
+        text: "Photograph the mirror, its back or its fixings if you can see them, and the route to the front door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Down, taped and on its edge",
+        body: "A mirror still hanging is not ready. Once it is down, tape it and stand it upright where nobody can knock it.",
+      },
+      { type: "h2", text: "Hung, clipped or glued" },
+      {
+        type: "p",
+        text: "How a mirror comes down depends on how it went up. A framed mirror on a hook, a wire or a wooden cleat lifts up and off. That needs two people for anything wider than your arms. One holds the weight while the other guides the bottom edge off the wall.",
+      },
+      {
+        type: "p",
+        text: "A frameless mirror is often held by metal clips screwed into the wall. Someone has to hold the glass while the last clip comes off, or it drops straight onto the basin. A mirror glued flat to the wall, common in Dubai bathrooms and gym rooms, is a job for a contractor. The adhesive can pull plaster with it, and the glass can snap halfway.",
+      },
+      {
+        type: "p",
+        text: "A bathroom mirror cabinet with lights or a demister is wired in. An electrician isolates and disconnects it first. Leave the cable safe and the cabinet empty, and we collect it once it is down.",
+      },
+      { type: "h2", text: "Tape and wrap before anyone lifts it" },
+      {
+        type: "p",
+        text: "Run masking tape in a large cross from corner to corner on the glass. Tape does not stop a mirror breaking. It holds the pieces together if it does. Then cover both faces with flattened boxes or a blanket and tape the edges and corners. Corners are where a mirror takes a knock in a doorway.",
+      },
+      {
+        type: "p",
+        text: "Write \"glass\" on the wrapping. Stand the mirror on its edge against a wall, on a towel or a piece of cardboard, never lying flat on tiles. A large mirror lifted flat from the middle bends and cracks. It is carried upright, by two people on the edges.",
+      },
+      {
+        type: "p",
+        text: "Wipe the back of an old bathroom mirror before you wrap it. Black spotting at the edges, where the silvering has gone, is common on old bathroom mirrors. It does not change the collection, but it shows in the photo and tells us the backing is soft.",
+      },
+      { type: "h2", text: "Floor mirrors, ornate frames and mirrored doors" },
+      {
+        type: "p",
+        text: "A full-length floor mirror is tall rather than heavy. It catches on ceiling lights and door frames when it is tilted, so measure it against the lowest point on the route. A gilt or carved frame can weigh more than the glass. Say if the frame is plaster, because plaster mouldings chip as soon as they touch a wall.",
+      },
+      {
+        type: "p",
+        text: "A dressing table mirror usually unbolts from the table, and the two travel separately. Sliding wardrobe doors with mirror panels are part of the wardrobe. Our [wardrobe guide](/blog/wardrobe-disposal-dubai) explains how those doors come off the track. A glass table top is a different shape again, and is in the [dining table guide](/blog/dining-table-disposal-dubai).",
+      },
+      { type: "h2", text: "A broken mirror" },
+      {
+        type: "p",
+        text: "If it has already cracked, leave it in the frame if you can, and tape over the whole surface. Pieces that have fallen out go in a closed, taped box, marked as broken glass. Do not put them in a bin bag. They cut through it and into the person who picks it up.",
+      },
+      {
+        type: "p",
+        text: "Do not leave a mirror, whole or broken, beside the building's bins or in the bin room. Security staff and cleaners move those areas by hand. Tell us there is broken glass in the message, so the crew knows before they lift anything.",
+      },
+      { type: "h2", text: "Getting it out, and other options" },
+      {
+        type: "p",
+        text: "In a tower, a tall mirror may not stand up in the passenger lift, and laying it diagonally is how it cracks. Tell us the floor and whether the building wants the service lift booked. In a villa, the stair turn is the limit, so photograph it. We carry from any floor, protect the corners on the way out, and sweep where we have been.",
+      },
+      {
+        type: "p",
+        text: "A good framed mirror often sells or finds a new home, especially in a moving-out sale. Give it a few days with a clear photo and its measurements. A large mirror with spotting at the edges, or one that was glued and came off in pieces, will not. Then it is a collection. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the mirror off the wall?" },
+      {
+        type: "p",
+        text: "No. Have it taken down first, whether it hangs on a hook or is glued. We collect it once it is on the floor and wrapped.",
+      },
+      { type: "h3", text: "Can several mirrors go in one visit?" },
+      {
+        type: "p",
+        text: "Yes, if they are at the same address and all of them are in the photos. Wrap each one separately. Glass on glass scratches and cracks in transit.",
+      },
+      { type: "h3", text: "Is a mirrored wardrobe door priced as a mirror?" },
+      {
+        type: "p",
+        text: "It goes with the wardrobe it came from. Show the whole unit, and say if the doors are already off the track.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

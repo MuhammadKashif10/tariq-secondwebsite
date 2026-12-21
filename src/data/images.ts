@@ -259,4 +259,6 @@ export const postPhotos: Record<string, Photo> = {
   "water-cooler-disposal-dubai": photos.office,
   "microwave-disposal-dubai": photos.stainlessFridge,
   "chest-of-drawers-disposal-dubai": photos.woodenWardrobes,
+  "toilet-disposal-dubai": photos.renovation,
+  "mirror-disposal-dubai": photos.wrappedChair,
 };
