@@ -261,6 +261,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #73 | `/blog/bathtub-disposal-dubai` | **bathtub disposal dubai** | old bath removal dubai; cast iron bath disposal; acrylic bathtub removal; jacuzzi tub disposal dubai | Renovation & garden | `/services/construction-debris-removal` |
 | #74 | `/blog/ceiling-fan-disposal-dubai` | **ceiling fan disposal dubai** | ceiling fan removal dubai; fan with light disposal; old ceiling fan collection | Appliances & e-waste | `/services/junk-removal` |
 | #75 | `/blog/water-cooler-disposal-dubai` | **water cooler disposal dubai** | bottled water cooler removal; plumbed water cooler disposal; office water cooler collection dubai | Appliances & e-waste | `/services/appliance-removal` |
+| #76 | `/blog/microwave-disposal-dubai` | **microwave disposal dubai** | built-in microwave removal; countertop microwave disposal; old microwave pickup dubai | Appliances & e-waste | `/services/appliance-removal` |
+| #77 | `/blog/chest-of-drawers-disposal-dubai` | **chest of drawers disposal dubai** | tallboy disposal dubai; drawer unit removal; bedroom chest disposal dubai | Furniture | `/services/furniture-removal` |
 
 ## Open decisions
 

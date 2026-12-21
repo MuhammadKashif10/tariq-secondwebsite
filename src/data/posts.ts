@@ -9379,6 +9379,176 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "microwave-disposal-dubai",
+    title: "Microwave disposal in Dubai: countertop or built in",
+    description:
+      "Microwave disposal in Dubai for a countertop or a built-in unit: unplug it, pack the glass plate, and free a housed one before collection.",
+    date: "2026-12-21",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Microwave disposal in Dubai depends on whether the oven sits on the counter or inside a housing. A countertop microwave unplugs and lifts off. A built-in one is screwed into a cabinet and often has a trim kit. We collect it once it is free and unplugged. We do not cut it out of a carcass, and we do not disconnect a hard-wired spur.",
+      },
+      {
+        type: "p",
+        text: "Photograph the front, the plug or the housing, and the glass plate if it is still inside. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Unplugged, and out of the hole",
+        body: "A microwave still screwed into a tall housing stays there. Have it released, then we carry the box.",
+      },
+      { type: "h2", text: "Countertop or built in" },
+      {
+        type: "p",
+        text: "A countertop microwave is a complete box with its own plug, usually above a fridge or at the end of a run. Lift it only when the turntable, the roller ring and the glass plate are out or taped so they cannot smash. The plate is the part that breaks in a stairwell.",
+      },
+      {
+        type: "p",
+        text: "A built-in microwave sits in a housing, sometimes above a conventional oven, with a frame that hides the gap. The screws are in that frame or in the cabinet sides. The person changing the kitchen takes those out. We are not kitchen fitters. If the trim is still on, the unit is wider than the opening and it will not slide.",
+      },
+      {
+        type: "p",
+        text: "This is not the full-size cooker. Our [oven guide](/blog/oven-disposal-dubai) is the gas or electric range. A microwave is the small oven, countertop or housed. If you are dropping a single small appliance at a public point, check what that point actually accepts in our [appliance drop-off guide](/blog/where-to-drop-off-used-appliances-dubai). A housed microwave will not fit a kiosk slot.",
+      },
+      { type: "h2", text: "Unplug it and empty it" },
+      {
+        type: "p",
+        text: "Pull the plug. If the microwave is on a fused spur with no plug, leave that to an electrician. Do not cut the cable. Coil a plug-in cable and tape it to the back so it cannot catch a hand.",
+      },
+      {
+        type: "p",
+        text: "Take out the glass plate and the roller. Wrap the plate in a tea towel or cardboard. A loose plate in the cavity becomes a crack the first time the box tilts. Empty any food. A smell is fine to mention. We still take it. Wipe the door seal if it is wet so the stair stays dry.",
+      },
+      {
+        type: "p",
+        text: "The door should latch. If the latch is broken, tape the door shut. An open door doubles the width and catches the frame. Say so in the photo. A microwave that was used over a hob often has grease on the underside. That film marks a white wall if you stand the box against it. Wipe it, or put cardboard under the box while it waits.",
+      },
+      { type: "h2", text: "A housing is not the microwave" },
+      {
+        type: "p",
+        text: "The cupboard around a built-in microwave can stay if you are keeping the kitchen. Only the appliance goes. If the whole run is waste, the housing can travel in the same visit once it is unscrewed, as kitchen furniture, not as part of the microwave's weight. Show both in the photos if both are going. A shelf that was cut around the microwave often has a notch. That shelf is cabinet waste, not part of the oven, and it should be stacked with the housing rather than left balanced on the worktop.",
+      },
+      {
+        type: "p",
+        text: "Do not tip a built-in unit forward out of the hole until the screws are out. The trim will tear the cabinet edge, and the unit can drop onto the oven below. Slide it onto a board or have someone take the weight. In a tower kitchen the worktop run is often tight against a wall. The unit then comes out towards you, not sideways. Clear the kettle and the chopping board before that pull, or they go with it.",
+      },
+      { type: "h2", text: "Getting the box out" },
+      {
+        type: "p",
+        text: "A countertop microwave fits most doors and most car boots. It is still awkward if the plate is loose and the cable trails. Tell us the floor if it is part of a larger collection. We carry from any floor and sweep where we have taken it from. We do not fit the replacement, and we do not fill the hole in the housing. In a studio flat the microwave is often the only appliance leaving. That is still a normal job. Put the plate in a bag on top of the box so it is not left on the counter.",
+      },
+      {
+        type: "p",
+        text: "Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job. We do not buy it as scrap, and we do not issue a recycling certificate. A working microwave sometimes goes to a neighbour. A dead one, or one with a cracked door, is a collection.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you remove a built-in microwave from the cabinet?" },
+      {
+        type: "p",
+        text: "No. Have the screws and the trim released first. We collect the unit once it slides free.",
+      },
+      { type: "h3", text: "Can it go with the old oven?" },
+      {
+        type: "p",
+        text: "Yes, if both are already free and both are in the photos. A microwave still in the housing is not part of an oven load.",
+      },
+      { type: "h3", text: "Do you take the glass plate if it is already cracked?" },
+      {
+        type: "p",
+        text: "Yes. Wrap it, or tape it inside a box, and say there is broken glass. Do not leave shards loose in the cavity.",
+      },
+    ],
+  },
+  {
+    slug: "chest-of-drawers-disposal-dubai",
+    title: "Chest of drawers disposal in Dubai: take them out",
+    description:
+      "Chest of drawers disposal in Dubai: empty it, take the drawers out, and measure the carcase against the door before a crew collects it.",
+    date: "2026-12-21",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Chest of drawers disposal in Dubai is easier once the drawers are out. The carcase is a box. Full of clothes, it is a dead weight that will not turn in a Dubai apartment corridor. We collect the carcase and the drawers after you have emptied them. We take flat-pack apart where the cams allow. We do not split a solid carcase to make it lighter.",
+      },
+      {
+        type: "p",
+        text: "Photograph the front, one side so the depth shows, and the narrowest door. Send those on WhatsApp and we reply with a fixed price before anything moves. There is no call-out fee.",
+      },
+      {
+        type: "callout",
+        title: "Drawers out, clothes out",
+        body: "A chest still full of clothes is not ready. Empty it, and stack the drawers beside the carcase, before the crew arrives.",
+      },
+      { type: "h2", text: "Empty it, then take the drawers out" },
+      {
+        type: "p",
+        text: "Clothes, documents and small valuables come out first. People leave passports in a sock drawer. Check every drawer, including the shallow one at the top. Then lift the drawers out. Most lift once they are fully open, past a stop. If a stop blocks them, look for a plastic tab on the runner and press it. Do not yank until the runner tears out of the chipboard.",
+      },
+      {
+        type: "p",
+        text: "Stack drawers nested if they fit, or on their backs so the fronts do not scratch. Bag loose knobs. A mirror on a drawer front, or a glass top, gets taped. Say if a runner is already broken, because that drawer will not sit in the carcase for the carry and has to travel separately. Count the drawers in the message. A missing drawer is the one a buyer, or we, will ask about on the day.",
+      },
+      { type: "h2", text: "Flat-pack or solid wood" },
+      {
+        type: "p",
+        text: "A flat-pack chest often comes apart at cam locks once the drawers and the back are off. Only do that if you know the fixings. A half-loosened cam leaves a wobbly box that collapses on the stair. If you are not sure, leave it whole and let us see it. We dismantle furniture where it needs to come apart to pass a door. We do not rebuild it.",
+      },
+      {
+        type: "p",
+        text: "Solid wood, or a chest with a marble top, usually stays one piece. The top may lift if it is only sitting on dowels. If it is glued, do not hammer it off. A cracked marble top is harder to carry and the chips cut. Tape a hairline crack and tell us.",
+      },
+      {
+        type: "p",
+        text: "This is not a fitted wardrobe. Our [wardrobe guide](/blog/wardrobe-disposal-dubai) is the tall unit with doors and a hanging rail. A chest is the low or mid-height drawer unit. A tallboy is still a chest if it is drawers rather than a hanging wardrobe. Say how many drawers, because five and eight are different widths on the stair.",
+      },
+      { type: "h2", text: "The door and the stair" },
+      {
+        type: "p",
+        text: "Measure the carcase without the drawers, at the widest point, against the door frame. Feet and a cornice add height. A chest that looks fine in the bedroom sticks when it is tilted through a bathroom-width corridor in an older flat. Photograph the turn, not only the furniture.",
+      },
+      {
+        type: "p",
+        text: "Stairs need the drawers out. A full chest changes balance on a landing. Our guide to [furniture when there is no lift](/blog/heavy-furniture-removal-without-lift-dubai) covers landings in general. A chest is shorter than a wardrobe and heavier than it looks if anyone has left the drawers in. Clear rugs that slip. We carry from any floor.",
+      },
+      {
+        type: "p",
+        text: "Tell us the floor and whether the building wants the service lift booked. Do not book a passenger lift the building has closed to goods. A chest does not go over a balcony. Protect marble if the feet are raw wood or metal. In a villa the chest often leaves through a side door that is shorter than the front door. Measure that door too. A carcase that passes the bedroom can still jam under a maid's-room lintel.",
+      },
+      { type: "h2", text: "One chest or a bedroom set" },
+      {
+        type: "p",
+        text: "A chest often leaves with a bed and a bedside table. Show the set if the set is going. One chest on its own is a normal small job. We sweep where we have carried. Same-day collection happens only when a slot is free. It is not guaranteed. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Payment is after the job.",
+      },
+      {
+        type: "p",
+        text: "A sound chest in solid wood sometimes sells if the runners work. Give a listing a few days, with the drawers in the photos so a buyer can see the count. A swollen chipboard base, or missing runners, will not sell before a handover. Then it is a collection. We do not buy it as scrap. If a buyer is collecting it themselves, they still need the same empty carcase and the same door measurement you would send us.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Do I have to take the drawers out?" },
+      {
+        type: "p",
+        text: "Yes, before we arrive, if you can. A chest that still has every drawer in it is heavier and wider to tilt. If a drawer is jammed, say so and leave that one. We will see it in the photo.",
+      },
+      { type: "h3", text: "Will you take the chest apart?" },
+      {
+        type: "p",
+        text: "Where it is flat-pack and the fixings allow, and the door will not pass otherwise, yes. We do not saw a solid carcase in half.",
+      },
+      { type: "h3", text: "Can two chests go on the same visit?" },
+      {
+        type: "p",
+        text: "Yes, if they are at the same address and both are in the photos. Count the drawers on each so the price matches the pile.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

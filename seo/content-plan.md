@@ -180,6 +180,8 @@ The calendar ended with #60. Later guides are chosen the same way: one primary k
 | Sat 19 Dec | #73 | Bathtub disposal in Dubai: once the tub is free | bathtub disposal dubai | `/services/construction-debris-removal` | The tub once it is free of the waste and the tiled surround. Not the shower screen (#69), which it links. No plumbing disconnection. A jacuzzi is the empty shell only, after the contractor isolates the pump |
 | Sun 20 Dec | #74 | Ceiling fan disposal in Dubai: after it's down | ceiling fan disposal dubai | `/services/junk-removal` | The fan once it is off the ceiling and the cable is safe. Not a cooker hood (#72), not an AC unit (#39). No hard-wired disconnection and no work at height by the crew |
 | Sun 20 Dec | #75 | Water cooler disposal in Dubai: bottle or plumbed | water cooler disposal dubai | `/services/appliance-removal` | The freestanding cooler, emptied first. Not the water heater (#62), not a fridge with an ice maker (#06). Hired bottles go back to the supplier. No plumbing disconnection |
+| Mon 21 Dec | #76 | Microwave disposal in Dubai: countertop or built in | microwave disposal dubai | `/services/appliance-removal` | The small oven only, countertop or housed. Not the full cooker (#68). A built-in unit is released from the housing first. No hard-wired disconnection |
+| Mon 21 Dec | #77 | Chest of drawers disposal in Dubai: take them out | chest of drawers disposal dubai | `/services/furniture-removal` | A drawer carcase, emptied, not a fitted wardrobe (#23), which it links. Flat-pack comes apart where the fixings allow. A solid carcase is not sawn in half |
 
 ## After day 30
 
