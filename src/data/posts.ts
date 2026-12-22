@@ -9732,6 +9732,242 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "massage-chair-disposal-dubai",
+    title: "Massage chair disposal in Dubai: heavy and wired",
+    description:
+      "Massage chair disposal in Dubai: unplug it, check which parts come off, decide if it's worth selling, and plan the lift before a crew collects it.",
+    date: "2026-12-22",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Massage chair disposal in Dubai is a two-person carry, not a bin job. The chair is full of motors, rollers and a steel frame, so it is far heavier than a recliner of the same size. Unplug it, take off any parts that come off without tools, and book a collection with the lift or the stairs in mind.",
+      },
+      {
+        type: "p",
+        text: "This guide is about the full-body massage chair: the one in the corner of the living room or the study that nobody sits in any more. Ordinary recliners and sofa beds are covered in our sofa guide. The questions here are weight, the wiring, and whether anyone will buy it.",
+      },
+      {
+        type: "callout",
+        title: "Photograph the label as well as the chair",
+        body: "Send a photo of the chair, the model label and the route to the door on WhatsApp. We reply with a fixed price, there is no call-out fee, and you pay after the job.",
+      },
+      { type: "h2", text: "Why massage chairs are heavier than they look" },
+      {
+        type: "p",
+        text: "From the front, a massage chair looks like an armchair with a remote. Inside, it is a machine. The weight sits in the backrest, where the roller track and motors run, and in the base.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A roller mechanism runs the length of the backrest, on a steel track",
+          "Air bags, pumps and hoses fill the arms, seat and leg rest",
+          "The leg rest often has its own motor, and it swings out when the chair is tilted",
+          "A control box and wiring loom run under the seat, with the power cable at the back",
+        ],
+      },
+      {
+        type: "p",
+        text: "Older and larger chairs are the heaviest. A compact chair may be manageable for two people on a lift. A large zero-gravity model on the second floor of a villa with a turning staircase is a different job, and the photos tell us which one we are planning for.",
+      },
+      { type: "h2", text: "Before collection: unplug and take off what comes off" },
+      {
+        type: "p",
+        text: "You don't have to take the chair apart. Doing the easy steps first makes the carry quicker and safer.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Return the chair to the upright position while it still has power, then switch it off and unplug it",
+          "Coil the power cable and tape it to the back, so it doesn't catch under a foot on the stairs",
+          "Take off loose pads, pillows and covers, and bag them",
+          "If the manual says the backrest, arms or leg rest lift off, take them off and keep the screws in a taped bag. If it doesn't, leave it in one piece",
+          "Clear a path from the chair to the door, and measure the tightest doorway against the chair's width and depth",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the chair has stuck in a reclined position and won't power up, say so. A chair stuck flat is longer and harder to turn through a doorway.",
+      },
+      { type: "h2", text: "Is it worth selling?" },
+      {
+        type: "p",
+        text: "Sometimes. Working chairs from known brands, a few years old, do find buyers. Chairs with torn upholstery, a dead roller or a fault code mostly do not.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Worth listing: a working chair, clean, with the remote, the manual and a short video of every programme running",
+          "Worth saying: the floor you are on and the lift size. A buyer has to move the chair too, and many will not",
+          "Not worth listing: split leather, a chair that stops mid-programme, or one with no remote",
+          "Not worth waiting for: a sale that is still open on the day your movers arrive",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our guide to [selling used furniture in Dubai](/blog/sell-used-furniture-dubai) explains where people list and when a sale stops being worth the effort. Give a massage chair a firm cut-off date. It is the hardest piece in the house for a private buyer to collect.",
+      },
+      { type: "h2", text: "Towers, villas and stairs" },
+      {
+        type: "p",
+        text: "A massage chair goes out on a trolley where the floor allows, and by hand where it doesn't. Access is most of the planning.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Towers: book the service lift. Our guide to a [junk pickup from a Dubai tower](/blog/junk-pickup-from-a-dubai-tower) covers lift bookings and loading bays",
+          "Measure the lift cabin. A chair that doesn't fit standing up may fit on its back, but only if the cabin is deep enough",
+          "Villas: say which floor and whether the stairs turn. A turning staircase is where a heavy chair needs the most care",
+          "Walk-ups: heavy pieces on stairs are covered in our guide to [furniture removal without a lift](/blog/heavy-furniture-removal-without-lift-dubai)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [furniture removal](/services/furniture-removal) crews dismantle what needs dismantling, carry from any floor and sweep up. Usable furniture is reused where its condition allows, and the rest is recycled or disposed of properly. Same-day is sometimes possible when a slot is free. It is never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Is a massage chair e-waste?" },
+      {
+        type: "p",
+        text: "It has motors, a control board and wiring, so it is electrical as well as furniture. It is far too big for a small-electricals drop-off, so most people book a collection. Small items such as a spare remote or a power adapter can go to the routes in our [e-waste guide](/blog/e-waste-disposal-dubai).",
+      },
+      { type: "h3", text: "Can you take a massage chair that no longer works?" },
+      {
+        type: "p",
+        text: "Yes. A dead chair is collected the same way as a working one. Tell us if it is stuck reclined, because that changes how it goes through doors.",
+      },
+      { type: "h3", text: "Do I need the manual?" },
+      {
+        type: "p",
+        text: "No, but it helps. It shows which parts come off and how. If you don't have it, a photo of the model label lets us check before the day.",
+      },
+    ],
+  },
+  {
+    slug: "door-disposal-dubai",
+    title: "Door disposal in Dubai: old doors after a refit",
+    description:
+      "Door disposal in Dubai after a refit: check who owns the doors, get them off the hinges, wrap any glass panels, and book them out with the debris.",
+    date: "2026-12-22",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Door disposal in Dubai is usually the last part of a refit. Once the old doors are off their hinges and the frames are out of the wall, they are collected with the rest of the renovation debris. Before any of that, check that the doors are yours to throw away. In a rented home, they almost certainly are not.",
+      },
+      {
+        type: "p",
+        text: "This guide covers internal doors, frames and the occasional old front or balcony door after it has been replaced. Sliding wardrobe doors belong with the wardrobe, and glass shower screens have a guide of their own.",
+      },
+      {
+        type: "callout",
+        title: "Stack them flat and count them",
+        body: "Send a photo of the stacked doors and frames on WhatsApp, and say how many there are and whether any have glass. We reply with a fixed price, and you pay after the job.",
+      },
+      { type: "h2", text: "Check who owns the doors first" },
+      {
+        type: "p",
+        text: "Doors are part of the property, not the contents. That matters more than it sounds.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tenants: don't remove or replace doors without the landlord's written agreement. A missing door is a deduction from the deposit, not a clear-out",
+          "Owners in a tower: front doors are often fire doors and may be covered by the building's rules. Ask building management before you change one",
+          "Owners in a villa: the doors are yours, but a community may still want to approve visible changes such as a new front door",
+          "Landlords between tenants: our [landlord property clearance guide](/blog/landlord-property-clearance-dubai) covers what goes and what stays",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are not sure, ask in writing before the contractor starts. A door is easy to remove and expensive to match later.",
+      },
+      { type: "h2", text: "Off the hinges and out of the frame" },
+      {
+        type: "p",
+        text: "Taking a door off its hinges is a carpentry job. Cutting a frame out of a wall is part of the building work. Both are for your contractor, a handyman or you, before we arrive.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Take off the handles, locks and hinges if you want to keep or sell them. Otherwise leave them on and say so",
+          "Pull or bend over any nails and screws sticking out of the frames. Loose nails catch hands and lift walls",
+          "Lay the doors flat on top of each other, largest at the bottom, with cardboard between any that have glass",
+          "Tie long frame sections into bundles, and keep them apart from bags of rubble",
+          "Keep the stack clear of the route, so the crew can carry other items past it",
+        ],
+      },
+      {
+        type: "p",
+        text: "We collect doors and frames once they are free. Taking doors down and cutting frames out belong to the building work, so book that with your contractor and plan the collection for afterwards.",
+      },
+      { type: "h2", text: "Glass panels, fire doors and solid wood" },
+      {
+        type: "p",
+        text: "Not every door weighs the same. The photos should show what each one is made of.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Hollow-core internal doors: light, and the easiest to move. They break if they are dropped on a corner",
+          "Solid wood and fire doors: much heavier, and usually a two-person lift. Fire doors are built to be dense",
+          "Doors with glass panels: tape a cross on the glass and cover both faces with cardboard. A cracked panel is taped before anyone lifts it",
+          "Old aluminium or uPVC balcony doors: say if the glass is still in the frame. Large sheets need the same care as a shower screen. Our [shower screen guide](/blog/shower-screen-disposal-dubai) explains how to wrap one",
+        ],
+      },
+      {
+        type: "p",
+        text: "Good-quality solid doors in standard sizes are sometimes worth offering to a neighbour or a carpenter before collection. Painted hollow doors with damage rarely are.",
+      },
+      { type: "h2", text: "Collecting doors with the rest of the debris" },
+      {
+        type: "p",
+        text: "Doors are part of renovation waste, so they go with the tiles, the offcuts and the old fittings. Our guide to [construction waste rules for residents](/blog/renovation-waste-rules-dubai) explains why that waste can't go in household bins.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Towers: book the service lift for the debris collection. Long doors usually travel standing in the cabin, so measure its height",
+          "Villas: stack the doors in the garage or the driveway, out of the sun if they are going to be reused",
+          "Mixed jobs: bag the rubble separately, and leave doors and frames as a separate stack",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [renovation debris removal](/services/construction-debris-removal) takes doors and frames, bagged rubble, tiles, gypsum offcuts and old fittings from small and mid-size refits. Usable items are reused where possible, and the rest is disposed of properly. For a large site with heavy demolition, a skip from a licensed contractor is the better option, and we'll say so.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take a door off its hinges?" },
+      {
+        type: "p",
+        text: "Plan for it to be off before we arrive. Removing doors is part of the refit, so it sits with your contractor, a handyman or you. We collect the door once it is off the hinges and on the floor.",
+      },
+      { type: "h3", text: "What about sliding wardrobe doors?" },
+      {
+        type: "p",
+        text: "Those belong with the wardrobe, not the refit. They lift off a track rather than hinges, and mirrored panels need wrapping. Our [wardrobe disposal guide](/blog/wardrobe-disposal-dubai) explains how they come off and how the carcase is taken out.",
+      },
+      { type: "h3", text: "Can I leave old doors beside the bins?" },
+      {
+        type: "p",
+        text: "No. Renovation waste doesn't go in or beside household bins, and Dubai treats goods left near a waste container as a violation. Book a collection or ask your contractor to remove them.",
+      },
+      { type: "h3", text: "Do you take door frames with nails in them?" },
+      {
+        type: "p",
+        text: "Yes, but bend over or pull any nails that stick out, and tie the frames into bundles. Loose frames with exposed nails are a hazard on the stairs and in the lift.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

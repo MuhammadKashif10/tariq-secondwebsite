@@ -204,6 +204,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #77 | – | Chest of drawers disposal in Dubai: take them out (49) | `/blog/chest-of-drawers-disposal-dubai` | chest of drawers disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-21 |
 | #78 | – | Toilet disposal in Dubai: after the plumber's done (50) | `/blog/toilet-disposal-dubai` | toilet disposal dubai | C4 Outdoor & renovation | /services/construction-debris-removal | Live 2026-12-22 |
 | #79 | – | Mirror disposal in Dubai: wall mirrors and big frames (53) | `/blog/mirror-disposal-dubai` | mirror disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-22 |
+| #80 | – | Massage chair disposal in Dubai: heavy and wired (48) | `/blog/massage-chair-disposal-dubai` | massage chair disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-22 |
+| #81 | – | Door disposal in Dubai: old doors after a refit (47) | `/blog/door-disposal-dubai` | door disposal dubai | C4 Outdoor & renovation | /services/construction-debris-removal | Live 2026-12-22 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 
