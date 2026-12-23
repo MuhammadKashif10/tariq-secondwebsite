@@ -267,6 +267,9 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #79 | `/blog/mirror-disposal-dubai` | **mirror disposal dubai** | large mirror disposal dubai; broken mirror disposal; floor mirror removal; how to wrap a mirror | Furniture | `/services/furniture-removal` |
 | #80 | `/blog/massage-chair-disposal-dubai` | **massage chair disposal dubai** | massage chair removal; sell used massage chair dubai; electric recliner chair disposal | Furniture | `/services/furniture-removal` |
 | #81 | `/blog/door-disposal-dubai` | **door disposal dubai** | old door removal dubai; door frame disposal; internal door disposal; fire door disposal | Renovation & garden | `/services/construction-debris-removal` |
+| #82 | `/blog/suitcase-disposal-dubai` | **suitcase disposal dubai** | luggage disposal dubai; old suitcase removal dubai; donate used suitcase dubai; broken luggage recycling | Moving | `/services/junk-removal` |
+| #83 | `/blog/pergola-disposal-dubai` | **pergola disposal dubai** | gazebo disposal dubai; old pergola removal dubai; garden shade structure disposal; broken pergola clearance | Renovation & garden | `/services/garden-waste-removal` |
+| #84 | `/blog/tv-unit-disposal-dubai` | **tv unit disposal dubai** | tv stand disposal dubai; media console removal dubai; entertainment unit disposal; old tv cabinet dubai | Furniture | `/services/furniture-removal` |
 
 ## Open decisions
 

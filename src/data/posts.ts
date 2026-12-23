@@ -9968,6 +9968,397 @@ export const posts: Post[] = [
       { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
     ],
   },
+  {
+    slug: "suitcase-disposal-dubai",
+    title: "Suitcase disposal in Dubai: old and broken luggage",
+    description:
+      "Suitcase disposal in Dubai for cracked hard-shells and worn luggage: remove smart batteries, check donation rules, nest bags, and book collection.",
+    date: "2026-12-23",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Suitcase disposal in Dubai depends on whether the bag still rolls and zips. Clean, working luggage can be given away or sold locally, while cracked hard-shells, jammed zips and missing wheels belong in a bulky collection rather than a tower waste chute or a charity clothes bin. Remove any built-in battery or tracker before a case leaves the flat.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the suitcases stacked together on WhatsApp, and say whether they are going on their own or with other storeroom items. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Empty every zipped lining pocket",
+        body: "Before a suitcase leaves your flat, open the divider zips and outer sleeves. Passports, spare house keys, boarding passes, Emirates ID copies and small tracking tags turn up inside old luggage more often than people expect.",
+      },
+      { type: "h2", text: "What to check inside before it leaves" },
+      {
+        type: "p",
+        text: "Luggage sits at the top of a wardrobe or in a tower basement cage for years, so people forget what stayed inside after the last trip. Check every compartment once the cases are on the floor.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Outer front pockets and slim back sleeves, where flight paperwork, loyalty cards and luggage tags with your phone number and address stay tucked away",
+          "Inner zipped mesh dividers and laundry pockets, which often hold travel adaptors, spare keys, foreign coins or sunglasses",
+          "Personal name tags and airline barcode stickers on the handles, which are quick to tear off before the bag leaves",
+          "Nested smaller bags, washbags or laptop sleeves stored inside a large check-in case",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are emptying a whole apartment before relocating, luggage is usually only one part of the pile. Our guide to [leaving Dubai for good](/blog/leaving-dubai-for-good-furniture-and-appliances) sets out the order for everything else.",
+      },
+      { type: "h2", text: "Smart luggage, power banks and trackers" },
+      {
+        type: "p",
+        text: "Modern cabin bags often come with a built-in USB power bank, an electronic scale or a Bluetooth tracker dropped into the lining. Treat those parts separately from the shell.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Removable smart-luggage batteries: unclip the pack and keep it out of the general load",
+          "Non-removable or swollen lithium packs: tell us beforehand. Swollen or damaged lithium batteries are a fire risk and do not go in a mixed junk truck",
+          "Coin-cell luggage trackers and digital scales: pop out the battery before the case is collected",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide directs household batteries to a Smart Sustainability Oasis or an approved e-waste processor rather than general waste. Our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) explains where those cells go safely.",
+      },
+      { type: "h2", text: "Donate, sell or collect" },
+      {
+        type: "p",
+        text: "A suitcase is made from mixed materials: polycarbonate or ABS shell, steel telescopic rods, nylon fabric, foam and rubber wheels. Because those layers are riveted and glued together, standard drop-off recycling bins do not take whole broken suitcases. That leaves three realistic routes.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Give away or donate: only if the zips close cleanly, the handle locks, the wheels roll straight and the lining is clean and dry. Check with the charity or recipient first rather than assuming they accept luggage",
+          "Sell locally: branded hard-shells and clean cabin sets in good condition sell on residents' groups in towers across Dubai Marina, JLT and Business Bay. Scuffed no-name cases rarely draw buyers",
+          "Book a collection: the practical option for cracked shells, broken zips, missing wheels, mouldy fabric or a full nest of worn cases",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you have good furniture leaving alongside usable luggage, our [furniture donation guide](/blog/donate-furniture-dubai) covers how charities assess condition before they send a van. For what drop-off stations in the city actually accept, see our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide).",
+      },
+      { type: "h2", text: "Why old suitcases don't belong in chutes or charity bins" },
+      {
+        type: "p",
+        text: "Even a small cabin bag can jam a residential tower's waste chute, and security cameras in most bin rooms catch bulky items left beside the containers. Under Dubai's public cleanliness rules, leaving bulky household goods beside outdoor bins is treated as a violation. Our guide to [dumping fines in Dubai](/blog/dumping-furniture-next-to-bin-dubai-rules) explains why leaving items by the kerb or bin room causes trouble with building management too.",
+      },
+      {
+        type: "p",
+        text: "The same caution applies to street-side charity clothing boxes. Those containers are for clean, wearable textiles and usable items that fit inside the slot. Forcing a cracked hard-shell suitcase into a donation bin, or leaving it on the pavement beside one, creates disposal work for the charity rather than a donation.",
+      },
+      { type: "h2", text: "Packing and booking a pickup" },
+      {
+        type: "p",
+        text: "Because [junk removal pricing](/pricing) follows truck space as well as access, nesting smaller cabin bags and backpacks inside your largest check-in case keeps the load compact. Just make sure every bag inside is empty of hazardous items and visible in the photo or mentioned in your message.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Empty all pockets, take off luggage tags and remove any power banks or coin-cell trackers",
+          "Nest smaller broken bags inside larger ones, or stack the cases neatly by the front door",
+          "Combine them with other storeroom leftovers — old cardboard boxes, broken fans, odd chairs or unwanted coats — so everything leaves in one visit",
+          "Check with reception if your tower requires a service lift booking or move-out pass for a mixed load",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [mixed junk collection](/services/junk-removal) takes old luggage alongside bags, boxes and storeroom clutter from any floor, and crews sweep up afterwards. Usable cases are set aside for reuse where possible, and damaged ones are disposed of properly. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm. Same-day collection is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I put a broken suitcase in the green recycling bin?" },
+      {
+        type: "p",
+        text: "No. Suitcases combine hard plastic, metal frames, fabric and rubber wheels, so they are not accepted in Dubai's dry-recyclable green bins or Smart Sustainability Oasis kiosks. Dispose of broken cases through a bulky collection.",
+      },
+      { type: "h3", text: "Can I fill an old suitcase with other junk for collection?" },
+      {
+        type: "p",
+        text: "Yes, as long as everything inside is safe household junk and shown or described when you ask for a quote. Keep out paint tins, aerosols, chemicals, food waste and loose batteries, and leave the case light enough to lift safely.",
+      },
+      { type: "h3", text: "Do you take cardboard moving boxes along with old suitcases?" },
+      {
+        type: "p",
+        text: "Yes. Flatten the boxes and stack them next to the luggage so we can quote both in one photo. Our [cardboard box disposal guide](/blog/moving-boxes-packing-waste-dubai) also explains how to drop clean flattened boxes at recycling stations yourself.",
+      },
+      { type: "h3", text: "Will you collect just one or two suitcases?" },
+      {
+        type: "p",
+        text: "Yes, we collect single items as well as larger mixed loads. That said, pairing one or two cases with other cupboard or balcony clutter usually gives better value for a single truck visit.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "pergola-disposal-dubai",
+    title: "Pergola disposal in Dubai: timber, metal and gazebos",
+    description:
+      "Pergola disposal in Dubai for weathered timber frames, aluminium gazebos and shade sails: check approvals, disconnect wiring, and stack for pickup.",
+    date: "2026-12-23",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "garden-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Pergola disposal in Dubai starts once the structure is unbolted, clear of concrete footings and disconnected from any garden lighting or fans. We collect broken pergolas, dismantled timber beams, aluminium frames and torn shade gazebos from villa gardens across the city. We do not break concrete pads, demolish masonry walls or disconnect hard-wired garden electrics.",
+      },
+      {
+        type: "p",
+        text: "Send a wide photo of the pergola or the dismantled stack on WhatsApp, along with the side-gate access to your garden. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Fixed structures come down first",
+        body: "If posts are set in concrete, bolted to the villa wall or wired with lights and a ceiling fan, have your landscaper, contractor or electrician take the frame down and isolate the supply before we arrive.",
+      },
+      { type: "h2", text: "Check ownership and community rules first" },
+      {
+        type: "p",
+        text: "In Dubai villa communities, a garden pergola sits under stricter rules than a loose patio chair. Check who owns the structure and whether your master developer expects notice before work starts.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tenants: never remove a timber or aluminium pergola without the landlord's written consent. Fixed shade structures are treated as part of the property, not tenant clutter",
+          "Owners in gated communities: developments such as Arabian Ranches, Emirates Living, Dubai Hills Estate and DAMAC Hills set rules on contractor working hours, waste placement and exterior modifications. Check with community management if you are stripping out or replacing a permanent pergola",
+          "Kerbsides and verges: do not stack old beams outside the villa gate waiting for pickup. Community waste rules prohibit leaving bulky garden or construction material on common paths and verges",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a landscaping crew is installing a new pergola, ask in writing whether removing the old one is included in their quote. When they leave the old timber behind, we can collect it straight after they finish.",
+      },
+      { type: "h2", text: "Freestanding gazebos vs fixed pergolas" },
+      {
+        type: "p",
+        text: "How much preparation is needed depends on how the shade structure meets the ground and the house.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Pop-up gazebos and bolted flat-pack frames: lightweight steel or aluminium frames sitting on patio tiles with weighted bases are the simplest. Fold the canopy, unclip the fabric side curtains and show the frame in your photos. Our crew can handle basic disassembly of straightforward freestanding frames where bolts still turn",
+          "Timber pergolas with rusted brackets: Dubai's summer sun and irrigation moisture seize screws and warp rafters. A carpenter or landscaper with a reciprocating saw and impact driver is faster and safer for taking down tall beams",
+          "Wall-mounted lean-to pergolas and tiled roof structures: removing ledger boards fixed into villa blockwork risks cracking plaster and waterproofing. Leave that demolition to your contractor, and book us once the material is safely on the ground",
+        ],
+      },
+      {
+        type: "p",
+        text: "If patio sofas, loungers or sun-damaged rattan sets are going at the same time, they can ride on the same truck. Our [outdoor furniture disposal guide](/blog/outdoor-furniture-disposal-dubai) covers how to prepare cushions, glass table tops and rusted chairs.",
+      },
+      { type: "h2", text: "Lights, fans, misting lines and concrete footings" },
+      {
+        type: "p",
+        text: "Many Dubai pergolas are fitted out as outdoor rooms, which means utilities are often threaded through the rafters.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Electrical wiring: switch off the outdoor breaker and have an electrician disconnect fixed LED strips, downlights, sockets and outdoor fans. Our [ceiling fan disposal guide](/blog/ceiling-fan-disposal-dubai) covers taking the fan itself away once it is down",
+          "Misting systems and irrigation pipes: shut off the water feed and detach misting hoses or drip lines clipped to the posts",
+          "Concrete footings: if timber or steel posts were poured into concrete, a landscaper should cut them flush or lift the footings first. Concrete chunks should be bagged as rubble rather than mixed with loose slats",
+          "Climbing plants: cut bougainvillea or jasmine back from the trellis before the beams come down so thorny branches do not tangle in the load",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the pergola removal is part of a wider courtyard rebuild with broken patio tiles or masonry blocks, our [renovation waste rules guide](/blog/renovation-waste-rules-dubai) explains what counts as construction waste under Dubai law.",
+      },
+      { type: "h2", text: "Stacking timber, metal and shade cloth safely" },
+      {
+        type: "p",
+        text: "A neat stack makes a pergola collection quicker, safer and easier to price accurately from photos.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Pull or hammer flat any rusty nails, coach bolts and sharp metal brackets sticking out of timber beams",
+          "Keep timber lengths manageable if a carpenter is cutting them down — long four-metre rafters are awkward through narrow villa side passages",
+          "Stack aluminium or steel poles separately from rotted wood, and fold torn shade sails, canvas canopies and bamboo screening into one bundle",
+          "Bag loose sawdust, broken slats and rusted hardware in heavy-duty sacks so screws are not left in the lawn or around the pool deck",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dry timber and metal in good, straight lengths are sometimes worth offering to a handyman or neighbour before disposal. Sun-split pine, termite-damaged slats and rusted hollow steel go straight for collection.",
+      },
+      { type: "h2", text: "Villa access and garden collection" },
+      {
+        type: "p",
+        text: "Tell us whether the crew can reach the back garden through an external side gate or whether beams have to pass through the villa. Mention narrow corners, low archways or fragile glass doors along the route, and keep the stack inside your boundary wall near the garage or driveway if you can.",
+      },
+      {
+        type: "p",
+        text: "Our [garden waste removal](/services/garden-waste-removal) collects broken pergolas alongside branches, dead plants, old planters and lifted turf. If you also have trimmings or excavated sand waiting from the same makeover, see our [garden waste collection guide](/blog/garden-waste-collection-dubai) and our [soil and turf removal guide](/blog/soil-turf-removal-dubai). Check our [pricing page](/pricing) to see how volume, weight and access affect the quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew demolish a standing wooden pergola?" },
+      {
+        type: "p",
+        text: "We handle basic dismantling of lightweight, freestanding gazebos and bolted frames that are not fixed to walls or poured into concrete. Permanent timber or aluminium pergolas fixed to the house or set in concrete need a landscaper or contractor to take them down first.",
+      },
+      { type: "h3", text: "Do you take polycarbonate roof sheets and shade sails?" },
+      {
+        type: "p",
+        text: "Yes, once they are unfixed from the frame. Stack rigid sheets flat and fold fabric shade cloth or bamboo rolls neatly so they can be quoted accurately from your photos.",
+      },
+      { type: "h3", text: "Can you remove concrete post footings with the pergola?" },
+      {
+        type: "p",
+        text: "We do not dig out or break concrete footings. Once your landscaper has lifted and broken them into manageable pieces, we can collect bagged rubble alongside the frame — just show the bags in your photos because concrete adds weight.",
+      },
+      { type: "h3", text: "Will you disconnect pergola lights or an outdoor ceiling fan?" },
+      {
+        type: "p",
+        text: "No. Have an electrician isolate the circuit and remove wired lights, sockets or fans before collection. Once the fixtures are disconnected and down, we can take them away with the rest of the load.",
+      },
+    ],
+    sources: [
+      { label: "Emaar Community Management: Master Community Rules, Villas, Arabian Ranches I (section 9, waste and trash management)", url: "https://www.ecm.ae/wp-content/uploads/2025/12/Emaar-Master-Community-Rules-Villas-Arabian-Ranches-I-1.pdf" },
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+    ],
+  },
+  {
+    slug: "tv-unit-disposal-dubai",
+    title: "TV unit disposal in Dubai: media stands and consoles",
+    description:
+      "TV unit disposal in Dubai for freestanding consoles and unfixed media stands: clear cables, wrap glass, check lift sizes, and know what needs a handyman.",
+    date: "2026-12-23",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "TV unit disposal in Dubai is straightforward for a freestanding console once the television, cables and loose glass shelves are off it. Wall-mounted floating units and fitted media walls are different: a handyman or carpenter needs to unfix them from the wall and an electrician should clear any concealed wiring before a crew collects the panels.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the TV unit on WhatsApp, with the floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Unplug and clear the unit first",
+        body: "Take off the TV, soundbar, gaming console, router and extension leads before collection day. Cables threaded through the back panel snag quickly once a crew starts lifting.",
+      },
+      { type: "h2", text: "Freestanding consoles vs wall-mounted media units" },
+      {
+        type: "p",
+        text: "In Dubai apartments and villas, TV furniture falls into three very different types, and only two are ready to lift straight out.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Freestanding lowboards and TV stands: wooden, MDF, metal or glass consoles sitting on legs or a plinth. We carry these out whole where lifts and doorways allow, or dismantle standard flat-pack units on site",
+          "Floating wall-mounted units: cabinets bolted into blockwork or gypsum partition walls. Because pulling brackets out can tear plaster or hit hidden power cables, have a handyman take the unit off the wall first. We collect it once it is sitting on the floor",
+          "Built-in media walls and joinery: floor-to-ceiling panelling, backlit gypsum alcoves and fitted shelving belong to the building fit-out. Strip those out with a carpenter or fit-out contractor, and confirm with your landlord before touching fitted joinery in a rented home",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are also clearing bedroom storage on the same visit, our [chest of drawers guide](/blog/chest-of-drawers-disposal-dubai) and [wardrobe disposal guide](/blog/wardrobe-disposal-dubai) cover how those pieces come apart.",
+      },
+      { type: "h2", text: "Clearing the electronics, cables and drawers" },
+      {
+        type: "p",
+        text: "A media console hides more loose gear than almost any other living room piece. Clear it out the evening before so nothing you need leaves with the cabinet.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Lift the television, soundbar and speakers off the top and set them somewhere safe away from the front-door route",
+          "Unplug your internet router, TV box, game consoles and power strips, then pull the cables back through the rear cut-outs",
+          "Empty all drawers and cupboards of remote controls, manuals, HDMI leads, passports, tenancy files and spare batteries",
+          "Remove loose wooden or glass shelves and any small metal shelf pins so they do not slide out in transit",
+          "Tape cupboard doors and drawers closed with low-tack tape, or leave removable drawers stacked beside the unit",
+        ],
+      },
+      {
+        type: "p",
+        text: "If an old television, monitor or tangled box of dead electronics is leaving as well, keep them separate from the wooden stand. We direct electronics towards recycling, and our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai) explains the options for old TVs and cables.",
+      },
+      { type: "h2", text: "Glass shelves, marble tops and wide lowboards" },
+      {
+        type: "p",
+        text: "Modern living room consoles in Dubai often run two metres or longer, and many pair MDF carcases with toughened glass or a stone slab.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Glass tops and doors: tell us in your photo message if the unit has glass panels or a glass top. Tape a cross over any cracked pane and wrap loose glass shelves in cardboard or a blanket",
+          "Marble or sintered stone tops: these are far heavier than hollow wood and need the right crew size. Mention whether the slab lifts off or is glued down",
+          "Flat-pack vs solid glued units: cam-lock flat-pack consoles can be taken apart when they will not clear a tight turn. Solid or glued MDF consoles are carried whole and are not sawn in half inside your living room",
+        ],
+      },
+      {
+        type: "p",
+        text: "Flag heavy stone or long single-piece consoles in your WhatsApp message so we send the right number of hands on the first visit.",
+      },
+      { type: "h2", text: "Sell, donate or book a collection" },
+      {
+        type: "p",
+        text: "Before paying for removal, check whether the console is worth passing on. Clean, neutral-coloured TV stands without water swelling or sagging shelves often move quickly on building noticeboards and local classifieds.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: suits clean IKEA, modern oak or stone-top units if you have a few days before your new delivery. Our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai) explains what tends to attract real buyers",
+          "Donate: usable, intact units can be offered to charities, though many charities decline flat-pack MDF with chipped corners or missing doors. Check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a pickup",
+          "Book a collection: the cleanest route for peeling veneer, sagging chipboard, cracked glass or a tight delivery window",
+        ],
+      },
+      {
+        type: "p",
+        text: "Delivery teams bringing a new media unit rarely take the old one away, so book collection for the day before or the morning of your delivery.",
+      },
+      { type: "h2", text: "Getting a long TV unit out of a Dubai tower" },
+      {
+        type: "p",
+        text: "The main surprise with a low TV console is its length. A 220 cm unit looks small against a living room wall, yet it will not lie flat inside a standard passenger lift and often needs to stand upright inside the service lift.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Measure the unit's length and check with reception whether a service lift booking or move-out NOC is required",
+          "Tell us your floor number and whether the lift lobby has a tight 90-degree turn",
+          "Clear rugs, floor lamps and hall tables from the path to the front door",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our guide to [tower junk pickups in Dubai](/blog/junk-pickup-from-a-dubai-tower) walks through booking the goods lift and loading bay smoothly. Our [furniture removal service](/services/furniture-removal) handles dismantling of standard flat-pack units, carries from any floor, sweeps up afterwards and sets aside clean, usable pieces for reuse where possible. See our [pricing page](/pricing) for how volume and access set the quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm, with same-day slots offered when available, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you unmount a floating TV unit from the wall?" },
+      {
+        type: "p",
+        text: "No. Wall-mounted cabinets and brackets bolted into blockwork or gypsum need a handyman or carpenter to take them down safely. Once the unit is unfixed and resting on the floor, we carry it out and dispose of it.",
+      },
+      { type: "h3", text: "Can you take the old TV and cables at the same time?" },
+      {
+        type: "p",
+        text: "Yes. Show the TV, soundbar or box of old cables in your photos so we include them in the fixed quote. We keep electronics separate from wooden furniture and direct them towards recycling.",
+      },
+      { type: "h3", text: "What if the TV unit is too long for our building's lift?" },
+      {
+        type: "p",
+        text: "Tell us the length and your floor when you message. If it is a standard flat-pack unit, our crew can dismantle it so the panels fit cleanly in the service lift. Solid glued units that cannot clear the lift may need stair access where the building allows it.",
+      },
+      { type: "h3", text: "Do I need to empty the drawers before the crew arrives?" },
+      {
+        type: "p",
+        text: "Yes. Empty drawers make the unit lighter, stop fragile items rattling during the carry, and keep spare remotes, cables and documents from leaving by mistake.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
