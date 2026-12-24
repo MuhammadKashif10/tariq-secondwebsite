@@ -10359,6 +10359,268 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "bookcase-disposal-dubai",
+    title: "Bookcase disposal in Dubai: shelves and tall units",
+    description:
+      "Bookcase disposal in Dubai for tall shelving, cube units and glass display cabinets: unfix wall brackets, empty shelves, wrap glass, and book pickup.",
+    date: "2026-12-24",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Bookcase disposal in Dubai starts with emptying every shelf and releasing any wall-anchoring straps or L-brackets at the top. Freestanding flat-pack bookcases, cube units and solid wooden shelving can then be carried out or dismantled on site. Built-in shelving alcoves and wall-mounted track systems need a carpenter or handyman to unfix them before collection.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the bookcase on WhatsApp, with your floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Check the top for wall brackets",
+        body: "Tall bookcases in Dubai apartments are often screwed to the wall with anti-tip straps or angle brackets. Unscrew those before collection day so the unit is freestanding and ready to move without tearing gypsum board.",
+      },
+      { type: "h2", text: "Freestanding bookcases vs wall-fixed shelving" },
+      {
+        type: "p",
+        text: "Before booking a truck, check how the unit meets the wall. Not every set of shelves is freestanding furniture.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Freestanding bookcases and cube units: flat-pack shelving towers, open room dividers and solid timber bookcases sitting on the floor. Once empty and unclipped from any anti-tip strap, our crew carries them out or dismantles standard flat-pack frames",
+          "Glass-fronted display cabinets: tall vitrines and half-glazed bookcases are fine to collect once emptied. Flag them in your photo so the crew brings the right hands for the glass",
+          "Wall-mounted shelves and fitted alcoves: floating planks, metal wall tracks and floor-to-ceiling joinery fixed into gypsum or blockwork belong to the building fit-out. Have a handyman or carpenter take them down first, and check with your landlord before touching fitted shelving in a rented home",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are clearing a living room or bedroom at the same time, we have separate guides for [TV unit disposal](/blog/tv-unit-disposal-dubai), [chest of drawers disposal](/blog/chest-of-drawers-disposal-dubai) and [wardrobe disposal](/blog/wardrobe-disposal-dubai).",
+      },
+      { type: "h2", text: "Emptying the shelves and handling glass doors" },
+      {
+        type: "p",
+        text: "Paper weighs far more than people remember. Lifting a loaded bookcase twists thin chipboard back panels and snaps shelf pins in seconds.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Clear all books, folders, ornaments and storage baskets off the shelves before the crew arrives. If the books are going too, our guide on [how to get rid of books in Dubai](/blog/get-rid-of-books-dubai) covers donation, selling and paper recycling",
+          "Lift out loose wooden or glass shelves and collect the small metal or plastic shelf pegs into one bag so they do not scatter across tiled floors",
+          "Wrap loose glass shelves in cardboard or an old blanket, and tape a cross over any cracked glass door panel so shards stay put",
+          "Tape hinged cupboard doors shut with low-tack tape so they do not swing open in a corridor or lift",
+          "Pull the bookcase a few centimetres away from the wall to check behind it for lost cables, extension leads or wall plugs",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are leaving the books for collection alongside the shelves, pack them into small boxes that one person can lift rather than overloading a single large carton.",
+      },
+      { type: "h2", text: "Flat-pack disassembly vs solid wood frames" },
+      {
+        type: "p",
+        text: "Most tall bookcases in Dubai are particleboard flat-pack units held together by cam locks, dowels and a thin nailed backing board. Those come apart cleanly when a hallway or passenger lift is tight.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Cam-lock flat-pack units: our crews bring tools to dismantle standard flat-pack shelving on site when it will not fit through a door or lift",
+          "Glued chipboard and solid hardwood bookcases: fixed carcases travel whole. We do not saw solid bookcases in half inside an apartment, because sawdust and split timber damage floors and lifts",
+          "Metal utility shelving: bolted steel garage or storeroom racks come apart cleanly once empty. Let us know if the bolts are rusted solid",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a tall bookcase has swollen at the base from floor mopping or an air-conditioning drip, mention it in your message. Water-softened chipboard loses strength as soon as it tilts.",
+      },
+      { type: "h2", text: "Sell, donate or collect" },
+      {
+        type: "p",
+        text: "Plain white, oak or black bookcases in clean condition are among the easier pieces to pass on in Dubai, because new tenants move in every week looking for cheap storage.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: intact flat-pack towers and cube units often sell within a few days on building residents' groups in JVC, Dubai Marina, JLT and Business Bay. Our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai) explains when listing is worth the time",
+          "Donate: clean, sturdy shelves with no sagging boards or missing backs can be offered to charities. Check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a charity van",
+          "Book a collection: the direct option for bowed chipboard shelves, peeled veneer, water-damaged bases, cracked glass or a tight move-out deadline",
+        ],
+      },
+      {
+        type: "p",
+        text: "Avoid leaving a dismantled bookcase beside the building bin room. Most towers treat bulky furniture in bin rooms as a breach of house rules and recover removal costs from the flat.",
+      },
+      { type: "h2", text: "Lifts, hallways and booking collection" },
+      {
+        type: "p",
+        text: "Standard tall bookcases often stand over two metres high. Measure the height of the unit against your lift door and cabin diagonal if it is a solid piece that cannot be dismantled.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Towers: check with reception whether bulky furniture needs a service lift booking or a move-out permit. Our guide to [tower junk pickups in Dubai](/blog/junk-pickup-from-a-dubai-tower) sets out what building security normally asks for",
+          "Villas: mention if the bookcase is on the first floor and needs to turn down a narrow staircase",
+          "Quote details: show the full height of the unit, any glass doors and the number of units in your WhatsApp photo",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [furniture removal service](/services/furniture-removal) dismantles standard flat-pack shelving, carries from any floor and sweeps up afterwards, setting aside clean, usable units for reuse where possible. See our [pricing page](/pricing) for how load size and access set your quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day slots are offered when available, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew unscrew a bookcase that is bolted to the wall?" },
+      {
+        type: "p",
+        text: "Unfasten anti-tip straps and wall brackets yourself, or ask a handyman, before we arrive. Pulling anchors out of painted gypsum can leave holes that need patching, especially in a rented flat.",
+      },
+      { type: "h3", text: "Can you take a bookcase and the books together?" },
+      {
+        type: "p",
+        text: "Yes, as long as the books are cleared off the shelves and packed into manageable boxes or bags first. Show both the shelves and the boxes in your photo so the fixed quote covers everything.",
+      },
+      { type: "h3", text: "Do I need to dismantle a flat-pack bookcase myself?" },
+      {
+        type: "p",
+        text: "No. Standard flat-pack dismantling is part of the job when a unit needs to come apart to fit the lift or doorway. Taking it apart yourself beforehand can still save time if you already have the tools out.",
+      },
+      { type: "h3", text: "What if the bookcase has glass doors that are already cracked?" },
+      {
+        type: "p",
+        text: "Run wide packing tape across the cracked glass to hold it together, keep the door closed, and mention the crack in your WhatsApp message so the crew handles it safely.",
+      },
+    ],
+  },
+  {
+    slug: "vacuum-cleaner-disposal-dubai",
+    title: "Vacuum cleaner disposal in Dubai: corded and cordless",
+    description:
+      "Vacuum cleaner disposal in Dubai for corded canisters, cordless stick vacuums and robot models: remove lithium batteries, empty tanks, and recycle safely.",
+    date: "2026-12-24",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "e-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Vacuum cleaner disposal in Dubai is an e-waste job, not general bin rubbish. Empty the dustbin or bag, remove any detachable lithium battery from a cordless stick or robot model, and either drop a single working or dead machine at an electronics collection point or book an e-waste pickup alongside other unwanted items.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the vacuum cleaner and any other electronics or household junk on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Separate swollen cordless batteries",
+        body: "If a cordless stick vacuum or robot vacuum battery is bulging, leaking or smells sharp, do not pack it in a bag with other electronics. Tell us before booking, as damaged lithium batteries cannot go in our truck.",
+      },
+      { type: "h2", text: "Corded canisters, cordless sticks and robot vacuums" },
+      {
+        type: "p",
+        text: "Every household vacuum contains a motor, copper wiring, circuit boards and rigid plastics, so Dubai treats it as electrical waste rather than recyclable dry packaging. What you need to check before disposal depends on the type.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Corded canister and upright vacuums: unplug, coil the cable and clip the hose and wand together so loose tubes do not whip around in transit",
+          "Cordless stick vacuums: check whether the lithium-ion battery pack clicks off the handle, and unscrew any wall-mounted charging bracket yourself before moving out",
+          "Robot vacuums: lift the unit off its charging dock, gather the power adaptor and remove the robot from its phone app if you plan to give it away or sell it",
+          "Wet-and-dry garage vacuums: tip out all dirty water and let the drum dry overnight so it does not leak across carpets or in a tower lift",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are replacing a robot vacuum that maps your home over Wi-Fi, unlink it from your account and run a factory reset through the manufacturer's app before it leaves your flat. We collect hardware and do not issue data-destruction certificates.",
+      },
+      { type: "h2", text: "Lithium batteries and charging docks" },
+      {
+        type: "p",
+        text: "Cordless stick vacuums and robot cleaners are the reason old vacuums need care in Dubai. High cupboard temperatures and years of charging degrade lithium-ion packs.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Check the handle or underside for a removable battery clip and slide the pack out if it is designed to detach",
+          "Tape over exposed battery terminals with electrical or masking tape so the contacts cannot short against metal wands or plugs",
+          "Inspect the casing for swelling, cracks or heat marks. Never force open a sealed robot vacuum to pry out an internal battery",
+          "Keep the charging dock, wall adaptor and loose attachments in one small box or bag next to the machine",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide directs household batteries and small electrical waste away from general bins and towards a Smart Sustainability Oasis or an approved e-waste processor. Our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) explains how to handle intact and swollen lithium packs safely.",
+      },
+      { type: "h2", text: "Emptying dustbins, filters and wet-dry tanks" },
+      {
+        type: "p",
+        text: "A quick empty takes two minutes and keeps fine desert dust out of corridors and recycling sorting areas.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Bagged canisters: remove the used dust bag, seal it in a black general-waste sack and put it in your regular household bin",
+          "Bagless stick and cylinder units: empty the canister into a tied rubbish bag and brush loose hair off the roller head",
+          "Wet-and-dry or carpet-washing machines: drain both the clean-water and dirty-water tanks completely, and rinse out any cleaning solution",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not leave half-full bottles of carpet shampoo or stain remover taped to the machine. Household chemicals are handled separately from electrical items.",
+      },
+      { type: "h2", text: "Where to drop off an old vacuum in Dubai" },
+      {
+        type: "p",
+        text: "If you only have one broken vacuum cleaner and you have a car, dropping it off yourself is usually the simplest free option.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Retail and electronics take-back points: some large home-improvement and electronics stores in Dubai accept small household appliances for recycling. Our guide on [where to drop off used appliances in Dubai](/blog/where-to-drop-off-used-appliances-dubai) lists verified drop-off options and what to check before driving over",
+          "Municipal recycling stations: check what your nearest Smart Sustainability Oasis accepts before you go, as slot sizes and accepted items vary by station. See our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide)",
+          "Give away or sell: a working cordless vacuum that only needs a replacement battery or filter often finds a buyer quickly on community groups in Dubai Marina, JLT or Arabian Ranches — just be honest about the battery runtime",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not drop a whole vacuum cleaner down a tower waste chute or leave it beside the outdoor bin enclosure. Leaving electrical goods next to public bins breaches Dubai's public cleanliness rules; our [dumping fines guide](/blog/dumping-furniture-next-to-bin-dubai-rules) explains why.",
+      },
+      { type: "h2", text: "When to book e-waste collection instead" },
+      {
+        type: "p",
+        text: "Booking a truck for one handheld vacuum on its own rarely makes sense unless you cannot carry or transport it. Collection earns its keep when the vacuum is leaving alongside other dead electronics, small kitchen appliances, old TVs, cables or move-out furniture.",
+      },
+      {
+        type: "p",
+        text: "Our [e-waste collection service](/services/e-waste-removal) picks up household and office electronics from any floor, keeps them separate from general junk and directs them towards recycling. For the wider picture on old TVs, laptops and tangled boxes of adaptors, read our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai), or check our [pricing page](/pricing) to see how mixed loads are quoted. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is offered when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I put a broken vacuum cleaner in the green recycling bin?" },
+      {
+        type: "p",
+        text: "No. Green dry-recyclable bins are for clean paper, cardboard, plastics and cans, not electrical appliances with motors, wiring and batteries. Take a broken vacuum to an electronics drop-off point or include it in an e-waste collection.",
+      },
+      { type: "h3", text: "Will you unscrew a cordless vacuum charging dock from the wall?" },
+      {
+        type: "p",
+        text: "Unscrew the wall dock yourself before we arrive so the paint and wall plugs stay tidy. Once the dock, cable and vacuum are loose on the floor, we collect the full set together.",
+      },
+      { type: "h3", text: "Do you take a cordless vacuum with a dead battery?" },
+      {
+        type: "p",
+        text: "Yes, as long as the battery casing is intact and not swollen, cracked or leaking. If the battery is damaged or bulging, tell us before booking so we can advise — damaged lithium packs cannot travel in our truck.",
+      },
+      { type: "h3", text: "Should I cut the power cord off an old corded vacuum?" },
+      {
+        type: "p",
+        text: "No need. Simply unplug it and coil the cable loosely around the handle or wand. Leaving the cord intact keeps the machine tidy to carry and avoids exposed copper wires.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

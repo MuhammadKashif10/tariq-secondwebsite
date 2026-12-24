@@ -83,10 +83,12 @@ export const photos = {
   // Illustrative pair for the before and after slider, from the redesign prototype.
   clutteredRoom: photo("cluttered-bedroom-before", "A cluttered bedroom with clothes piled on the bed and rails"),
   emptyRoom: photo("empty-room-after", "An empty, bright room with wooden floors and a balcony door"),
-  // Generated photos for guides #82–#84 (served from /public until uploaded to R2).
+  // Generated photos for guides #82–#86 (served from /public until uploaded to R2).
   oldSuitcases: localPhoto("old-suitcases-hallway", "Three worn hard-shell and fabric suitcases stacked on a tiled apartment hallway floor beside a cream wall"),
   dismantledPergola: localPhoto("dismantled-garden-pergola", "Dismantled weathered timber pergola beams, slats and a folded beige shade cloth stacked neatly on a stone villa patio"),
   emptyTvConsole: localPhoto("empty-tv-console", "An empty wooden low TV console against a plain living room wall, with coiled cables beside an open cardboard box on tiled flooring"),
+  emptyBookcase: localPhoto("empty-tall-bookcase", "Two empty tall wooden bookcases in pale oak and matte white against a cream wall, with two loose shelves and flattened cardboard beside them"),
+  oldVacuums: localPhoto("old-vacuum-cleaners", "A worn grey corded canister vacuum with coiled hose and cord beside a silver cordless stick vacuum, detached floor head and cardboard box on floor tiles"),
 } satisfies Record<string, Photo>;
 
 /** Hero alts for service pages. Describes the photo, with the Dubai job it stands in for. */
@@ -272,4 +274,6 @@ export const postPhotos: Record<string, Photo> = {
   "suitcase-disposal-dubai": photos.oldSuitcases,
   "pergola-disposal-dubai": photos.dismantledPergola,
   "tv-unit-disposal-dubai": photos.emptyTvConsole,
+  "bookcase-disposal-dubai": photos.emptyBookcase,
+  "vacuum-cleaner-disposal-dubai": photos.oldVacuums,
 };
