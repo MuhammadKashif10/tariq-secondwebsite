@@ -10621,6 +10621,250 @@ export const posts: Post[] = [
       { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
     ],
   },
+  {
+    slug: "blinds-disposal-dubai",
+    title: "Blinds disposal in Dubai: roller, Venetian and tracks",
+    description:
+      "Blinds disposal in Dubai for roller, blackout, Venetian and motorised blinds: check your lease, unfix brackets, remove batteries, and bundle safely.",
+    date: "2026-12-25",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Blinds disposal in Dubai starts once the roller tubes, Venetian headrails and tracks are unclipped from the window recess or ceiling pelmet. We collect old roller, blackout, wooden, aluminium and vertical blinds once they are down on the floor. We do not climb ladders to strip ceiling boxes, and we do not disconnect hard-wired motorised blind circuits.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the bundled blinds and tracks on WhatsApp, with the longest length and whether any other move-out clutter is going too. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Check your tenancy inventory first",
+        body: "Fitted blackout and roller blinds in Dubai apartments often belong to the landlord, even in unfurnished lets. Confirm in writing before taking them down so you do not lose part of your deposit at handover.",
+      },
+      { type: "h2", text: "Check who owns the blinds first" },
+      {
+        type: "p",
+        text: "Window fittings sit in a grey area during a move-out. A set you bought and paid a fitter to install is yours to take or remove, provided the wall or ceiling holes are patched back as agreed. Blinds that were already hanging when you picked up the keys normally belong to the flat.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tenants: check your move-in snagging photos and inventory before removing roller or blackout blinds. Our [Dubai move-out security deposit guide](/blog/security-deposit-dubai-move-out-items) covers what landlords normally check at handover",
+          "Owners replacing blinds: ask the new blinds company whether taking away the old tubes and tracks is included in their fitting quote. Many installers leave the old set stacked in the hallway",
+          "Curtains and rugs going too: fabric curtains, rails, carpets and rugs are covered separately in our [carpet and curtain disposal guide](/blog/carpet-rug-disposal-dubai)",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are leaving behind blinds you installed yourself, agree that with the landlord in writing rather than assuming they want them.",
+      },
+      { type: "h2", text: "Off the brackets and clear of ceiling pelmets" },
+      {
+        type: "p",
+        text: "Dubai's floor-to-ceiling apartment windows mean blinds are often recessed deep inside gypsum ceiling pelmets three metres up. Taking them down safely needs a proper step ladder and the right driver bits.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Standard roller and Venetian blinds: roll the fabric all the way up first, release the spring pin or locking tab at one end bracket, and lift the tube clear before unscrewing the brackets",
+          "Gypsum ceiling tracks and pelmets: have your new blinds fitter or a handyman unscrew brackets fixed into gypsum ceiling boxes so plasterboard edges do not crumble",
+          "Work at height: our crews collect blinds once they are off the window and stacked on the floor. Removing high overhead fixtures sits with a handyman or installer, just as with our [ceiling fan disposal guide](/blog/ceiling-fan-disposal-dubai)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Drop loose mounting brackets, wall plugs and screws into a small cardboard box or heavy zip bag so sharp metal does not scatter across tiled floors.",
+      },
+      { type: "h2", text: "Motorised blinds, remotes and tubular batteries" },
+      {
+        type: "p",
+        text: "Smart and motorised roller blinds are common in newer towers across Dubai Marina, Downtown Dubai and Dubai Hills Estate. Check how they are powered before the tubes come down.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Hard-wired blind motors: switch off the breaker and have an electrician isolate and cap the mains cable inside the pelmet before removing the roller tube",
+          "Rechargeable battery wands and tubular packs: unplug external battery wands and remove AA or coin-cell batteries from handheld wall remotes",
+          "Swollen or damaged lithium packs: tell us beforehand. Damaged lithium batteries are a fire risk and cannot travel in a mixed junk truck",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide directs household batteries to a Smart Sustainability Oasis or an approved e-waste processor rather than general waste. See our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) for where to drop spent cells safely.",
+      },
+      { type: "h2", text: "Bundling roller tubes, metal slats and tracks" },
+      {
+        type: "p",
+        text: "Loose blinds are awkward to carry through a lift lobby because beaded chains dangle, slats bend and three-metre aluminium tracks catch door frames.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Roll fabric roller blinds tightly and secure each roll with tape or twine, with the pull chain tucked inside",
+          "Tie Venetian and wooden blinds closed at both ends so loose slats do not fan out or scratch lift walls",
+          "Wrap bent aluminium Venetian slats in cardboard or an old sheet — creased metal edges slice hands quickly",
+          "Tape slim aluminium tracks and plastic vertical-blind wands into one tight bundle, and measure the longest piece so we know if it fits your building's service lift",
+        ],
+      },
+      {
+        type: "p",
+        text: "Clean, standard-width IKEA or wooden blinds with intact brackets sometimes find a taker on a building residents' group. Custom-cut Dubai window widths, sun-brittle vinyl slats and frayed blackout fabric rarely resell.",
+      },
+      { type: "h2", text: "Why old blinds don't go in green bins or chutes" },
+      {
+        type: "p",
+        text: "Window blinds mix coated blackout fabric, steel springs, aluminium tubes, PVC cords and timber or metal slats. They do not fit apartment waste chutes, and they are not accepted in green dry-recyclable containers or charity clothing boxes. Our [Dubai waste segregation guide](/blog/dubai-waste-segregation-rules) explains what building recycling bins actually take.",
+      },
+      {
+        type: "p",
+        text: "Leaving long blind tracks propped beside an outdoor bin enclosure is also treated as a violation under Dubai's public cleanliness rules; our [dumping fines guide](/blog/dumping-furniture-next-to-bin-dubai-rules) covers the rules. Instead, pair bundled blinds with other cupboard, balcony or refit clutter so everything leaves in one visit. Our [mixed junk collection](/services/junk-removal) carries bundled blinds and household clutter from any floor and sweeps up afterwards. Check our [pricing page](/pricing) to see how volume and access affect the quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew take blinds down from the window?" },
+      {
+        type: "p",
+        text: "No. Have your blinds fitter, a handyman or yourself unclip the blinds and unscrew the brackets before we arrive. We collect the blinds, tracks and hardware once they are down on the floor.",
+      },
+      { type: "h3", text: "What if the roller tracks are over three metres long?" },
+      {
+        type: "p",
+        text: "Tell us the length and your floor number in your WhatsApp message. Long tracks often need the service lift upright or stair access, so knowing the length beforehand avoids surprises on the day.",
+      },
+      { type: "h3", text: "Can you collect blinds that still have the tubular motor inside?" },
+      {
+        type: "p",
+        text: "Yes, once an electrician has disconnected any hard-wired feed and you have removed loose remote batteries or external battery packs. Tell us if the blind contains a rechargeable lithium battery.",
+      },
+      { type: "h3", text: "Do charities in Dubai accept used window blinds?" },
+      {
+        type: "p",
+        text: "Rarely, because blinds are usually cut to exact window widths and sun-faded along the backing. Offer clean standard sizes to neighbours in the same building first, since their windows share the same measurements.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "armchair-disposal-dubai",
+    title: "Armchair disposal in Dubai: accent chairs and ottomans",
+    description:
+      "Armchair disposal in Dubai for accent chairs, wingbacks, swivel lounge chairs and ottomans: empty storage bases, check doorways, and book collection.",
+    date: "2026-12-25",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "sofa-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Armchair disposal in Dubai is one of the quicker furniture pickups because most accent chairs, wingbacks and living-room ottomans fit straight into a lift without heavy dismantling. Empty any storage footstool first, unscrew tall wooden legs only if a doorway is tight, and declare any pest concern beforehand so the crew wraps the upholstery before carrying it through the building.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the armchair or ottoman on WhatsApp, with your floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Empty storage ottomans before lifting",
+        body: "Blankets, children's toys, spare cables and old papers often live inside a hinged footstool. Clear it out before collection day so nothing important leaves with the chair.",
+      },
+      { type: "h2", text: "Accent chairs, swivel bases and storage ottomans" },
+      {
+        type: "p",
+        text: "Single lounge seats vary far more in weight and balance than they look in a photo. Knowing which type you have helps us send the right crew and plan the route out.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fabric and leather accent chairs or wingbacks: usually a straightforward carry for two crew members, though wide rolled arms can catch narrow apartment doorways",
+          "Swivel armchairs and nursery gliders: steel swivel plates and rocking mechanisms make the base heavier than the backrest and can swing unexpectedly in a corridor",
+          "Living-room ottomans, pouffes and footstools: light once emptied, though oversized square coffee-table ottomans take up nearly as much lift width as a small armchair",
+        ],
+      },
+      {
+        type: "p",
+        text: "This guide covers freestanding upholstered armchairs and living-room ottomans only. Multi-seat couches, recliners and sofa beds sit in our [sofa disposal guide](/blog/how-to-dispose-sofa-in-dubai), full-body electric chairs have their own [massage chair disposal guide](/blog/massage-chair-disposal-dubai), wheeled desk chairs belong with [office furniture disposal](/blog/office-furniture-disposal-dubai), and patio loungers are in our [outdoor furniture guide](/blog/outdoor-furniture-disposal-dubai). If you have an ottoman storage bed with gas struts, see our [bed frame disposal guide](/blog/bed-frame-disposal-dubai).",
+      },
+      { type: "h2", text: "Preparing the chair and protecting your floors" },
+      {
+        type: "p",
+        text: "Five minutes of preparation protects your porcelain tiles, lifts and door frames when the chair leaves.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Lift out loose seat and back cushions, and check down the sides of the frame for keys, phones, coins and remote controls",
+          "Empty hinged storage ottomans completely and run a strip of low-tack tape over the lid so it stays shut on stairs or in the lift",
+          "Check whether tall tapered wooden legs unscrew easily by hand — removing legs gives extra centimetres through tight bedroom doors in older flats in Bur Dubai, Al Karama or JLT",
+          "Clear side tables, floor lamps and hallway rugs along the path to the front door",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not drag a metal-based swivel chair across marble or glossy floor tiles before we arrive. Exposed screw heads underneath worn felt pads gouge stone quickly.",
+      },
+      { type: "h2", text: "Sell, donate or collect" },
+      {
+        type: "p",
+        text: "Because an armchair fits into the back seat or boot of a large SUV, clean accent pieces are much easier to rehome locally than a three-metre L-shaped sofa.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: neutral bouclé, linen or leather accent chairs with firm foam and clean wooden legs sell well on residents' groups in Dubai Marina, JVC, Downtown Dubai and Arabian Ranches. See our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai) for pricing and timing tips",
+          "Donate: clean, odour-free armchairs without rips, sagging webbing or pet damage may be accepted by local charities. Check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a pickup slot",
+          "Book a collection: the practical choice for peeled faux leather, pet-clawed velvet, broken springs, damp odours or a replacement arriving tomorrow",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are only clearing one small footstool or armchair, pairing it with an old rug, a spare side table or storeroom clutter usually gives better value for a single visit.",
+      },
+      { type: "h2", text: "Stains, pet damage and pest wrapping" },
+      {
+        type: "p",
+        text: "Condition does not stop us collecting an armchair. Faded sun-bleached upholstery, split bonded leather and scratched wooden arms go straight out on the truck.",
+      },
+      {
+        type: "p",
+        text: "The one thing you must tell us upfront is any sign of bed bugs or other pests. There is no judgement — telling us beforehand simply means the crew brings wrap so the chair is sealed before it enters shared corridors and lifts. Infested upholstery is never set aside for reuse. Our [bed bug furniture disposal guide](/blog/bed-bug-furniture-disposal-dubai) explains how to time removal around pest control.",
+      },
+      { type: "h2", text: "Getting a single chair out of a Dubai tower or villa" },
+      {
+        type: "p",
+        text: "Even a single armchair counts as bulky furniture in most managed towers. Check with reception whether security wants a move-out permit or a service lift booking before the crew arrives — our guide to [tower junk pickups in Dubai](/blog/junk-pickup-from-a-dubai-tower) sets out what buildings ask for.",
+      },
+      {
+        type: "p",
+        text: "Our [sofa removal service](/services/sofa-removal) collects armchairs, accent chairs and ottomans from any floor, protects door frames and lift interiors on the way out, sweeps up afterwards and sets aside clean, usable pieces for reuse where possible. See our [pricing page](/pricing) for how volume and access set the quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is offered when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you collect a single armchair on its own?" },
+      {
+        type: "p",
+        text: "Yes. Single-item furniture pickups are common, especially before a new chair arrives. Send a photo and your area on WhatsApp for a fixed price before you decide.",
+      },
+      { type: "h3", text: "Do you take peeled faux-leather armchairs?" },
+      {
+        type: "p",
+        text: "Yes. Faux leather flakes heavily in Dubai's heat and air-conditioning, so we collect flaking chairs all the time. If it is shedding badly, let us know in your message so we keep the route tidy and sweep up afterwards.",
+      },
+      { type: "h3", text: "Can a matching ottoman go in the same collection?" },
+      {
+        type: "p",
+        text: "Yes. Include the chair and ottoman in the same WhatsApp photo so both are covered in one fixed quote.",
+      },
+      { type: "h3", text: "What if the armchair will not fit through my bedroom door?" },
+      {
+        type: "p",
+        text: "Tell us if the door is narrow or the chair was carried in before a wardrobe was fitted. Taking off the legs or tilting the chair around the frame usually solves it. If an old chair genuinely cannot clear the door intact, we agree any dismantling with you before cutting anything.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

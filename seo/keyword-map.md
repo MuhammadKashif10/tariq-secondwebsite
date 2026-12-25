@@ -272,6 +272,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #84 | `/blog/tv-unit-disposal-dubai` | **tv unit disposal dubai** | tv stand disposal dubai; media console removal dubai; entertainment unit disposal; old tv cabinet dubai | Furniture | `/services/furniture-removal` |
 | #85 | `/blog/bookcase-disposal-dubai` | **bookcase disposal dubai** | bookshelf disposal dubai; shelving unit removal dubai; cube shelf disposal; display cabinet disposal dubai | Furniture | `/services/furniture-removal` |
 | #86 | `/blog/vacuum-cleaner-disposal-dubai` | **vacuum cleaner disposal dubai** | old vacuum disposal dubai; cordless vacuum battery disposal; robot vacuum disposal dubai; hoover disposal dubai | Appliances & e-waste | `/services/e-waste-removal` |
+| #87 | `/blog/blinds-disposal-dubai` | **blinds disposal dubai** | roller blinds disposal dubai; venetian blinds removal; old window blinds dubai; motorised blinds disposal | Moving | `/services/junk-removal` |
+| #88 | `/blog/armchair-disposal-dubai` | **armchair disposal dubai** | accent chair removal dubai; ottoman disposal dubai; wingback chair disposal; old lounge chair dubai | Furniture | `/services/sofa-removal` |
 
 ## Open decisions
 
