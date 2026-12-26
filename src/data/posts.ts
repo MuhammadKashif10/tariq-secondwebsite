@@ -10865,6 +10865,245 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "coffee-machine-disposal-dubai",
+    title: "Coffee machine disposal in Dubai: home and office units",
+    description:
+      "Coffee machine disposal in Dubai for capsule makers, bean-to-cup units and plumbed office machines: drain boilers, disconnect water lines, and recycle.",
+    date: "2026-12-26",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Coffee machine disposal in Dubai depends on the size of the machine and whether it is plumbed in. A small domestic capsule or drip maker can be emptied and dropped at an electronics take-back point, while heavy bean-to-cup and plumbed office pantry machines need to be disconnected from the water line, cooled and drained before an appliance crew collects them.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the coffee machine and any other kitchen or pantry appliances going with it on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Disconnect plumbed lines and cool the boiler",
+        body: "Commercial and office espresso machines plumbed into a water feed or inline filter must be isolated, disconnected and drained by a technician before collection. Our crew does not unplumb water lines or move hot pressurised boilers.",
+      },
+      { type: "h2", text: "Home capsule makers vs plumbed office machines" },
+      {
+        type: "p",
+        text: "Every coffee maker contains heating elements, pumps, wiring and mixed plastics or stainless steel, so it counts as electrical waste rather than regular kitchen rubbish. How much preparation it needs depends on the setup.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Capsule and filter coffee makers: light countertop units that simply unplug. Empty the water reservoir and used-pod bin before moving or dropping them off",
+          "Domestic bean-to-cup and pump espresso machines: heavier than they look because of internal brass or steel boilers and grinders. Detach loose milk frothers, portafilters and glass carafes so they do not shatter in transit",
+          "Plumbed office pantry and commercial machines: connected to a mains water tap, inline softener cartridge and sometimes a drain hose or dedicated high-amp socket. A coffee technician or building maintenance plumber must isolate and disconnect the unit first",
+        ],
+      },
+      {
+        type: "p",
+        text: "Check whether an office coffee machine is leased before booking removal. Many Dubai offices rent bean-to-cup units under a monthly coffee-supply contract, in which case the supplier owns the machine and collects it themselves.",
+      },
+      { type: "h2", text: "Draining water tanks, boilers and coffee grounds" },
+      {
+        type: "p",
+        text: "Old coffee machines hold stale water and damp grounds inside the drip tray and internal pipes. Tipping a machine sideways without draining it leaves dark stains across corridors and lift floors.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Switch the machine off at the wall and leave a boiler machine to cool completely for several hours",
+          "Empty and rinse the detachable water tank, milk jug and drip tray, then leave them to dry",
+          "Tip out damp coffee pucks, spent capsules and leftover beans from the hopper into your kitchen waste bin",
+          "Remove liquid descaler bottles, cleaning tablets and milk-line detergents — chemical cleaners do not travel inside an appliance load",
+          "Coil the power cord and pack loose portafilters, tampers, cups and water tanks into a small box next to the machine",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you have used aluminium coffee capsules left over, keep them apart from the machine itself. Some capsule brands run their own return schemes in Dubai, though drop-off points change — check the brand's current UAE page before saving a bag.",
+      },
+      { type: "h2", text: "Drop-off points, resale and when to book a crew" },
+      {
+        type: "p",
+        text: "A working domestic espresso machine or branded bean-to-cup unit often finds a buyer quickly on community groups in Dubai Marina, JLT, JVC or Arabian Ranches, provided you state honestly whether it needs descaling or a new seal. Broken low-cost pod makers rarely attract buyers.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Drop off a single small unit: if you only have one dead countertop coffee maker and a car, an electronics or small-appliance take-back point is usually the simplest free route. Our guide on [where to drop off used appliances in Dubai](/blog/where-to-drop-off-used-appliances-dubai) lists verified options",
+          "Check municipal stations first: Dubai Municipality's Waste Segregation Guide directs electrical waste away from general bins towards a Smart Sustainability Oasis or an approved e-waste processor. See our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide) before driving over",
+          "Book a collection: makes sense for heavy commercial espresso machines, leased-office pantry clear-outs or when a broken home coffee maker is leaving alongside a microwave, water cooler or other kitchen items",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not drop a coffee maker into a building green recycling bin or leave it beside the bin room. Green bins are for dry recyclable packaging, not electrical appliances.",
+      },
+      { type: "h2", text: "Pantry clearances and commercial espresso units" },
+      {
+        type: "p",
+        text: "Office pantries and small cafés rarely dispose of a coffee machine on its own. Usually a broken espresso unit leaves alongside a microwave, under-counter fridge or water dispenser. We have separate guides for [microwave disposal](/blog/microwave-disposal-dubai), [water cooler disposal](/blog/water-cooler-disposal-dubai) and full [restaurant equipment disposal](/blog/restaurant-equipment-disposal-dubai).",
+      },
+      {
+        type: "p",
+        text: "Our [appliance removal service](/services/appliance-removal) carries disconnected countertop and heavy commercial units from kitchens, offices and ground-floor cafés, protects floors on the way out and directs electrical equipment towards recycling where possible. For smaller boxes of dead kitchen gadgets and cables, see our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai), or visit our [pricing page](/pricing) to see how volume, weight and access set a quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I throw a broken pod coffee machine in the household bin?" },
+      {
+        type: "p",
+        text: "Avoid putting electrical appliances in household or green recycling bins. Take a single small machine to an electronics drop-off point, or include it with other unwanted items in an appliance or e-waste collection.",
+      },
+      { type: "h3", text: "Will your crew disconnect a plumbed office coffee machine?" },
+      {
+        type: "p",
+        text: "No. Have your coffee supplier's technician or building maintenance isolate the water valve, disconnect the inline filter and drain the boiler first. We collect the machine once it is unplugged, dry and free of pipes.",
+      },
+      { type: "h3", text: "Do you take broken commercial two-group café espresso machines?" },
+      {
+        type: "p",
+        text: "Yes, once a technician has disconnected water, drain and dedicated power feeds and drained the boiler. Send a photo showing the machine and the doorway route so we send the right crew for the weight.",
+      },
+      { type: "h3", text: "Should I remove the grinder beans and water filter first?" },
+      {
+        type: "p",
+        text: "Yes. Empty the bean hopper, dump wet grounds and take out any loose water-filter cartridge inside the tank so stale water does not spill during the carry.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
+  {
+    slug: "office-partition-disposal-dubai",
+    title: "Office partition disposal in Dubai: screens and cubicles",
+    description:
+      "Office partition disposal in Dubai for desk dividers, acoustic screens and modular cubicles: what crews dismantle, what needs a contractor, and tower passes.",
+    date: "2026-12-26",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "office-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Office partition disposal in Dubai splits cleanly into two jobs: freestanding desk dividers, acoustic screens and modular cubicle panels can be dismantled and carried out by an office clearance crew, while fixed floor-to-ceiling gypsum or glass fit-out walls must be stripped by a fit-out contractor and cleared of live wiring before collection.",
+      },
+      {
+        type: "p",
+        text: "Send wide photos of the workstation rows and partition runs on WhatsApp, with your tower name, floor and loading-bay rules. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Fixed walls belong to fit-out, not furniture removal",
+        body: "Full-height glass meeting rooms, gypsum stud walls and ceiling-tracked partitions are part of the office fit-out. Have a fit-out contractor strip them out and isolate any embedded power or fire-alarm wiring before booking debris collection.",
+      },
+      { type: "h2", text: "Freestanding cubicles vs fixed fit-out walls" },
+      {
+        type: "p",
+        text: "Before booking a clearance in Business Bay, DIFC, JLT or Dubai Silicon Oasis, check how the partitions are fixed to the desks, floor and ceiling.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Desk-mounted acoustic screens and modesty panels: fabric, felt or perspex dividers clamped or screwed onto workstation tops. Our crews unbolt and remove these alongside the desks",
+          "Freestanding modular cubicle systems: interlocking fabric or laminate panels standing on levelling feet between workstations. We dismantle standard freestanding cubicle runs once power and data leads are disconnected",
+          "Floor-to-ceiling glass or gypsum partitions: framed into aluminium ceiling channels or bolted through raised-floor tiles. Stripping these risks damaging sprinkler heads, ceiling grids and floor boxes, so a fit-out contractor handles demolition first",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are clearing desks, task chairs and filing cabinets from the same floor, our [office furniture disposal guide](/blog/office-furniture-disposal-dubai) covers how to separate reusable pieces from scrap.",
+      },
+      { type: "h2", text: "Power trunking, data cables and landlord rules" },
+      {
+        type: "p",
+        text: "Many modular cubicle spines hide power rails, floor-box extensions and Ethernet patch cables along the bottom skirting channel. Those must be cleared before panels are unclipped.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Check your lease reinstatement clause first: some Dubai landlords expect the unit returned to shell-and-core, while others ask to keep existing meeting-room glass",
+          "Have your building electrician or IT team switch off and disconnect any hard-wired power trunking running inside cubicle bases",
+          "Unplug desktop PCs, monitors, IP phones and patch leads from desk grommets and lift out IT hardware first — our [IT asset disposal guide](/blog/it-asset-disposal-dubai) explains data wiping and hardware separation",
+          "Remove whiteboards, pinboards, nameplates and company signage attached to the screens",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a fit-out contractor is also demolishing fixed gypsum walls or ceilings, remember that construction and demolition waste must be handled separately under Dubai's waste rules; our [renovation waste rules guide](/blog/renovation-waste-rules-dubai) sets out who is responsible.",
+      },
+      { type: "h2", text: "Glass dividers, acoustic panels and aluminium frames" },
+      {
+        type: "p",
+        text: "Office screens look light until 20 of them are stacked together in a corridor. Sorting materials cleanly speeds up loading and protects commercial lifts.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Tempered glass desk dividers and half-height glazing: remove loose glass inserts where possible, wrap edges in cardboard and tape a cross across any chipped or cracked pane. For handling large sheets of unfixed glass after a refit, see our [shower screen disposal guide](/blog/shower-screen-disposal-dubai)",
+          "Fabric and acoustic foam panels: stack flat against one wall away from fire exits so the crew can trolley them straight to the goods lift",
+          "Aluminium connector posts, feet and brackets: bundle long extrusions with tape or cable ties and bag loose bolts so screws are not trodden into commercial carpet tiles",
+        ],
+      },
+      {
+        type: "p",
+        text: "Clean, matching modular cubicle sets with all posts and brackets intact sometimes attract a secondhand office furniture buyer if you have two weeks before lease end. Faded fabric screens, mismatched sizes and scratched perspex rarely resell.",
+      },
+      { type: "h2", text: "Booking loading bays, goods lifts and after-hours slots" },
+      {
+        type: "p",
+        text: "In Dubai commercial towers, the paperwork takes longer than the unbolting. Most buildings restrict bulky office clearances to evenings or weekends so crews do not block tenant lifts during working hours.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Request the landlord's NOC, move-out permit or contractor gate pass early — commercial hubs and free zones can take several working days to approve access",
+          "Reserve the loading bay and goods lift window, and check maximum vehicle height in basement docks",
+          "Send us any crew ID or vehicle registration details the building requires so we provide them ahead of the slot",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [free zone office clearance guide](/blog/free-zone-office-clearance-dubai) and [office relocation checklist](/blog/office-relocation-clearance-checklist-dubai) cover gate passes and lease-handover sequencing in detail.",
+      },
+      { type: "h2", text: "Reuse, recycling and clearing the rest of the floor" },
+      {
+        type: "p",
+        text: "Our [office clearance service](/services/office-clearance) dismantles workstations and freestanding partitions, works evenings or weekends where your building allows it, carries everything out through the goods lift and sweeps the cleared area. Clean, usable panels and furniture are set aside for reuse where possible, aluminium and electronics are kept separate for recycling where possible, and the rest is disposed of properly.",
+      },
+      {
+        type: "p",
+        text: "See our [pricing page](/pricing) to understand how load volume, dismantling time and tower access shape your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day clearance is offered only when a crew and your building pass are both available, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew remove full-height glass meeting-room partitions?" },
+      {
+        type: "p",
+        text: "No. Fixed floor-to-ceiling glass or gypsum partitions are part of the building fit-out and must be taken down by a fit-out contractor. Once the panels and frames are safely unfixed and stacked, we can quote to collect them.",
+      },
+      { type: "h3", text: "Can you clear office partitions outside working hours?" },
+      {
+        type: "p",
+        text: "Yes, evening and weekend clearances are standard for Dubai commercial towers, subject to your building's permitted working hours and our published operating hours.",
+      },
+      { type: "h3", text: "Do we need to strip power sockets out of the cubicle dividers first?" },
+      {
+        type: "p",
+        text: "Yes. Any hard-wired power rail or floor-box connection feeding a cubicle spine must be isolated and disconnected by an electrician before we dismantle the panels. Simple plug-in extension leads can just be unplugged.",
+      },
+      { type: "h3", text: "Can you provide crew and truck details for a tower gate pass?" },
+      {
+        type: "p",
+        text: "Yes. Send us your building or free-zone access form as early as possible so we can supply the crew and vehicle details in time for approval.",
+      },
+    ],
+    sources: [
+      { label: "JLT / DMCC: Retail Tenant Handbook (access, contractors and loading bays)", url: "https://jlt.ae/hubfs/JLT/Community%20Governance%20web/Retail%20Tenant%20Handbook%20R4.pdf" },
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
