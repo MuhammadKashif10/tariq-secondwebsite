@@ -11104,6 +11104,258 @@ export const posts: Post[] = [
       { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
     ],
   },
+  {
+    slug: "planter-disposal-dubai",
+    title: "Planter disposal in Dubai: heavy pots and dead plants",
+    description:
+      "Planter disposal in Dubai for concrete troughs, cracked terracotta pots and balcony planters: bag loose soil, save healthy plants, and book garden pickup.",
+    date: "2026-12-27",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "garden-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Planter disposal in Dubai comes down to weight and soil control. Empty plastic and fibreglass pots are light to carry, while concrete troughs and large glazed ceramic planters filled with wet potting mix and drainage gravel can weigh as much as a heavy appliance. Empty loose soil into sturdy sacks before collection from a tower balcony, or show full planters in your photos so bagging is included in the quote.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the planters on WhatsApp, with your floor or villa gate access and whether the pots are empty or full of soil. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Stop watering two days before collection",
+        body: "Dry potting soil weighs a fraction of waterlogged compost and does not drip muddy water through living rooms, corridors or tower lifts. Turn off balcony drip lines or skip watering ahead of pickup day.",
+      },
+      { type: "h2", text: "Concrete, terracotta, ceramic and plastic planters" },
+      {
+        type: "p",
+        text: "Dubai's summer sun and irrigation salts break down outdoor pots fast, and different materials travel in very different ways.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Plastic and resin pots: light once empty, though sun-baked plastic cracks into brittle strips when squeezed. Stack smaller ones inside larger tubs",
+          "Fibreglass and lightweight composite troughs: common on high-rise terraces in Dubai Marina, JBR and Downtown Dubai. Light on their own, yet heavy when packed with expanded clay pebbles and damp soil",
+          "Terracotta and glazed ceramic pots: heavy and fragile. Hairline cracks split open as soon as a full pot is tilted, so empty them first or tell us if any pot is already cracked",
+          "Cast concrete and stone planters: very heavy and often a two-person lift even empty. Note that built-in blockwork planter beds cemented to a villa wall or terrace floor are masonry structures, not freestanding planters, and need a contractor to demolish",
+        ],
+      },
+      {
+        type: "p",
+        text: "Broken terracotta and ceramic pots do not go into Dubai's green dry-recyclable bins. Dubai Municipality's Waste Segregation Guide limits dry recyclables to clean packaging materials rather than ceramic shards or garden soil; see our [Dubai waste segregation guide](/blog/dubai-waste-segregation-rules) for what building bins accept.",
+      },
+      { type: "h2", text: "Emptying wet soil, gravel and dead roots" },
+      {
+        type: "p",
+        text: "A full planter is hard to grip cleanly because the rim can snap under the weight of the soil. A few minutes of preparation keeps hallways spotless and speeds up loading.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Pull out dead stems, dried palm shoots and woody root balls first, and shake loose compost back into the pot",
+          "Scoop soil, sand and drainage gravel into heavy-duty rubble sacks filled only halfway so each bag can be lifted cleanly",
+          "Wrap broken ceramic or sharp terracotta shards in newspaper or cardboard inside a sturdy box rather than dropping jagged edges into thin plastic bin liners",
+          "Detach plastic saucers, bamboo stakes, plant cages and drip-irrigation emitters clipped into the rim",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a wider garden clear-out has also left heaps of excavated sand, lifted turf or lawn spoil, our [soil and turf removal guide](/blog/soil-turf-removal-dubai) covers how heavy landscaping loads are quoted.",
+      },
+      { type: "h2", text: "Saving healthy plants and intact pots" },
+      {
+        type: "p",
+        text: "Before throwing everything out ahead of a move, check whether the plants or pots still have life left in them.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Healthy potted plants: established palms, bougainvillea, ficus and snake plants go quickly when offered free or cheap on community groups in JVC, Arabian Ranches, Emirates Living and Mirdif",
+          "Clean, uncracked ceramic or fibreglass planters: empty and wipe them down, and neighbours will often collect them the same day without needing a van",
+          "Dead plants, root-bound tubs and cracked concrete troughs: go straight to collection rather than sitting on a balcony until handover inspection",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not tip unwanted soil into communal flowerbeds or leave cracked pots beside building bin enclosures without permission.",
+      },
+      { type: "h2", text: "Getting heavy planters off a Dubai tower balcony" },
+      {
+        type: "p",
+        text: "Balcony planters have to cross your living room and apartment corridor to reach the lift. We do not leave soil trails in a building lift, so loose soil in a balcony planter should be bagged first or clearly shown in your photos so bagging on site is priced in.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Check with reception whether bulky terrace items require a service lift booking or move-out pass — our guide to [tower junk pickups in Dubai](/blog/junk-pickup-from-a-dubai-tower) sets out what security usually asks for",
+          "Roll up living-room rugs between the balcony sliding door and the front door",
+          "If old balcony chairs, drying racks or storage boxes are leaving at the same time, include them in the same photo; our [balcony junk removal guide](/blog/balcony-junk-removal-dubai) covers full terrace clear-outs",
+        ],
+      },
+      { type: "h2", text: "Villa garden planters and mixed landscaping loads" },
+      {
+        type: "p",
+        text: "In a villa, line empty pots and soil bags near the side gate or driveway so the crew has a straight run to the truck. If your landscaper has also left trimmed branches, dead hedges or a dismantled shade frame behind, everything can go on one visit. See our guides on [garden waste collection](/blog/garden-waste-collection-dubai), [palm frond disposal](/blog/palm-frond-disposal-dubai) and [pergola disposal](/blog/pergola-disposal-dubai).",
+      },
+      {
+        type: "p",
+        text: "Our [garden waste removal service](/services/garden-waste-removal) collects planters, dead plants, bagged soil, cuttings and outdoor garden clutter across Dubai, and sweeps the cleared area afterwards. Visit our [pricing page](/pricing) to see how weight, volume and access set your quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Do I have to empty soil out of villa planters before you arrive?" },
+      {
+        type: "p",
+        text: "For ground-floor villa gardens, smaller pots can stay filled as long as they are shown in your photos so we price the weight accurately. Large concrete troughs and any planters coming through a tower lift should be emptied into sacks first, or quoted for bagging on site.",
+      },
+      { type: "h3", text: "Can you remove a built-in brick or concrete planter bed?" },
+      {
+        type: "p",
+        text: "No. Fixed masonry planter boxes built into a terrace or boundary wall require a landscaping or renovation contractor to break out first. Once demolished and bagged as rubble, we can collect the debris.",
+      },
+      { type: "h3", text: "Will you take cracked terracotta pots and ceramic shards?" },
+      {
+        type: "p",
+        text: "Yes. Place loose broken pieces inside a closed cardboard box or heavy rubble sack so sharp ceramic edges cannot cut through bags during carrying.",
+      },
+      { type: "h3", text: "Can I throw small plastic nursery pots in the green recycling bin?" },
+      {
+        type: "p",
+        text: "Only clean, dry, accepted plastic packaging belongs in green dry-recyclable bins. Soil-stained nursery pots and brittle UV-damaged planters should be rinsed or disposed of with general or garden waste rather than contaminating recycling.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
+  {
+    slug: "light-fixture-disposal-dubai",
+    title: "Light fixture disposal in Dubai: lamps and chandeliers",
+    description:
+      "Light fixture disposal in Dubai for chandeliers, ceiling pendants and floor lamps: isolate wiring first, pack glass shades, separate bulbs, and book pickup.",
+    date: "2026-12-27",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Light fixture disposal in Dubai starts with separating plug-in lamps from hard-wired ceiling and wall lights. Floor lamps and table lamps simply unplug and have their bulbs removed, whereas chandeliers, ceiling pendants and wall sconces must be isolated at the breaker and taken down by an electrician before a crew collects them.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the removed fixtures or lamps on WhatsApp, with any other household items going in the same visit. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Off the ceiling and electrically dead first",
+        body: "We collect chandeliers, pendants and wall lights once an electrician has disconnected the wiring, capped the terminals and set the fixture safely on the floor. Our crew does not work at height on ladders or disconnect live electrical circuits.",
+      },
+      { type: "h2", text: "Plug-in lamps vs hard-wired ceiling lights" },
+      {
+        type: "p",
+        text: "Not every light in a home needs a tradesperson, so separate what plugs into a socket from what is wired into the ceiling.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Floor lamps, arc lamps and table lamps: unplug from the wall, unscrew the shade and bulb, and coil the cord. Heavy marble-base arc lamps are fine for our crew to carry once unplugged",
+          "Ceiling pendants, flush mounts and wall sconces: wired into ceiling roses or gypsum cutouts. Have a qualified electrician switch off the circuit, bring the fitting down and cap any exposed wires",
+          "Villa chandeliers in double-height foyers: common in Emirates Living, Mirdif, Jumeirah and Nad Al Sheba. Taking down a heavy crystal chandelier from a high ceiling needs proper scaffolding or a specialist installer, never a quick tug from a household step ladder",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you live in a rented flat or villa, check your move-in inventory before removing fixed light fittings. Taking down a landlord's ceiling lights or leaving bare wires exposed at handover causes deductions; our [Dubai move-out security deposit guide](/blog/security-deposit-dubai-move-out-items) covers what landlords inspect. If a ceiling fan with an integrated light is also coming down, see our [ceiling fan disposal guide](/blog/ceiling-fan-disposal-dubai).",
+      },
+      { type: "h2", text: "Separating LED, halogen and fluorescent bulbs" },
+      {
+        type: "p",
+        text: "Light bulbs should always come out of a fixture before it is moved or packed, both to stop glass shattering in transit and because certain lamps need special disposal.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Compact fluorescent lamps (CFLs) and linear fluorescent tubes: contain small amounts of mercury and must not be snapped or tossed into general household rubbish",
+          "LED bulbs and recessed LED spotlights: contain small electronic drivers and circuit boards, so treat them as e-waste rather than glass packaging",
+          "Smart bulbs and battery-powered motion sensor lights: remove any replaceable AA or lithium batteries first; our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) explains where spent cells go",
+        ],
+      },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide directs lamps and electrical waste to a Smart Sustainability Oasis or an approved e-waste processor rather than general or green bins. Check our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide) and [e-waste guide for Dubai](/blog/e-waste-disposal-dubai) for current drop-off options.",
+      },
+      { type: "h2", text: "Packing crystal drops, glass shades and long stems" },
+      {
+        type: "p",
+        text: "Light fittings are awkward because thin glass globes, crystal chains and bent metal arms snag on doorways and shatter easily on porcelain floor tiles.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Remove every bulb and pack intact fluorescent or LED lamps in a separate small box lined with paper",
+          "Unclip loose crystal garlands, glass globes and fabric lamp shades, wrapping glass shades individually in newspaper or cardboard",
+          "Lay a dismantled chandelier flat on a sheet of cardboard or inside a wide open carton so metal arms do not bend or scrape walls",
+          "Tape any cracked glass diffuser across both sides and mark the box clearly so nobody reaches inside bare-handed",
+          "Bag ceiling mounting plates, chains, canopies and wire nuts together beside the fitting",
+        ],
+      },
+      {
+        type: "p",
+        text: "For tall metal floor lamps with screw-together stems, leave them standing or unscrew the shaft into shorter sections if your apartment lift is tight.",
+      },
+      { type: "h2", text: "Sell, donate or collect" },
+      {
+        type: "p",
+        text: "Quality lighting holds secondhand value far better than worn flat-pack furniture, provided all shades and brackets are still with it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: intact brass pendants, branded floor lamps and crystal chandeliers in good condition often sell on local classifieds or community groups if you include a photo of the fixture switched on before the electrician takes it down. See our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai)",
+          "Donate: clean, working plug-in table and floor lamps with undamaged shades may be accepted by local charities; check our [furniture donation guide](/blog/donate-furniture-dubai) before assuming a pickup",
+          "Book a collection: the cleanest route for corroded bathroom sconces, yellowed plastic diffusers, snapped floor-lamp bases, mismatched refit fittings or broken glass chandeliers",
+        ],
+      },
+      {
+        type: "p",
+        text: "Never leave broken glass shades or long fluorescent tubes propped beside a building waste chute or outdoor bin enclosure.",
+      },
+      { type: "h2", text: "Booking a collection for old lighting" },
+      {
+        type: "p",
+        text: "One small table lamp on its own is easy to drop off with other small electricals, whereas a heavy villa chandelier, an arc lamp with a marble base or a box of old refit fittings is simpler to pair with a home or renovation clear-out.",
+      },
+      {
+        type: "p",
+        text: "Our [mixed junk collection](/services/junk-removal) takes removed light fixtures, floor lamps and household clutter from any floor, keeps electrical items separate where possible, sets aside clean usable pieces for reuse and sweeps up afterwards. Check our [pricing page](/pricing) to see how volume and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew take a chandelier down from the ceiling?" },
+      {
+        type: "p",
+        text: "No. Hard-wired ceiling lights and chandeliers must be disconnected and lowered by a qualified electrician or specialist installer first. Once the fitting is off the ceiling and resting safely on the floor, we can collect it.",
+      },
+      { type: "h3", text: "Can I throw old LED bulbs or fluorescent tubes in the glass recycling bin?" },
+      {
+        type: "p",
+        text: "No. Glass recycling bins are for food jars and bottles, not light bulbs containing electronics, coatings or mercury. Take lamps and tubes to a Smart Sustainability Oasis or an approved e-waste drop-off point.",
+      },
+      { type: "h3", text: "Do you take heavy marble-base arc floor lamps?" },
+      {
+        type: "p",
+        text: "Yes. Unplug the lamp, remove the bulb and shade, and show the marble base in your WhatsApp photo so we send the right crew for the weight.",
+      },
+      { type: "h3", text: "What if a glass chandelier shade is already broken?" },
+      {
+        type: "p",
+        text: "Carefully place the broken glass inside a taped cardboard box labelled as broken glass and leave it beside the metal frame. Mention it in your message so the crew handles the box safely.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

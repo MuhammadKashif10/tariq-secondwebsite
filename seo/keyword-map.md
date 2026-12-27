@@ -276,6 +276,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #88 | `/blog/armchair-disposal-dubai` | **armchair disposal dubai** | accent chair removal dubai; ottoman disposal dubai; wingback chair disposal; old lounge chair dubai | Furniture | `/services/sofa-removal` |
 | #89 | `/blog/coffee-machine-disposal-dubai` | **coffee machine disposal dubai** | espresso machine disposal dubai; old coffee maker recycling dubai; office coffee machine removal; broken nespresso machine dubai | Appliances & e-waste | `/services/appliance-removal` |
 | #90 | `/blog/office-partition-disposal-dubai` | **office partition disposal dubai** | cubicle removal dubai; desk divider disposal dubai; acoustic office screen removal; modular partition clearance dubai | Office & commercial | `/services/office-clearance` |
+| #91 | `/blog/planter-disposal-dubai` | **planter disposal dubai** | plant pot disposal dubai; concrete planter removal; broken flower pot disposal; balcony planter clearance dubai | Renovation & garden | `/services/garden-waste-removal` |
+| #92 | `/blog/light-fixture-disposal-dubai` | **light fixture disposal dubai** | chandelier disposal dubai; floor lamp disposal dubai; old ceiling light removal; fluorescent bulb disposal dubai | Appliances & e-waste | `/services/junk-removal` |
 
 ## Open decisions
 
