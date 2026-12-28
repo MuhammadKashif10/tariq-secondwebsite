@@ -278,6 +278,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #90 | `/blog/office-partition-disposal-dubai` | **office partition disposal dubai** | cubicle removal dubai; desk divider disposal dubai; acoustic office screen removal; modular partition clearance dubai | Office & commercial | `/services/office-clearance` |
 | #91 | `/blog/planter-disposal-dubai` | **planter disposal dubai** | plant pot disposal dubai; concrete planter removal; broken flower pot disposal; balcony planter clearance dubai | Renovation & garden | `/services/garden-waste-removal` |
 | #92 | `/blog/light-fixture-disposal-dubai` | **light fixture disposal dubai** | chandelier disposal dubai; floor lamp disposal dubai; old ceiling light removal; fluorescent bulb disposal dubai | Appliances & e-waste | `/services/junk-removal` |
+| #93 | `/blog/dehumidifier-disposal-dubai` | **dehumidifier disposal dubai** | old dehumidifier removal dubai; dehumidifier recycling dubai; broken dehumidifier disposal; portable dehumidifier disposal | Appliances & e-waste | `/services/appliance-removal` |
+| #94 | `/blog/home-desk-disposal-dubai` | **home desk disposal dubai** | study desk disposal dubai; standing desk removal dubai; computer desk disposal; gaming desk disposal dubai | Furniture | `/services/furniture-removal` |
 
 ## Open decisions
 

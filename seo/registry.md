@@ -217,6 +217,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #90 | – | Office partition disposal in Dubai: screens and cubicles (56) | `/blog/office-partition-disposal-dubai` | office partition disposal dubai | C3 Property clearances | /services/office-clearance | Live 2026-12-26 |
 | #91 | – | Planter disposal in Dubai: heavy pots and dead plants (53) | `/blog/planter-disposal-dubai` | planter disposal dubai | C4 Outdoor & renovation | /services/garden-waste-removal | Live 2026-12-27 |
 | #92 | – | Light fixture disposal in Dubai: lamps and chandeliers (54) | `/blog/light-fixture-disposal-dubai` | light fixture disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-27 |
+| #93 | – | Dehumidifier disposal in Dubai: refrigerant and tanks (53) | `/blog/dehumidifier-disposal-dubai` | dehumidifier disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-28 |
+| #94 | – | Home desk disposal in Dubai: study and standing desks (53) | `/blog/home-desk-disposal-dubai` | home desk disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-28 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 

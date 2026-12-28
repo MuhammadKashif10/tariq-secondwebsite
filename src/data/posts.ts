@@ -11356,6 +11356,242 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
     ],
   },
+  {
+    slug: "dehumidifier-disposal-dubai",
+    title: "Dehumidifier disposal in Dubai: refrigerant and tanks",
+    description:
+      "Dehumidifier disposal in Dubai for compressor and desiccant units: empty water tanks, keep refrigerant sealed, check drop-offs, and book appliance pickup.",
+    date: "2026-12-28",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Dehumidifier disposal in Dubai requires treating the machine as an electrical appliance — and, for compressor models, as a refrigerant-bearing unit like a small fridge. Empty the water tank, detach any continuous-drain hose and let the coils dry for 24 hours before dropping a single unit at an appliance collection point or booking an appliance pickup.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the dehumidifier and any other appliances or household clutter going with it on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Keep the sealed cooling coils intact",
+        body: "Do not break open, crush or dismantle a compressor dehumidifier to strip copper pipes. Piercing the sealed circuit vents refrigerant gas, which is unsafe and regulated in the UAE.",
+      },
+      { type: "h2", text: "Compressor vs desiccant dehumidifiers" },
+      {
+        type: "p",
+        text: "Portable dehumidifiers are common in coastal Dubai towers across Dubai Marina, JBR, Palm Jumeirah and Dubai Creek Harbour, as well as ground-floor villa storerooms. Check the rating sticker on the back panel to see which type you own.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Compressor dehumidifiers: the most common household type in Dubai. They are heavier, hum like a small fridge and list a refrigerant gas code on the rear label. They must stay intact and upright so refrigerant and compressor oil do not leak",
+          "Desiccant dehumidifiers: lighter, quieter units that use an internal silica wheel and heater instead of a compressor. They contain no refrigerant, yet still contain circuit boards, fans and heating elements and count as e-waste",
+          "Mini thermoelectric Peltier dehumidifiers: small plug-in wardrobe boxes that belong with small electrical waste rather than household rubbish",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are also replacing a fridge, freezer or split AC unit during the same clear-out, we have separate guides for [fridge disposal](/blog/how-to-dispose-of-a-fridge-in-dubai) and [AC unit disposal](/blog/ac-unit-disposal-dubai).",
+      },
+      { type: "h2", text: "Draining the tank and drying the hose" },
+      {
+        type: "p",
+        text: "A dehumidifier that ran recently still holds condensation inside the internal drip tray and lower coils. Moving it straight from a humid bathroom or laundry room leaves stale water dripping across corridors and lift floors.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Switch the machine off at the wall and leave it standing upright for 24 hours so water finishes draining into the bucket",
+          "Pull out the water collection tank, tip it into a sink or floor drain and wipe it dry before sliding it back in",
+          "Unscrew any continuous-drain plastic hose from the back port, coil it and drain standing water out of the tubing",
+          "Tape the tank drawer closed with low-tack tape so it does not slide out on stairs or over lift thresholds",
+          "Coil the power cord neatly and tape it to the side handle so it does not snag castors or doorways",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the unit was stored in a damp villa storeroom and the mesh air filter is mouldy, wipe the outer casing or bag the loose dust filter before collection.",
+      },
+      { type: "h2", text: "Why refrigerant units don't go in household bins" },
+      {
+        type: "p",
+        text: "Under UAE rules regulating ozone-depleting and cooling substances, refrigerant-bearing appliances should go through proper specialist recovery rather than general waste. Dubai Municipality's Waste Segregation Guide also separates electrical waste from general and dry-recyclable building bins.",
+      },
+      {
+        type: "p",
+        text: "Never drop a broken dehumidifier into a green recycling container or leave it beside an outdoor bin enclosure. Leaving bulky electrical appliances beside public bins is treated as a violation under Dubai's public cleanliness rules; our [dumping fines guide](/blog/dumping-furniture-next-to-bin-dubai-rules) explains why.",
+      },
+      { type: "h2", text: "Resale, drop-off points or appliance collection" },
+      {
+        type: "p",
+        text: "Because Dubai's coastal humidity peaks every summer and autumn, a clean, working dehumidifier with an intact tank and clean filter sells quickly on building residents' groups. Broken compressor units or machines with dead sensors rarely attract buyers.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Drop off a single small unit yourself: if you have a car and only one dead portable dehumidifier, check retail small-appliance take-back points or municipal e-waste stations first. Our guides on [where to drop off used appliances in Dubai](/blog/where-to-drop-off-used-appliances-dubai) and [Dubai recycling centres](/blog/dubai-recycling-centres-guide) cover what to verify before driving over",
+          "Book a collection for heavy or mixed loads: practical for bulky 20-litre or 50-litre commercial compressor units, tower apartments without easy car access or when a broken dehumidifier is leaving alongside a washing machine, old furniture or move-out clutter",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [appliance removal service](/services/appliance-removal) carries unplugged dehumidifiers and heavy household appliances from any floor, protects floors on the way out and directs electrical equipment towards specialist recycling where possible. For boxes of smaller dead electronics and cables leaving on the same trip, see our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai), or check our [pricing page](/pricing) to see how volume and access set your quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "How do I know if my dehumidifier contains refrigerant gas?" },
+      {
+        type: "p",
+        text: "Check the specification plate on the rear panel. Compressor models list a refrigerant code such as R290, R134a or R410A along with the charge weight in grams. Desiccant units do not list a refrigerant gas.",
+      },
+      { type: "h3", text: "Can a dehumidifier lie flat while waiting for collection?" },
+      {
+        type: "p",
+        text: "Keep compressor models standing upright. Laying a compressor unit on its side lets residual water spill from internal trays and can shift compressor oil inside the cooling circuit.",
+      },
+      { type: "h3", text: "Do you take heavy commercial building-drying dehumidifiers?" },
+      {
+        type: "p",
+        text: "Yes, once unplugged and drained. Send a photo showing the machine and the access route on WhatsApp so we send the right crew for the weight.",
+      },
+      { type: "h3", text: "Can you collect a dehumidifier on its own or only with other items?" },
+      {
+        type: "p",
+        text: "We collect single items as well as mixed loads. That said, pairing one portable dehumidifier with other unwanted storeroom or balcony clutter usually gives better value for a truck visit.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "ILO NATLEX: UAE Cabinet Resolution No. 26 of 2014 on the national regime of ozone-depleting substances", url: "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=98630" },
+    ],
+  },
+  {
+    slug: "home-desk-disposal-dubai",
+    title: "Home desk disposal in Dubai: study and standing desks",
+    description:
+      "Home desk disposal in Dubai for study tables, electric standing desks and gaming setups: clear cables, unbolt heavy legs, wrap glass, and book pickup.",
+    date: "2026-12-28",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Home desk disposal in Dubai starts with unplugging monitors, cable trays and standing-desk power bricks, then emptying pedestal drawers so the frame can be lifted or unbolted cleanly. Freestanding study tables, corner gaming desks and motorised sit-stand frames are dismantled on site when they will not clear a bedroom doorway, while wall-mounted floating desks need a handyman to unfix them from the wall first.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the desk on WhatsApp, with your floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Lower electric standing desks before unplugging",
+        body: "Bring a motorised sit-stand desk down to its lowest height before switching it off at the wall. Extended telescopic legs are top-heavy, catch low door frames and are much harder to unbolt safely.",
+      },
+      { type: "h2", text: "Study desks, electric standing desks and wall-mounted tops" },
+      {
+        type: "p",
+        text: "Most Dubai spare bedrooms and living-room work corners hold one of four desk styles, and each moves differently.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Flat-pack study desks and IKEA trestle tables: light particleboard tops with bolt-on legs or drawer pedestals. Our crew carries them whole where lifts allow or dismantles standard fixings on site",
+          "Motorised standing desks: much heavier than they look because of twin steel lift columns, crossbars and power control boxes. Unplug the power lead and mention in your photo message that it is an electric sit-stand frame",
+          "L-shaped gaming desks and glass computer tables: wide corners rarely turn out of a narrow bedroom doorway assembled, and tempered glass tops need separate wrapping",
+          "Floating wall-mounted desks and built-in study alcoves: bolted into gypsum board or blockwork. Have a handyman or carpenter unfix them from the wall first, and check with your landlord before removing fitted joinery in a rented flat",
+        ],
+      },
+      {
+        type: "p",
+        text: "This guide covers residential home desks only. Commercial workstation runs and corporate clearances sit in our [office furniture disposal guide](/blog/office-furniture-disposal-dubai) and [office partition disposal guide](/blog/office-partition-disposal-dubai).",
+      },
+      { type: "h2", text: "Clearing monitors, cable trays and drawers" },
+      {
+        type: "p",
+        text: "A home workstation hides far more loose kit underneath the desktop than people expect. Clear it the night before so nothing you need leaves clamped to the frame.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Unclamp monitor arms, ring lights, microphone booms and webcam mounts from the rear edge of the tabletop",
+          "Unplug power strips, laptop chargers, USB hubs and under-desk cable trays, pulling every cord out of desktop grommets",
+          "Empty drawers and side pedestals of passports, notebooks, spare keys, hard drives and stationery",
+          "Tape sliding keyboard trays and built-in drawers shut with low-tack tape, or remove loose drawers so the carcase is lighter to carry",
+        ],
+      },
+      {
+        type: "p",
+        text: "If an old laptop, broken monitor or box of tangled cables is going on the same visit, keep electronics separate from the desk and wipe personal data first. See our [laptop wiping guide](/blog/wipe-laptop-before-recycling-dubai) and [e-waste guide for Dubai](/blog/e-waste-disposal-dubai).",
+      },
+      { type: "h2", text: "Unbolting wide tabletops, glass tops and heavy steel frames" },
+      {
+        type: "p",
+        text: "Most modern home desks measure 140 cm to 180 cm wide. They came into your apartment flat-packed in cardboard, which is why they often need their legs taken off before leaving.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Bolted metal or wooden legs: our crews bring tools to unbolt standard legs and flat-pack frames so the tabletop rides flat in the service lift",
+          "Glass desktops: flag glass panels in your WhatsApp photo. Wrap loose glass sheets in cardboard or a blanket, and run wide packing tape across any cracked glass pane",
+          "Solid glued wooden desks: fixed antique or heavy joinery writing desks travel whole and are not sawn in half inside your room. Measure bedroom doorways and hallway turns first",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a broken electric standing desk has a dead motor, leave the steel legs attached at their current height and show them in your photo so the crew plans the lift route accurately.",
+      },
+      { type: "h2", text: "Sell, donate or book a collection" },
+      {
+        type: "p",
+        text: "Working standing desks, clean white study tables and solid oak desks are popular with remote workers and students moving into Dubai flats.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: clean sit-stand desks and intact IKEA sets often sell within a few days on building residents' groups in Dubai Marina, JLT, JVC and Business Bay. Our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai) explains when listing is worth your time",
+          "Donate: sturdy, clean study desks without peeling edges or broken drawers may be accepted by charities; check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a pickup",
+          "Book a collection: the direct option for water-swollen chipboard, sagging desktops, dead standing-desk motors, cracked glass tops or a tight handover deadline",
+        ],
+      },
+      {
+        type: "p",
+        text: "If a worn rolling desk chair is leaving alongside the desk, include both in the same photo so one fixed quote covers the whole corner.",
+      },
+      { type: "h2", text: "Getting a home desk out of a Dubai tower or villa" },
+      {
+        type: "p",
+        text: "In managed towers, carrying a desk through the lobby normally requires a service lift booking or move-out pass. Check with reception a day or two ahead; our guide to [tower junk pickups in Dubai](/blog/junk-pickup-from-a-dubai-tower) sets out what security usually asks for.",
+      },
+      {
+        type: "p",
+        text: "Our [furniture removal service](/services/furniture-removal) dismantles standard flat-pack and bolted desks, carries from any floor, protects door frames on the way out, sweeps up afterwards and sets aside clean, usable desks for reuse where possible. Check our [pricing page](/pricing) to see how volume and access affect your quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew dismantle a motorised standing desk?" },
+      {
+        type: "p",
+        text: "Yes, standard bolted tabletops and legs can be separated on site when the desk will not fit through a doorway or lift intact. Lower the desk to its minimum height and unplug all cables before we arrive.",
+      },
+      { type: "h3", text: "Can you take a wall-mounted folding or floating desk off the wall?" },
+      {
+        type: "p",
+        text: "No. Wall-mounted desks bolted into gypsum or blockwork should be unfixed by a handyman or yourself beforehand so the wall stays undamaged. Once it is down on the floor, we collect it.",
+      },
+      { type: "h3", text: "Will you take my old desk chair and broken monitor in the same trip?" },
+      {
+        type: "p",
+        text: "Yes. Show the desk, chair and any old monitors or cables together in your WhatsApp photo so everything is included in one fixed quote. We keep electronics separate for recycling.",
+      },
+      { type: "h3", text: "Do I need to keep the original Allen key or manual?" },
+      {
+        type: "p",
+        text: "No, our crews carry standard tools for flat-pack and bolted desks. If your standing desk uses an unusual security bolt, keeping that key handy saves time.",
+      },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
