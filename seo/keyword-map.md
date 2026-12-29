@@ -280,6 +280,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #92 | `/blog/light-fixture-disposal-dubai` | **light fixture disposal dubai** | chandelier disposal dubai; floor lamp disposal dubai; old ceiling light removal; fluorescent bulb disposal dubai | Appliances & e-waste | `/services/junk-removal` |
 | #93 | `/blog/dehumidifier-disposal-dubai` | **dehumidifier disposal dubai** | old dehumidifier removal dubai; dehumidifier recycling dubai; broken dehumidifier disposal; portable dehumidifier disposal | Appliances & e-waste | `/services/appliance-removal` |
 | #94 | `/blog/home-desk-disposal-dubai` | **home desk disposal dubai** | study desk disposal dubai; standing desk removal dubai; computer desk disposal; gaming desk disposal dubai | Furniture | `/services/furniture-removal` |
+| #95 | `/blog/air-purifier-disposal-dubai` | **air purifier disposal dubai** | old air purifier recycling dubai; hepa filter disposal dubai; broken air purifier removal; smart air purifier disposal | Appliances & e-waste | `/services/e-waste-removal` |
+| #96 | `/blog/gypsum-board-disposal-dubai` | **gypsum board disposal dubai** | drywall disposal dubai; plasterboard offcuts removal; gypsum ceiling debris dubai; drywall scraps collection | Renovation & garden | `/services/construction-debris-removal` |
 
 ## Open decisions
 

@@ -11592,6 +11592,237 @@ export const posts: Post[] = [
       },
     ],
   },
+  {
+    slug: "air-purifier-disposal-dubai",
+    title: "Air purifier disposal in Dubai: HEPA units and filters",
+    description:
+      "Air purifier disposal in Dubai for HEPA towers, smart purifiers and spent filters: bag dusty cartridges, check UV lamps, drain tanks, and recycle safely.",
+    date: "2026-12-29",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "e-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Air purifier disposal in Dubai separates the dusty filter cartridges from the electrical unit itself. Used HEPA and carbon filters go into a tied black general-waste bag, while the purifier housing — with its motor, fan, circuit board and sensors — counts as electrical waste and belongs at an electronics drop-off point or in an e-waste collection rather than a household bin.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the air purifier and any other electronics or household clutter leaving with it on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Bag spent HEPA filters before moving the unit",
+        body: "Filters used through Dubai's summer dust storms hold packed desert grit and allergens. Seal old cartridges in a tied rubbish sack before carrying the purifier through bedrooms, hallways or tower lifts.",
+      },
+      { type: "h2", text: "HEPA towers, purifier-humidifiers and UV units" },
+      {
+        type: "p",
+        text: "Home and office air purifiers vary in what sits inside the plastic shell, so check the model before unplugging and packing it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Standard HEPA and carbon-filter purifiers: plug-in towers or tabletop cylinders with a brushless motor and air-quality sensor. Unplug, coil the cable and bag the dusty filter separately",
+          "Purifier-humidifier combination units: empty the water reservoir completely, remove the damp evaporative wick and leave the tray open overnight so stale water does not drip in transit",
+          "Units with internal UV-C sanitising lamps: some purifiers house a small glass UV bulb containing trace mercury. Keep the casing intact and never smash the lamp or toss the unit into general rubbish",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are disposing of a compressor dehumidifier rather than an air purifier, those units contain sealed refrigerant gas and follow our [dehumidifier disposal guide](/blog/dehumidifier-disposal-dubai) instead.",
+      },
+      { type: "h2", text: "Removing and bagging spent HEPA and carbon filters" },
+      {
+        type: "p",
+        text: "Most people wonder whether used air-purifier filters can go in the green recycling bin. They cannot: HEPA media blends fibreglass or synthetic fibres, plastic frames, rubber gaskets and trapped fine dust.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Switch the purifier off at the wall and open the rear or bottom filter hatch over a bin liner so loose dust falls straight into the bag",
+          "Slide out the pre-filter mesh, HEPA drum and activated-carbon cartridge without shaking them indoors",
+          "Tie the used filters inside a black general-waste bag and put that bag in your regular household rubbish bin",
+          "Snap the empty hatch cover back onto the purifier housing and tape loose grilles shut so panels do not pop open while being carried",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you still have boxed, unopened replacement filters for a broken machine, offer those separately on a residents' group — genuine spare cartridges sell far faster than a faulty fan unit.",
+      },
+      { type: "h2", text: "Unlinking smart purifiers and checking remotes" },
+      {
+        type: "p",
+        text: "Many modern purifiers in Dubai connect to home Wi-Fi networks or come with small magnetic remote controls.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Smart Wi-Fi purifiers: remove the device from its companion phone app and hold the reset button before donating or selling it so the next owner can pair it cleanly. We collect hardware and do not provide data-destruction certificates",
+          "Magnetic handheld remotes: pop out the coin-cell lithium battery before disposal and keep spent cells out of general rubbish. Our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) explains where button cells go safely",
+        ],
+      },
+      { type: "h2", text: "Where to drop off an old air purifier in Dubai" },
+      {
+        type: "p",
+        text: "A working, clean purifier from a well-known brand often sells quickly on community groups in Dubai Marina, JLT, JVC or Arabian Ranches, especially if you mention the filter model number. A dead motor, noisy bearing or discontinued filter unit should head straight for e-waste recycling.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Small-appliance drop-off points: if you only have one dead desktop or bedroom purifier and a car, dropping it at a verified retail take-back point is usually the simplest free option. See our guide on [where to drop off used appliances in Dubai](/blog/where-to-drop-off-used-appliances-dubai)",
+          "Municipal recycling stations: Dubai Municipality's Waste Segregation Guide directs electrical waste away from general and green bins towards a Smart Sustainability Oasis or an approved e-waste processor. Check our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide) before driving over",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not drop an air purifier down a tower waste chute or leave it beside an outdoor bin enclosure; under Dubai's public cleanliness rules, leaving bulky electrical goods near bins is treated as a violation. Our [dumping fines guide](/blog/dumping-furniture-next-to-bin-dubai-rules) covers the rules.",
+      },
+      { type: "h2", text: "When to book e-waste collection instead" },
+      {
+        type: "p",
+        text: "Booking a truck for one compact bedroom purifier rarely makes sense unless you have no car or cannot carry a heavy tower model. Collection works well when clearing tall multi-room purifiers, office units or a mixed box of dead electronics, cables and move-out furniture.",
+      },
+      {
+        type: "p",
+        text: "Our [e-waste collection service](/services/e-waste-removal) picks up household and office electrical items from any floor, keeps electronics separate from general junk and directs them towards recycling where possible. For old TVs, routers and boxes of adaptors leaving on the same visit, see our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai), or check our [pricing page](/pricing) to see how volume and access set a quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I put used HEPA air-purifier filters in the green recycling bin?" },
+      {
+        type: "p",
+        text: "No. Spent HEPA and carbon filters combine glued fibres, plastic rims and trapped fine dust, so they belong sealed in a black general-waste bag rather than dry recycling.",
+      },
+      { type: "h3", text: "Should I leave the old filter inside the machine for e-waste pickup?" },
+      {
+        type: "p",
+        text: "Take the dirty filter out, seal it in a rubbish bag and dispose of it in household general waste first. Leaving dust-packed filters inside makes the unit messy to handle and adds non-recyclable dust to the electronics stream.",
+      },
+      { type: "h3", text: "Do you take tall tower purifiers and bladeless fan-purifiers?" },
+      {
+        type: "p",
+        text: "Yes. Unplug the unit, coil the power lead, remove the coin-cell battery from any remote control and include the full height in your WhatsApp photo.",
+      },
+      { type: "h3", text: "What if the purifier has a built-in UV-C bulb?" },
+      {
+        type: "p",
+        text: "Leave the UV lamp seated inside the intact housing rather than trying to break or pry it loose. Tell us in your message so the unit stays upright and protected until it reaches e-waste processing.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "gypsum-board-disposal-dubai",
+    title: "Gypsum board disposal in Dubai: drywall and offcuts",
+    description:
+      "Gypsum board disposal in Dubai after a ceiling or partition refit: bag dusty offcuts, bundle metal studs, keep it out of household bins, and book pickup.",
+    date: "2026-12-29",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Gypsum board disposal in Dubai is treated as construction and renovation waste, never household rubbish. Stack intact leftover sheets flat, bag crumbled drywall scraps and chalky dust in heavy woven sacks, and separate sharp galvanised metal stud channels before booking a renovation debris collection. Crews collect unfixed sheets and bagged offcuts once your contractor has finished stripping the wall or ceiling.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the stacked boards, rubble bags and metal channels on WhatsApp, with your floor number or villa garage access. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Keep gypsum dust contained in tower lifts",
+        body: "Broken plasterboard sheds fine white chalk across corridors and marble lobbies. Bag crumbled pieces and offcuts before collection, and ask your contractor to sweep loose powder before opening the front door.",
+      },
+      { type: "h2", text: "Why gypsum offcuts can't go in household or green bins" },
+      {
+        type: "p",
+        text: "Almost every apartment ceiling bulkhead, pelmet and decorative TV wall in Dubai is built from gypsum board. Under Dubai's Law No. 18 of 2024 and Dubai Municipality construction-waste guidelines, renovation and fit-out debris must be transported through authorised waste routes rather than dumped into residential bin rooms or kerbside skips.",
+      },
+      {
+        type: "p",
+        text: "Do not put drywall offcuts into green dry-recyclable containers either, even though the faces are lined with paper — gypsum core contaminates paper recycling. Our [renovation waste rules guide](/blog/renovation-waste-rules-dubai) explains who is responsible for fit-out debris during a home remodel.",
+      },
+      { type: "h2", text: "Whole sheets, broken drywall and wet boards" },
+      {
+        type: "p",
+        text: "How your contractor leaves the gypsum changes how fast it loads and how cleanly it travels out of your property.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Whole or half unused drywall sheets: stack flat against a garage wall or spare-room corner. Unused moisture-resistant boards sometimes find a taker if you offer them to a local handyman or neighbour doing a small repair",
+          "Broken offcuts and stripped ceiling panels: snap awkwardly when lifted alone and crumble at the edges. Break oversized jagged pieces down cleanly in the work area and load them into woven polypropylene rubble sacks",
+          "Water-damaged or AC-leak gypsum boards: wet plasterboard turns far heavier than dry board and collapses out of flimsy bin liners. Double-bag soggy chunks and keep them off carpet or parquet floors",
+          "Half-used bags of joint compound or gypsum powder: tie open paper sacks tightly inside a plastic bag so dry powder does not spill in transit",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our crews do not demolish standing gypsum ceilings, bulkheads or partition walls. Strip-out work belongs to your contractor — including isolating any recessed spotlights or ceiling-mounted air-conditioning grilles before panels come down. For commercial offices removing fixed walls alongside modular cubicles, see our [office partition disposal guide](/blog/office-partition-disposal-dubai).",
+      },
+      { type: "h2", text: "Separating metal stud tracks, corner beads and screws" },
+      {
+        type: "p",
+        text: "Gypsum partitions sit on thin galvanised steel C-channels, U-tracks and perforated metal corner beads. Those edges are razor sharp once pulled off the wall.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Pull or unscrew protruding black drywall screws from broken panels before stacking or bagging them",
+          "Keep metal stud tracks, ceiling furring channels and bent corner beads separate from rubble sacks — steel strips slice straight through woven bags",
+          "Tie long metal channels into tight bundles with wire or heavy tape, and mention the longest length if the load has to use an apartment service lift",
+          "Keep insulation wool batts (rockwool or fibreglass) sealed inside closed heavy bags so loose fibres do not drift through the flat",
+        ],
+      },
+      { type: "h2", text: "Bagging gypsum dust for tower lifts and villa garages" },
+      {
+        type: "p",
+        text: "In managed towers across Dubai Marina, Downtown Dubai, JLT and Business Bay, building security will turn away an unbagged load of loose drywall scraps. Fill heavy-duty rubble sacks only halfway so each bag stays liftable and the mouth ties shut cleanly; our guide on [how to bag rubble and tiles](/blog/how-to-bag-rubble-for-collection) shows how to pack mixed refit waste safely.",
+      },
+      {
+        type: "p",
+        text: "Book the service lift and confirm contractor or move-out access hours with reception before scheduling pickup. Our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower) sets out what tower management normally asks for. In villas across Arabian Ranches, Dubai Hills Estate or Mirdif, keep bagged gypsum and stacked sheets inside your garage or boundary wall rather than on the pavement verge.",
+      },
+      { type: "h2", text: "Truck collection vs skip hire for a gypsum strip-out" },
+      {
+        type: "p",
+        text: "For a small or mid-size refit — a stripped TV feature wall, lowered hallway ceiling or spare-room partition — a hand-loaded truck saves you arranging skip permits and works where a skip cannot park. Our [renovation debris removal service](/services/construction-debris-removal) takes gypsum board, bagged rubble, broken tiles, wood offcuts and old fittings from garages, flats and small offices, and sweeps up afterwards.",
+      },
+      {
+        type: "p",
+        text: "For heavy demolition or a full-villa gut strip producing several tonnes of loose drywall and blockwork, a skip from a licensed demolition waste contractor is the right fit, and we will tell you straight away — we do not supply skips. See our [skip hire vs junk removal guide](/blog/skip-hire-vs-junk-removal-dubai) or our [pricing page](/pricing) for how volume, weight and access set a quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew pull down an old gypsum ceiling or TV wall?" },
+      {
+        type: "p",
+        text: "No. Demolition of fixed gypsum ceilings, bulkheads and stud walls is a job for a renovation or fit-out contractor. Once the panels are down, unfixed and clear of live wiring, we quote to collect the debris.",
+      },
+      { type: "h3", text: "Do gypsum offcuts have to be bagged before collection?" },
+      {
+        type: "p",
+        text: "Intact flat sheets can be stacked neatly, while broken scraps and dusty chunks should be bagged in heavy rubble sacks — especially in apartment towers. If scraps are still loose, show them in your photos so we can quote for bagging on site.",
+      },
+      { type: "h3", text: "Will you take rockwool insulation and metal stud channels with the drywall?" },
+      {
+        type: "p",
+        text: "Yes. Seal insulation batts inside closed heavy bags and tie metal channels into neat bundles away from the rubble sacks, and show everything in your WhatsApp photo.",
+      },
+      { type: "h3", text: "What if an older building has cement board or suspected asbestos?" },
+      {
+        type: "p",
+        text: "Stop work and speak to an approved hazardous-waste specialist before disturbing suspected asbestos. It cannot be handled or collected as ordinary gypsum or renovation debris.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+      { label: "Dubai Municipality: Technical Guidelines on Construction and Demolition Waste Collection and Transportation (2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
