@@ -11823,6 +11823,230 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: Technical Guidelines on Construction and Demolition Waste Collection and Transportation (2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" },
     ],
   },
+  {
+    slug: "coffee-table-disposal-dubai",
+    title: "Coffee table disposal in Dubai: low tables and nests",
+    description:
+      "Coffee table disposal in Dubai for marble slabs, tempered glass tables, lift-top units and nests: empty storage, wrap glass, and book home pickup.",
+    date: "2026-12-30",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Coffee table disposal in Dubai is usually a fast carry, except when a low living-room table hides a solid marble plinth or a wide sheet of tempered glass. Clear magazines and chargers out of lift-top drawers, flag heavy stone slabs or loose glass tops in your photo, and let the crew carry it out without scratching your floor tiles or lift walls.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the coffee table or nesting set on WhatsApp, with your floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Tape lift-top lids closed before moving",
+        body: "Spring-loaded lift-top coffee tables swing open as soon as they tilt through a doorway. Empty the storage box inside and run two strips of low-tack tape over the lid before collection day.",
+      },
+      { type: "h2", text: "Glass, marble, travertine and lift-top coffee tables" },
+      {
+        type: "p",
+        text: "Low living-room tables look compact in a photo, yet the material sets how many hands are needed and how it travels.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Marble, travertine and sintered stone tables: popular across Dubai Marina, Downtown Dubai and Dubai Hills Estate villas. A solid stone plinth or thick marble slab can weigh as much as a heavy appliance and needs two crew members even for a short carry",
+          "Tempered glass coffee tables: many rest loose on rubber suction pads over a metal or wooden base. Lift the glass off separately if it is unfixed so it does not slide off while tilting around a hallway corner",
+          "Lift-top and drawer coffee tables: steel scissor hinges add weight and trap fingers if the lid pops loose in transit. Clear drawers of remotes, coasters, documents and charging leads first",
+          "Nesting side tables and console sets: lightweight and easy to stack together for one trip, though thin welded frames bend if dropped on a corner",
+        ],
+      },
+      {
+        type: "p",
+        text: "This guide covers low living-room coffee tables, end tables and nesting sets only. Full dining sets have their own [dining table disposal guide](/blog/dining-table-disposal-dubai), media consoles sit in our [TV unit disposal guide](/blog/tv-unit-disposal-dubai), and upholstered living-room ottomans are covered in our [armchair and ottoman guide](/blog/armchair-disposal-dubai).",
+      },
+      { type: "h2", text: "Emptying storage tops and wrapping loose glass" },
+      {
+        type: "p",
+        text: "Five minutes of preparation protects porcelain floor tiles and keeps cracked glass safe on the way to the truck.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Remove trays, candles, books and coasters from the top, and empty every lower shelf and hidden storage compartment",
+          "Check whether a stone or glass tabletop is bolted, glued or simply resting loose on the frame — mention which it is in your WhatsApp message",
+          "Wrap loose glass panels in cardboard or an old blanket, and tape a wide cross across any cracked or chipped pane. Our [mirror disposal guide](/blog/mirror-disposal-dubai) shows how to tape fragile glass safely",
+          "Tape drawers and lift-top lids shut with low-tack tape so they stay closed in the lift",
+          "Clear living-room rugs and floor lamps along the path to the front door",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not drag a heavy travertine plinth or rough steel coffee-table base across polished tiles before we arrive — grit trapped under stone bases scratches marble and porcelain fast.",
+      },
+      { type: "h2", text: "Sell, donate or book a collection" },
+      {
+        type: "p",
+        text: "Because most coffee tables fit inside an SUV boot or hatchback with the seats folded, clean pieces are far easier to rehome locally than a large sofa or wardrobe.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: clean oak, marble-effect or modern nesting tables without heat rings or chipped corners often sell quickly on building residents' groups in JLT, JVC, Business Bay and Arabian Ranches. See our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai)",
+          "Donate: sturdy, unscratched wooden tables may be accepted by local charities, though charities frequently decline glass-only tables or swollen chipboard. Check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a van",
+          "Book a collection: the direct route for chipped marble corners, wobbly metal welds, scratched tempered glass, peeling veneer or a replacement arriving tomorrow",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are only clearing one small side table, pairing it with a worn rug, spare lamp or storeroom boxes usually gives better value for a single visit.",
+      },
+      { type: "h2", text: "Lifts, marble weight and single-item pickups" },
+      {
+        type: "p",
+        text: "Even a low coffee table counts as bulky furniture in most managed Dubai towers, particularly a wide 120 cm square glass or marble unit that needs the service lift. Check with reception a day ahead for any lift booking or move-out pass; our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower) sets out what security usually asks for.",
+      },
+      {
+        type: "p",
+        text: "Our [furniture removal service](/services/furniture-removal) handles standard flat-pack disassembly where fixings allow, carries heavy stone and glass coffee tables from any floor, sweeps up afterwards and sets aside clean, usable pieces for reuse where possible. Solid glued wooden tables and stone slabs travel whole and are not sawn in half inside your apartment. Check our [pricing page](/pricing) to see how volume, weight and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take a coffee table with a cracked glass top?" },
+      {
+        type: "p",
+        text: "Yes. Run wide packing tape across both sides of the cracked pane before anyone lifts it, and mention the crack in your WhatsApp message so the crew brings blankets and handles it safely.",
+      },
+      { type: "h3", text: "Can you carry a heavy solid marble coffee table down villa stairs?" },
+      {
+        type: "p",
+        text: "Yes, once we see the size and stair turns in your photos so we send the right number of crew members. Tell us whether the marble top separates from the base or is one solid piece.",
+      },
+      { type: "h3", text: "Do I need to take the legs off an IKEA coffee table first?" },
+      {
+        type: "p",
+        text: "No. Most low coffee tables leave whole, and standard leg removal or flat-pack disassembly is included when a doorway or lift is tight.",
+      },
+      { type: "h3", text: "Can nesting tables and end tables go in the same quote?" },
+      {
+        type: "p",
+        text: "Yes. Group the coffee table and any matching side tables together in one photo on WhatsApp so everything is covered in one fixed price.",
+      },
+    ],
+  },
+  {
+    slug: "patio-heater-disposal-dubai",
+    title: "Patio heater disposal in Dubai: mushroom and infrared",
+    description:
+      "Patio heater disposal in Dubai for gas mushroom towers, pyramid heaters and electric terrace units: return the cylinder, drain weighted bases, and book pickup.",
+    date: "2026-12-30",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Patio heater disposal in Dubai starts by removing the gas cylinder from a mushroom or pyramid tower and unplugging or isolating any electric infrared bar. Crews collect the metal heater body, reflector hood and stand once it is cool, dry and free of gas bottles or live wiring. LPG cylinders never go on a junk truck and must return to your gas supplier.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the patio heater on WhatsApp, showing whether it is gas or electric, freestanding or already unmounted, plus your garden or terrace access. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Gas bottles stay off the truck",
+        body: "Shut off the cylinder valve, unscrew the regulator and lift the LPG bottle out before collection day. Even an empty gas cylinder is a pressurised vessel and goes back to your gas supplier, never in a junk load.",
+      },
+      { type: "h2", text: "Gas mushroom towers, pyramid heaters and infrared bars" },
+      {
+        type: "p",
+        text: "Winter evenings bring patio heaters out across villa gardens in Arabian Ranches, Emirates Living, Jumeirah and Mirdif, as well as rooftop terraces and café courtyards. Salt air and summer heat rust burners and seize ignition switches quickly, leaving three main types to clear.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Gas mushroom patio heaters: tall stainless-steel or powder-coated towers with a wide circular reflector dome and a hollow base cabinet that hides a domestic gas bottle",
+          "Glass-tube pyramid heaters: four-sided flame towers housing a tall central quartz glass tube inside a wire guard",
+          "Electric infrared terrace heaters: freestanding tripod bars that unplug cleanly, or wall-mounted and pergola-mounted halogen heaters wired into an outdoor circuit",
+        ],
+      },
+      {
+        type: "p",
+        text: "If an old outdoor grill is leaving from the same garden tidy-up, our [barbecue disposal guide](/blog/barbecue-disposal-dubai) covers grease trays and grill frames, while sun-damaged garden seating sits in our [outdoor furniture disposal guide](/blog/outdoor-furniture-disposal-dubai).",
+      },
+      { type: "h2", text: "Disconnect the gas cylinder and return it to your supplier" },
+      {
+        type: "p",
+        text: "Dubai Municipality's Waste Segregation Guide keeps pressurised gas cylinders out of household and municipal waste streams, and our crews do not transport LPG bottles.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Turn the cylinder valve fully clockwise to off, let the burner cool completely and unclip or unscrew the gas regulator",
+          "Lift the gas bottle out of the base cabinet and call your regular LPG supplier to collect it or exchange it for your deposit",
+          "Leave the rubber hose and regulator attached to the heater stem if you are not reusing them, tucked inside the empty base housing",
+          "If a commercial terrace heater is piped into a fixed mains gas line rather than a bottle, have a qualified gas technician isolate and cap the line first",
+        ],
+      },
+      {
+        type: "p",
+        text: "For more on why pressurised canisters, aerosols and chemicals stay out of general collections, see our [hazardous household waste guide](/blog/hazardous-household-waste-dubai).",
+      },
+      { type: "h2", text: "Draining weighted bases and handling quartz glass tubes" },
+      {
+        type: "p",
+        text: "Tall patio heaters blow over easily in winter gusts, so manufacturers build heavy ballast into the base. Checking the base and the glass before collection saves awkward spills.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Water-filled or sand-filled plastic ballast tanks: unscrew the drain plug underneath or at the side of the base and empty standing water onto the garden before collection day. Dry sand ballast should also be emptied or mentioned in your photo because it adds heavy dead weight",
+          "Pyramid quartz glass tubes: these cylinders are brittle and shatter if a rusted frame twists. If the tube is intact and easily removable, wrap it in cardboard beside the frame; if it is already cracked, tape the outside and mark it clearly so nobody cuts a hand",
+          "Top reflector domes: wide aluminium hoods catch narrow villa side gates and lift doors. Mention tight passages in your message — standard wing-nuts on the dome can usually be loosened if needed",
+        ],
+      },
+      { type: "h2", text: "Wall-mounted electric heaters and restaurant terraces" },
+      {
+        type: "p",
+        text: "Freestanding electric patio heaters with a standard plug simply unplug, have their cord coiled and head out as electrical waste — see our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai) for how electrical items are kept separate for recycling.",
+      },
+      {
+        type: "p",
+        text: "Electric infrared heaters bolted high onto villa walls or pergola beams are different. Have an electrician switch off the outdoor breaker, disconnect hard-wired feeds and bring the heater down to floor level before collection, just as with fixed outdoor fixtures in our [light fixture disposal guide](/blog/light-fixture-disposal-dubai) and [pergola disposal guide](/blog/pergola-disposal-dubai). If you are clearing multiple commercial terrace heaters from a café or hotel courtyard, our [restaurant equipment disposal guide](/blog/restaurant-equipment-disposal-dubai) covers commercial F&B clear-outs.",
+      },
+      { type: "h2", text: "Garden access and booking a collection" },
+      {
+        type: "p",
+        text: "In villa communities where management notices ask residents to keep side courts clear, wheel empty heaters near the garage or side gate — never outside your boundary wall on the street verge. Clean, working patio heaters sell easily in Dubai between November and February on community groups; rusted burners, buckled reflectors and dead pilot valves go straight for collection.",
+      },
+      {
+        type: "p",
+        text: "Our [mixed junk collection](/services/junk-removal) removes disconnected gas patio heater frames, electric terrace heaters and garden clutter from villas, rooftops and commercial patios across Dubai, sweeps up afterwards and directs recoverable metal and electrical units towards recycling where possible. Check our [pricing page](/pricing) to see how volume and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will you take the empty gas cylinder inside my patio heater?" },
+      {
+        type: "p",
+        text: "No. Even an empty LPG bottle remains pressurised and cannot travel in a junk truck. Disconnect the regulator and return the cylinder to your gas supplier before we arrive.",
+      },
+      { type: "h3", text: "Do I need to dismantle a tall mushroom patio heater before pickup?" },
+      {
+        type: "p",
+        text: "Not usually, as long as the cylinder is out and any water ballast is drained. If the heater has to come through a narrow apartment lift or low doorway, mention the height in your WhatsApp message so we plan whether the top reflector dome needs unbolting.",
+      },
+      { type: "h3", text: "Will your crew unscrew a wall-mounted electric heater from my pergola?" },
+      {
+        type: "p",
+        text: "No. Have an electrician disconnect hard-wired outdoor heaters and lower them from walls or pergola beams beforehand. Once unfixed and on the ground, we collect them.",
+      },
+      { type: "h3", text: "Can you collect a pyramid heater with a shattered glass tube?" },
+      {
+        type: "p",
+        text: "Yes. Sweep loose glass shards into a taped cardboard box labelled as broken glass, keep the wire guard closed around the frame and mention the broken tube in your photo message.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
