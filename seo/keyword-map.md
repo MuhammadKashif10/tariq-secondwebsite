@@ -284,6 +284,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #96 | `/blog/gypsum-board-disposal-dubai` | **gypsum board disposal dubai** | drywall disposal dubai; plasterboard offcuts removal; gypsum ceiling debris dubai; drywall scraps collection | Renovation & garden | `/services/construction-debris-removal` |
 | #97 | `/blog/coffee-table-disposal-dubai` | **coffee table disposal dubai** | side table disposal dubai; glass coffee table removal; marble coffee table disposal; nesting tables removal dubai | Furniture | `/services/furniture-removal` |
 | #98 | `/blog/patio-heater-disposal-dubai` | **patio heater disposal dubai** | outdoor heater disposal dubai; gas patio heater removal; garden heater disposal; pyramid heater disposal dubai | Renovation & garden | `/services/junk-removal` |
+| #99 | `/blog/speaker-disposal-dubai` | **speaker disposal dubai** | soundbar disposal dubai; old speaker recycling dubai; subwoofer disposal dubai; home theatre disposal dubai | Appliances & e-waste | `/services/e-waste-removal` |
+| #100 | `/blog/laminate-flooring-disposal-dubai` | **laminate flooring disposal dubai** | wood flooring disposal dubai; parquet flooring removal dubai; old laminate planks disposal; flooring underlay disposal | Renovation & garden | `/services/construction-debris-removal` |
 
 ## Open decisions
 

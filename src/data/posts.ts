@@ -12047,6 +12047,230 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
     ],
   },
+  {
+    slug: "speaker-disposal-dubai",
+    title: "Speaker disposal in Dubai: soundbars and home audio",
+    description:
+      "Speaker disposal in Dubai for soundbars, subwoofers, floor-standing hi-fi and Bluetooth speakers: unfix wall mounts, check lithium batteries, and recycle.",
+    date: "2026-12-31",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "e-waste-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Speaker disposal in Dubai belongs in the e-waste stream, not the building bin room. Unplug soundbars, subwoofers and floor-standing hi-fi towers, unfix any wall-mounted brackets first, and flag portable Bluetooth speakers with swollen lithium batteries so every piece goes through safe electronics recycling rather than general rubbish.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the speakers, amplifier and any other unwanted electronics or furniture on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Check portable Bluetooth speakers for battery swelling",
+        body: "Small rechargeable speakers stored in warm cupboards or balconies often develop swollen lithium batteries. Do not toss them in a mixed bag — tell us beforehand, as damaged lithium packs cannot travel in our truck.",
+      },
+      { type: "h2", text: "Floor-standing towers, soundbars and Bluetooth speakers" },
+      {
+        type: "p",
+        text: "Even when a speaker sits inside a wooden cabinet, the inside holds heavy ferrite magnets, copper voice coils, amplifiers and circuit boards. Dubai Municipality's Waste Segregation Guide keeps electrical and electronic equipment out of general and green dry-recyclable bins.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Floor-standing towers and powered subwoofers: dense and far heavier than they look, especially active subwoofers with built-in metal amplifier plates",
+          "Soundbars and wireless surround kits: slim, easy to carry once detached from wall mounts, often paired with a separate wireless bass box and remote control",
+          "AV receivers, amplifiers and turntables: pack these alongside the speakers with their power leads coiled so loose plugs do not scratch cabinet veneers or floor tiles",
+          "Smart Wi-Fi and Bluetooth speakers: unlink voice-assistant speakers from your phone app and factory reset them before selling or giving them away. We collect hardware and do not provide data-destruction certificates",
+        ],
+      },
+      {
+        type: "p",
+        text: "If the media console underneath the soundbar is leaving on the same day, our [TV unit disposal guide](/blog/tv-unit-disposal-dubai) covers clearing cables and unfixing wall-mounted units.",
+      },
+      { type: "h2", text: "Unmounting wall brackets, receivers and speaker wire" },
+      {
+        type: "p",
+        text: "Many Dubai living rooms have soundbars bolted under a wall-mounted television or rear satellite speakers fixed into gypsum corners.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Switch off the AV receiver and subwoofer at the wall socket before pulling out HDMI, optical or bare-wire speaker leads",
+          "Unclip wall-mounted soundbars and unscrew small satellite brackets yourself, or ask a handyman, so painted gypsum walls stay tidy — our crews collect audio gear once it is down on the floor",
+          "Take AA or coin-cell batteries out of soundbar and amplifier remote controls before disposal",
+          "Coil speaker wire, power cords and optical cables into a small box or bag beside the cabinets",
+          "Check built-in ceiling speakers in a rented flat or villa: recessed ceiling speakers wired into gypsum belong to the property unless your landlord agrees otherwise, and need an electrician to disconnect and remove",
+        ],
+      },
+      {
+        type: "p",
+        text: "Do not strip speaker drivers out of glued MDF cabinets with a crowbar. Splitting particleboard indoors leaves fine dust and sharp staples across tiles without making collection any easier.",
+      },
+      { type: "h2", text: "Portable Bluetooth speakers and swollen lithium batteries" },
+      {
+        type: "p",
+        text: "Rechargeable party speakers, waterproof beach speakers and smart portable units seal lithium-ion cells inside the casing. Leave intact batteries inside a sealed unit rather than prying the shell open.",
+      },
+      {
+        type: "p",
+        text: "If a speaker casing has split open, bulges or smells chemical, keep it upright in a cool dry spot away from flammable items and never put it in a household rubbish chute. Our [battery disposal guide](/blog/where-to-dispose-batteries-in-dubai) explains how Dubai handles intact and damaged lithium cells.",
+      },
+      { type: "h2", text: "Sell, drop off or book e-waste collection" },
+      {
+        type: "p",
+        text: "Working hi-fi speakers, branded soundbars and clean subwoofers hold secondhand demand well on Dubai community groups in Dubai Marina, JLT, JVC and Business Bay, especially when you still have the remote and power brick. Blown cones, buzzing amplifiers and sun-perished foam surrounds belong in e-waste recycling.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Drop off small speakers yourself: if you only have one dead Bluetooth speaker or compact soundbar and a car, an electronics take-back counter or municipal station is usually the quickest free option. Check our guides on [where to drop off used appliances in Dubai](/blog/where-to-drop-off-used-appliances-dubai) and [Dubai recycling centres](/blog/dubai-recycling-centres-guide)",
+          "Book e-waste collection for heavy or full sets: makes sense for heavy floor-standing towers, multi-piece home-theatre systems, commercial venue PA speakers or when old audio kit is leaving alongside a TV, desk or move-out clutter",
+        ],
+      },
+      {
+        type: "p",
+        text: "Never leave old wooden speaker boxes beside a building bin enclosure — Dubai treats bulky goods left next to public bins as a violation; see our [dumping fines guide](/blog/dumping-furniture-next-to-bin-dubai-rules). Our [e-waste collection service](/services/e-waste-removal) picks up home and office speakers from any floor, keeps electronics separate from general junk and directs them towards recycling where possible. For old TVs, cables and laptops leaving together, read our [e-waste guide for Dubai](/blog/e-waste-disposal-dubai), or check our [pricing page](/pricing) to see how volume and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can wooden hi-fi speaker boxes go in wood or green recycling bins?" },
+      {
+        type: "p",
+        text: "No. Speaker cabinets combine glued MDF, magnets, copper coils, acoustic foam and internal wiring, so they count as electrical waste rather than clean timber or dry recyclables.",
+      },
+      { type: "h3", text: "Will your crew take a wall-mounted soundbar off the wall?" },
+      {
+        type: "p",
+        text: "No. Unclip the soundbar and unscrew wall brackets beforehand, or ask a handyman, so plaster and hidden cables stay protected. Once it is unplugged and on the floor, we collect it.",
+      },
+      { type: "h3", text: "Do you take a full 5.1 home-theatre set with the AV receiver and subwoofer?" },
+      {
+        type: "p",
+        text: "Yes. Unplug the system, coil the leads and photograph all the cabinets together on WhatsApp so we include the whole set in one fixed quote.",
+      },
+      { type: "h3", text: "Can you collect a dead Bluetooth speaker with a built-in battery?" },
+      {
+        type: "p",
+        text: "Yes, provided the casing is intact and not bulging, cracked or leaking. If the battery is swollen or damaged, tell us before booking because damaged lithium batteries cannot go in our truck.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+      { label: "Dubai Legislation Portal: Executive Council Resolution No. 14 of 2015", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Executive%20Council%20Resolution%20No.%20(14)%20of%202015.html" },
+    ],
+  },
+  {
+    slug: "laminate-flooring-disposal-dubai",
+    title: "Laminate flooring disposal in Dubai: planks and underlay",
+    description:
+      "Laminate flooring disposal in Dubai for lifted planks, engineered wood, parquet and foam underlay: bundle boards, pull staples, and book debris pickup.",
+    date: "2026-12-31",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "construction-debris-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Laminate flooring disposal in Dubai is renovation waste, collected once the old planks, engineered wood boards and foam underlay have been lifted off the subfloor. Stack lifted planks into tied flat bundles, roll up the underlay and pull or flatten any exposed staples or nails from skirting strips before booking a renovation debris pickup. Our crews collect lifted flooring and offcuts; we do not rip up glued or nailed floors.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the stacked planks, rolled underlay and any skirting offcuts on WhatsApp, with your floor number or villa garage access. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Keep bundles light enough for one carry",
+        body: "Laminate and engineered wood boards are dense fibreboard. Stacking 30 planks into one oversized bundle makes it too heavy to lift cleanly through tower lifts — tie manageable bundles of 10 to 15 planks instead.",
+      },
+      { type: "h2", text: "Click-lock laminate, engineered wood and glued parquet" },
+      {
+        type: "p",
+        text: "Flooring refits in Dubai apartments and villas produce three distinct piles, and knowing which type came up helps us price the weight accurately from your photos.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Click-lock laminate planks: floating HDF boards that unclip cleanly in strips, usually leaving a separate layer of thin polyethylene foam or foil-backed underlay underneath",
+          "Engineered wood and solid parquet boards: heavier than laminate, often backed with dried adhesive ridges or splintered tongue-and-groove edges after lifting",
+          "Skirting boards, scotia beading and door threshold strips: long MDF or aluminium trim pieces that frequently come off with headless brads or nails still sticking out",
+        ],
+      },
+      {
+        type: "p",
+        text: "This guide covers hard plank flooring — laminate, engineered wood and parquet — once lifted. Fitted carpet rolls, area rugs and sheet vinyl flooring sit in our [carpet and flooring disposal guide](/blog/carpet-rug-disposal-dubai).",
+      },
+      { type: "h2", text: "Why old laminate can't go in household or wood-recycling bins" },
+      {
+        type: "p",
+        text: "Under Dubai's Law No. 18 of 2024 and Dubai Municipality construction-waste guidelines, lifted flooring counts as renovation and fit-out debris rather than household rubbish. Leaving stacks of old planks in a tower bin room or beside a villa kerbside bin breaches building and municipal waste rules; our [renovation waste rules guide](/blog/renovation-waste-rules-dubai) explains who is responsible for fit-out debris.",
+      },
+      {
+        type: "p",
+        text: "Laminate planks also cannot go into green dry-recyclable bins because high-density fibreboard is bonded with synthetic resins and coated with a melamine wear layer. Clean, unopened leftover boxes from a new installation sometimes sell quickly on community groups if you list the colour code and square-metre coverage; lifted, water-swollen or chipped planks go straight for debris collection.",
+      },
+      { type: "h2", text: "Bundling planks, rolling underlay and pulling nails" },
+      {
+        type: "p",
+        text: "Loose laminate boards slide apart as soon as anyone picks them up, and loose underlay balloons in a corridor. Asking your flooring fitter to stack the waste neatly as they lift it saves time on collection day.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Separate intact planks from splintered offcuts, stacking full-length boards flat in bundles of 10 to 15 tied tightly at both ends with twine or packing tape",
+          "Roll foam, cork or rubber underlay tightly and tape each roll shut so it carries like a rug",
+          "Pull or hammer flat any nails, staples or metal tack strips sticking out of lifted skirting boards and wooden thresholds",
+          "Bag small triangular saw offcuts, dried floor-adhesive chunks and sawdust inside heavy woven rubble sacks so fine grit does not scatter across lifts. Our guide on [how to bag rubble and tiles](/blog/how-to-bag-rubble-for-collection) shows how to fill sacks safely",
+          "Double-bag water-damaged or mouldy planks lifted after a pipe or AC leak so damp fibreboard does not stain carpets or lift tiles",
+        ],
+      },
+      { type: "h2", text: "Tower lifts, villa garages and landlord permissions" },
+      {
+        type: "p",
+        text: "If you rent in Dubai, get written landlord approval before lifting existing laminate or parquet flooring, or returning an apartment to bare tiles at handover — unauthorised flooring changes are a common deposit deduction. See our [Dubai move-out security deposit guide](/blog/security-deposit-dubai-move-out-items) before starting work.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Towers: book the service lift and check contractor or debris-removal access hours with reception. Standard 1.2-metre laminate bundles fit easily in a goods lift, while long 2.4-metre skirting strips travel upright — mention the longest length in your message. See our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower)",
+          "Villas: stack bundled planks and rolled underlay inside the garage or driveway away from the street verge",
+        ],
+      },
+      { type: "h2", text: "Collecting old flooring with the rest of your refit" },
+      {
+        type: "p",
+        text: "Flooring upgrades often run alongside ceiling or wall repairs. Our [renovation debris removal service](/services/construction-debris-removal) collects lifted laminate planks, engineered wood, underlay, skirting offcuts, bagged tiles and old fittings from small and mid-size residential or office refits, and sweeps up afterwards. If drywall scraps are waiting from the same job, see our [gypsum board disposal guide](/blog/gypsum-board-disposal-dubai).",
+      },
+      {
+        type: "p",
+        text: "For a full commercial floor or large villa strip-out producing several tonnes of glued parquet and screed rubble, a skip from an authorised demolition waste contractor is the right option, and we will tell you straight away — we do not supply skips. See our [skip hire vs junk removal guide](/blog/skip-hire-vs-junk-removal-dubai) or check our [pricing page](/pricing) to see how volume, weight and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew lift old laminate or glued parquet off my floor?" },
+      {
+        type: "p",
+        text: "No. Pulling up flooring, scraping floor adhesive and removing skirting belong to your flooring installer or renovation contractor. We collect the planks, underlay and offcuts once they are lifted and stacked.",
+      },
+      { type: "h3", text: "Do I have to separate foam underlay from the wooden planks?" },
+      {
+        type: "p",
+        text: "Yes, rolling foam or cork underlay separately from the tied plank bundles keeps the load tidy, prevents planks from slipping and makes loading through tower lifts much faster.",
+      },
+      { type: "h3", text: "Can you take metal door threshold strips and MDF skirting boards too?" },
+      {
+        type: "p",
+        text: "Yes. Pull or flatten any sticking-out nails, tie long strips into a neat bundle and show the length in your WhatsApp photo.",
+      },
+      { type: "h3", text: "What if I only have two or three leftover boxes of unused laminate?" },
+      {
+        type: "p",
+        text: "Try offering unopened boxes to neighbours in your building or on local classifieds first, since spare planks are useful for repairs. If nobody takes them, we can collect them on their own or alongside other storeroom clutter.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Legislation Portal: Law No. 18 of 2024 Regulating Waste Management", url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2024/Law%20No.%20%2818%29%20of%202024%20Regulating%20Waste%20Management.html" },
+      { label: "Dubai Municipality: Technical Guidelines on Construction and Demolition Waste Collection and Transportation (2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

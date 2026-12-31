@@ -223,6 +223,8 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #96 | – | Gypsum board disposal in Dubai: drywall and offcuts (51) | `/blog/gypsum-board-disposal-dubai` | gypsum board disposal dubai | C4 Outdoor & renovation | /services/construction-debris-removal | Live 2026-12-29 |
 | #97 | – | Coffee table disposal in Dubai: low tables and nests (52) | `/blog/coffee-table-disposal-dubai` | coffee table disposal dubai | C1 Furniture | /services/furniture-removal | Live 2026-12-30 |
 | #98 | – | Patio heater disposal in Dubai: mushroom and infrared (53) | `/blog/patio-heater-disposal-dubai` | patio heater disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-30 |
+| #99 | – | Speaker disposal in Dubai: soundbars and home audio (51) | `/blog/speaker-disposal-dubai` | speaker disposal dubai | C2 Appliances & e-waste | /services/e-waste-removal | Live 2026-12-31 |
+| #100 | – | Laminate flooring disposal in Dubai: planks and underlay (56) | `/blog/laminate-flooring-disposal-dubai` | laminate flooring disposal dubai | C4 Outdoor & renovation | /services/construction-debris-removal | Live 2026-12-31 |
 
 **Status values:** `Planned` → `In progress` (being written) → `Live` (published and checked; then move the row to the live tables) or `Dropped` (with a reason).
 
