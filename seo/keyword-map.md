@@ -286,6 +286,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #98 | `/blog/patio-heater-disposal-dubai` | **patio heater disposal dubai** | outdoor heater disposal dubai; gas patio heater removal; garden heater disposal; pyramid heater disposal dubai | Renovation & garden | `/services/junk-removal` |
 | #99 | `/blog/speaker-disposal-dubai` | **speaker disposal dubai** | soundbar disposal dubai; old speaker recycling dubai; subwoofer disposal dubai; home theatre disposal dubai | Appliances & e-waste | `/services/e-waste-removal` |
 | #100 | `/blog/laminate-flooring-disposal-dubai` | **laminate flooring disposal dubai** | wood flooring disposal dubai; parquet flooring removal dubai; old laminate planks disposal; flooring underlay disposal | Renovation & garden | `/services/construction-debris-removal` |
+| #101 | `/blog/shoe-cabinet-disposal-dubai` | **shoe cabinet disposal dubai** | shoe rack disposal dubai; entryway cabinet removal; hallway shoe storage disposal; old shoe cupboard dubai | Furniture | `/services/furniture-removal` |
+| #102 | `/blog/water-filter-disposal-dubai` | **water filter disposal dubai** | ro water purifier disposal dubai; under sink filter removal; old water filter cartridge disposal; whole house filter disposal | Appliances & e-waste | `/services/appliance-removal` |
 
 ## Open decisions
 

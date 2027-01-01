@@ -83,7 +83,7 @@ export const photos = {
   // Illustrative pair for the before and after slider, from the redesign prototype.
   clutteredRoom: photo("cluttered-bedroom-before", "A cluttered bedroom with clothes piled on the bed and rails"),
   emptyRoom: photo("empty-room-after", "An empty, bright room with wooden floors and a balcony door"),
-  // Generated photos for guides #82–#90 and #99–#100 (served from /public until uploaded to R2).
+  // Generated photos for guides #82–#90 and #99–#102 (served from /public until uploaded to R2).
   oldSuitcases: localPhoto("old-suitcases-hallway", "Three worn hard-shell and fabric suitcases stacked on a tiled apartment hallway floor beside a cream wall"),
   dismantledPergola: localPhoto("dismantled-garden-pergola", "Dismantled weathered timber pergola beams, slats and a folded beige shade cloth stacked neatly on a stone villa patio"),
   emptyTvConsole: localPhoto("empty-tv-console", "An empty wooden low TV console against a plain living room wall, with coiled cables beside an open cardboard box on tiled flooring"),
@@ -95,6 +95,8 @@ export const photos = {
   dismantledPartitions: localPhoto("dismantled-office-partitions", "Stacked grey fabric acoustic office partition panels and bundled aluminium connector posts lined against a white wall on carpet tiles in an empty high-rise office"),
   oldHomeSpeakers: localPhoto("old-home-speakers", "Worn black floor-standing speakers, bookshelf speakers, a subwoofer, a slim soundbar and coiled cables arranged on beige floor tiles beside an open box"),
   liftedLaminate: localPhoto("lifted-laminate-flooring", "Tied stacks of lifted oak-coloured laminate flooring planks beside a rolled sheet of grey foam underlay and bundled white skirting offcuts on a bare concrete subfloor"),
+  oldShoeCabinet: localPhoto("old-shoe-cabinet", "An emptied worn white three-tier tilt-front shoe cabinet standing beside a slatted wooden shoe rack and closed cardboard box on hallway floor tiles"),
+  removedWaterFilter: localPhoto("removed-water-filter", "A disconnected white RO water storage tank, detached three-canister plastic filter manifold with coiled tubing, unbolted tap and two spent cartridges laid on cardboard over kitchen tiles"),
 } satisfies Record<string, Photo>;
 
 /** Hero alts for service pages. Describes the photo, with the Dubai job it stands in for. */
@@ -296,4 +298,6 @@ export const postPhotos: Record<string, Photo> = {
   "patio-heater-disposal-dubai": photos.villaPool,
   "speaker-disposal-dubai": photos.oldHomeSpeakers,
   "laminate-flooring-disposal-dubai": photos.liftedLaminate,
+  "shoe-cabinet-disposal-dubai": photos.oldShoeCabinet,
+  "water-filter-disposal-dubai": photos.removedWaterFilter,
 };

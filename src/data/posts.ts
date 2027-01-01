@@ -12271,6 +12271,242 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: Technical Guidelines on Construction and Demolition Waste Collection and Transportation (2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2026/06/3-CD-Waste-Collection-and-Transportation.pdf" },
     ],
   },
+  {
+    slug: "shoe-cabinet-disposal-dubai",
+    title: "Shoe cabinet disposal in Dubai: hallway racks and units",
+    description:
+      "Shoe cabinet disposal in Dubai for slim tilt-front units, wooden cupboards and hallway racks: unscrew wall anchors, clear shoes, tape doors, and book pickup.",
+    date: "2027-01-01",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "furniture-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Shoe cabinet disposal in Dubai starts with emptying every compartment and unscrewing the wall-anchoring brackets that hold slim tilt-front units upright. Freestanding wooden shoe cupboards, open bamboo racks and unfixed entryway cabinets are carried out whole or dismantled on site if flat-pack. Built-in hallway joinery fixed into gypsum walls belongs to the property fit-out and needs a carpenter first.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the shoe cabinet or rack on WhatsApp, with your floor number and whether your building has a service lift. We reply with a fixed price before anything moves, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Unscrew wall anchors before moving slim cabinets",
+        body: "Most two-leg and three-tier tilt-drawer shoe cabinets in Dubai flats are bolted directly into entryway walls so they cannot tip forward. Release those screws yourself, or ask a handyman, before collection day so painted gypsum stays intact.",
+      },
+      { type: "h2", text: "Tilt-front shoe cabinets, tall cupboards and open racks" },
+      {
+        type: "p",
+        text: "Apartment foyers across Dubai Marina, JLT, JVC and Downtown Dubai rely on narrow shoe storage that looks light until you try lifting it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Slim tilt-front shoe cabinets: narrow particleboard units with plastic pivot hinges and only two front legs. They are unstable once unbolted from the wall and their drop-front doors swing open unless taped shut",
+          "Tall hinged shoe cupboards and mirrored entryway units: heavier carcases that need loose shelves removed and mirrored doors wrapped safely. If the cabinet has a large full-length mirror front, see our [mirror disposal guide](/blog/mirror-disposal-dubai)",
+          "Slatted wooden, metal or plastic shoe racks: light and easy to stack alongside other hallway clutter, though rusted villa outdoor racks often snap at thin welds",
+          "Bench-style shoe seats: sturdy boxes with padded tops that usually carry straight into the lift once cleared",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are also clearing bedroom storage on the same visit, we have separate guides for [chest of drawers disposal](/blog/chest-of-drawers-disposal-dubai) and [wardrobe disposal](/blog/wardrobe-disposal-dubai).",
+      },
+      { type: "h2", text: "Unscrewing wall brackets and protecting entryway plaster" },
+      {
+        type: "p",
+        text: "In rented Dubai apartments, landlords inspect entryway walls closely because hallways are the first thing visible at handover.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Tilt the top drawer open to reach the internal mounting screws or rear L-brackets anchored into the wall",
+          "Support the cabinet while backing out the screws so it does not drop onto skirting boards or tear gypsum anchors",
+          "Remove plastic wall plugs only if you plan to fill and touch up the paint — leaving flushed plugs ready for a painter avoids larger plaster chips",
+          "Check the bottom plinth for water swelling from floor mopping; soft chipboard corners crumble if lifted by the base, so flag damp damage in your WhatsApp photo",
+        ],
+      },
+      { type: "h2", text: "Sorting old shoes, polish tins and loose parts first" },
+      {
+        type: "p",
+        text: "Entryway cabinets accumulate far more than footwear. Clear every pocket and top drawer before collection so nothing you need — or anything hazardous — stays inside.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Clean, wearable shoes: pair them with laces tied together and drop them at a charity textile container or Smart Sustainability Oasis. Dubai Municipality's Waste Segregation Guide directs wearable clothing and textiles to Oasis stations or approved organisations",
+          "Worn-out, split or mouldy footwear: bag separately for general household waste or include in a mixed junk collection rather than jamming them into charity boxes",
+          "Aerosol shoe sprays, waterproofers and liquid polish tins: keep pressurised spray cans and flammable polishes out of furniture collections — see our [hazardous household waste guide](/blog/hazardous-household-waste-dubai)",
+          "Spare house keys, access cards, sunglasses and envelopes tucked into top entryway drawers: check every corner before taping the doors shut",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tape tilt-front drawers and hinged doors closed with low-tack tape so plastic pivots do not snap in transit. For what municipal drop-off kiosks accept across the city, see our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide).",
+      },
+      { type: "h2", text: "Sell, donate or book a collection" },
+      {
+        type: "p",
+        text: "Clean white or oak tilt-front shoe cabinets are among the quickest hallway pieces to move on because almost every Dubai flat lacks built-in entryway storage.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: intact slim cabinets with unbroken plastic dividers sell well on building residents' groups in Business Bay, JVC, Dubai Marina and Al Barsha. See our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai)",
+          "Donate: clean, odour-free wooden cupboards with solid shelves may be accepted by local charities; check our [furniture donation guide](/blog/donate-furniture-dubai) before waiting on a pickup",
+          "Book a collection: the cleanest route for swollen mop-damaged bases, cracked plastic drawer hinges, peeling veneer or a tight move-out schedule",
+        ],
+      },
+      { type: "h2", text: "Hallway lifts, move-outs and booking pickup" },
+      {
+        type: "p",
+        text: "Even a slim entryway cabinet counts as bulky furniture in managed Dubai towers. Check with reception whether security asks for a service lift booking or move-out pass — our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower) sets out what buildings ask for. If you are only clearing one narrow rack, pairing it with old suitcases, storeroom boxes or another spare piece usually gives better value for one visit.",
+      },
+      {
+        type: "p",
+        text: "Our [furniture removal service](/services/furniture-removal) dismantles standard flat-pack cabinets where fixings allow, carries from any floor, protects door frames, sweeps up afterwards and sets aside clean, usable pieces for reuse where possible. Check our [pricing page](/pricing) to see how volume and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew unscrew a slim shoe cabinet from the wall?" },
+      {
+        type: "p",
+        text: "Unfasten wall screws and anti-tip brackets yourself, or ask a handyman, before we arrive. Pulling anchors from painted gypsum walls can leave holes that need patching before handover.",
+      },
+      { type: "h3", text: "Can I leave unwanted shoes inside the cabinet for collection?" },
+      {
+        type: "p",
+        text: "Empty the cabinet first and bag any unwanted worn shoes separately. Loaded tilt-front drawers are heavy and pop open easily while being carried through corridors.",
+      },
+      { type: "h3", text: "Do you take tall shoe cabinets with mirrored doors?" },
+      {
+        type: "p",
+        text: "Yes. Show the mirrored front in your WhatsApp photo and tell us if the glass has any cracks so the crew wraps it properly before carrying it to the lift.",
+      },
+      { type: "h3", text: "What if the bottom of the wooden shoe cabinet has swollen from water?" },
+      {
+        type: "p",
+        text: "We collect water-damaged and swollen chipboard units all the time. Mention it in your message so the crew lifts it cleanly without dropping loose particleboard dust along the hallway.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
+  {
+    slug: "water-filter-disposal-dubai",
+    title: "Water filter disposal in Dubai: RO tanks and cartridges",
+    description:
+      "Water filter disposal in Dubai for under-sink RO purifiers, storage tanks and villa filter canisters: shut off valves, drain housings, and book pickup.",
+    date: "2027-01-01",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "appliance-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Water filter disposal in Dubai starts once a plumber or filter technician has shut off the cold-water valve, disconnected the under-sink reverse-osmosis (RO) manifold or whole-house canister and drained the pressurised storage tank. We collect disconnected water filter systems, empty steel tanks and housings once they are off the pipes and dry. We do not disconnect plumbing lines, cap drain saddles or isolate hard-wired UV steriliser feeds.",
+      },
+      {
+        type: "p",
+        text: "Send a photo of the disconnected filter unit, tank and any other kitchen appliances leaving with it on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Off the pipes and depressurised first",
+        body: "An under-sink RO tank holds pressurised water even after the kitchen tap is closed. Have your plumber or filter technician shut the supply valve, empty the tank and cap the sink drain saddle before collection day.",
+      },
+      { type: "h2", text: "Under-sink RO units, whole-house canisters and countertop filters" },
+      {
+        type: "p",
+        text: "Home drinking-water systems across Dubai range from compact countertop jugs to multi-stage villa filtration rigs, and each leaves differently.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Under-sink five-stage RO purifiers: combine a multi-canister plastic manifold, a 10-litre to 12-litre pressurised metal storage tank, thin push-fit tubing, an auxiliary drinking tap and often a small electric booster pump",
+          "Whole-house villa filtration systems: tall blue or fibreglass sediment and carbon housings mounted near the villa pump room or rooftop tank in Arabian Ranches, Emirates Living, Mirdif and Jumeirah. These are heavy when filled with wet filter media and must be isolated by a plumber first",
+          "Countertop electric water purifiers: plug-in units with internal heaters or chillers that simply unplug and drain, treated like small kitchen e-waste",
+        ],
+      },
+      {
+        type: "p",
+        text: "This guide covers filtration hardware and cartridges only. Freestanding bottled or plumbed dispensers sit in our [water cooler disposal guide](/blog/water-cooler-disposal-dubai), hot-water geysers are in our [water heater disposal guide](/blog/water-heater-disposal-dubai), and full kitchen refits are covered in our [kitchen removal guide](/blog/old-kitchen-removal-dubai).",
+      },
+      { type: "h2", text: "Check whether the system is rented before removing it" },
+      {
+        type: "p",
+        text: "Before unscrewing an under-sink purifier ahead of a move-out, check who owns the hardware.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Subscription or rental water filters: many Dubai residents lease RO systems on an annual maintenance contract. Check your agreement — the filter provider normally uninstalls and takes back rented hardware themselves",
+          "Landlord-installed filters: in a rented flat or villa, confirm whether the drinking-water tap was listed on your move-in inventory. Removing a landlord's fitting or leaving an uncapped hole in a granite sink deck can trigger deductions; see our [Dubai move-out security deposit guide](/blog/security-deposit-dubai-move-out-items)",
+        ],
+      },
+      { type: "h2", text: "Shutting off valves, capping drains and draining the tank" },
+      {
+        type: "p",
+        text: "Filter housings trap litres of stale water even after the pipes are unclipped, so drain every canister over the sink before packing the parts.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Have a plumber or filter technician close the cold-water angle valve, switch off any under-sink booster pump or UV power adaptor, and open the drinking tap until water stops flowing",
+          "Disconnect the feed tee, unclip the waste-water drain clamp and seal or replace the under-sink trap section so wastewater does not leak under the cupboard",
+          "Unscrew the filter canisters over a bucket using the housing spanner, tip out standing water and let the plastic sumps dry on cardboard",
+          "Check the RO storage tank weight: if the internal rubber bladder has failed, the steel tank stays waterlogged and heavy — mention a waterlogged tank in your photo message",
+          "Coil the loose push-fit tubing and drop the unbolted chrome drinking tap, fittings and dry housings into one sturdy cardboard box",
+        ],
+      },
+      { type: "h2", text: "What happens to spent filter cartridges and UV lamps" },
+      {
+        type: "p",
+        text: "Water filter components mix plastics, activated carbon, composite RO membranes, steel tanks and sometimes electronic pumps or UV bulbs.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Used polypropylene sediment, carbon block and RO membrane cartridges: these are not accepted in Dubai's green dry-recyclable bins. Drain them well, seal them in a black general-waste bag and dispose of them with household rubbish unless your filter brand runs its own cartridge take-back",
+          "Electric booster pumps, control boards and power adaptors: keep unplugged electrical components separate as e-waste. Dubai Municipality's Waste Segregation Guide directs electrical waste and lamps away from general bins towards a Smart Sustainability Oasis or an approved e-waste processor",
+          "UV steriliser glass sleeves and mercury UV bulbs: leave the bulb intact inside its housing or wrap it carefully in cardboard rather than breaking it — treat UV lamps as e-waste alongside other bulbs. See our [Dubai recycling centres guide](/blog/dubai-recycling-centres-guide) and [e-waste guide for Dubai](/blog/e-waste-disposal-dubai)",
+        ],
+      },
+      { type: "h2", text: "Booking a collection for old water filter hardware" },
+      {
+        type: "p",
+        text: "One dry countertop jug filter or a pair of spent plastic cartridges does not need a truck. Collection makes sense when you are clearing a bulky under-sink RO tank and pump, heavy fibreglass whole-house villa canisters or an old purifier alongside kitchen appliances and move-out clutter.",
+      },
+      {
+        type: "p",
+        text: "Our [appliance removal service](/services/appliance-removal) collects disconnected water filter tanks, manifolds and kitchen appliances from apartments and villas across Dubai, protects floors on the way out and directs metal and electrical parts towards recycling where possible. Check our [pricing page](/pricing) to see how volume, weight and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew disconnect an under-sink RO filter from the water pipe?" },
+      {
+        type: "p",
+        text: "No. Have a plumber or water-filter technician shut off the supply valve, remove the feed tee, cap the sink drain clamp and unplug the booster pump first. We collect the system once it is loose and drained.",
+      },
+      { type: "h3", text: "Can old water filter cartridges go in the green recycling bin?" },
+      {
+        type: "p",
+        text: "No. Spent sediment, carbon and RO membrane cartridges contain trapped minerals and mixed materials, so they belong drained and sealed in a black general-waste bag rather than dry recycling.",
+      },
+      { type: "h3", text: "Do you take heavy whole-house villa filter canisters filled with media?" },
+      {
+        type: "p",
+        text: "Yes, once disconnected from the villa water line and drained of standing water. Photograph the full height and tell us if the canister is filled with heavy sand or carbon media so we send the right crew.",
+      },
+      { type: "h3", text: "What if the metal RO storage tank is still heavy and will not empty?" },
+      {
+        type: "p",
+        text: "A failed internal air bladder often leaves a storage tank full of water even after disconnection. Keep the small shut-off valve on top of the tank closed so it does not leak, and mention the waterlogged tank in your WhatsApp message.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
