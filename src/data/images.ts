@@ -97,6 +97,7 @@ export const photos = {
   liftedLaminate: localPhoto("lifted-laminate-flooring", "Tied stacks of lifted oak-coloured laminate flooring planks beside a rolled sheet of grey foam underlay and bundled white skirting offcuts on a bare concrete subfloor"),
   oldShoeCabinet: localPhoto("old-shoe-cabinet", "An emptied worn white three-tier tilt-front shoe cabinet standing beside a slatted wooden shoe rack and closed cardboard box on hallway floor tiles"),
   removedWaterFilter: localPhoto("removed-water-filter", "A disconnected white RO water storage tank, detached three-canister plastic filter manifold with coiled tubing, unbolted tap and two spent cartridges laid on cardboard over kitchen tiles"),
+  christmasTreeDisposal: localPhoto("christmas-tree-disposal", "An undecorated real fir Christmas tree wrapped halfway in a beige sheet on apartment floor tiles beside a detached green metal stand, coiled fairy lights and flattened cardboard"),
 } satisfies Record<string, Photo>;
 
 /** Hero alts for service pages. Describes the photo, with the Dubai job it stands in for. */
@@ -260,7 +261,7 @@ export const postPhotos: Record<string, Photo> = {
   "carpet-rug-disposal-dubai": photos.junkBags,
   "storage-unit-clearance-dubai": photos.boxesEmptyRoom,
   "water-heater-disposal-dubai": photos.renovationRoom,
-  "christmas-tree-disposal-dubai": photos.movingBoxesDoor,
+  "christmas-tree-disposal-dubai": photos.christmasTreeDisposal,
   "get-rid-of-books-dubai": photos.packingBox,
   "bicycle-disposal-dubai": photos.garageClutter,
   "dishwasher-disposal-dubai": photos.washer,

@@ -187,7 +187,7 @@ Titles are working titles in sentence case, at most 60 characters, because a gui
 | #60 | 30 | Carpet disposal in Dubai: rugs, curtains and flooring (53) | `/blog/carpet-rug-disposal-dubai` | carpet disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-14 |
 | #61 | – | Storage unit clearance in Dubai: when the contract ends (55) | `/blog/storage-unit-clearance-dubai` | storage unit clearance dubai | C5 General junk | /services/junk-removal | Live 2026-12-15 |
 | #62 | – | Water heater disposal in Dubai: after disconnection (51) | `/blog/water-heater-disposal-dubai` | water heater disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-15 |
-| #63 | – | Christmas tree disposal in Dubai: real and artificial (53) | `/blog/christmas-tree-disposal-dubai` | christmas tree disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
+| #63 | – | Christmas tree disposal in Dubai: real and artificial (53) | `/blog/christmas-tree-disposal-dubai` | christmas tree disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 (updated 2027-01-01) |
 | #64 | – | How to get rid of books in Dubai: donate, sell or recycle (57) | `/blog/get-rid-of-books-dubai` | get rid of books dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
 | #65 | – | Bicycle disposal in Dubai: old bikes and e-scooters (51) | `/blog/bicycle-disposal-dubai` | bicycle disposal dubai | C5 General junk | /services/junk-removal | Live 2026-12-16 |
 | #66 | – | Dishwasher disposal in Dubai: built-in or freestanding (54) | `/blog/dishwasher-disposal-dubai` | dishwasher disposal dubai | C2 Appliances & e-waste | /services/appliance-removal | Live 2026-12-16 |
