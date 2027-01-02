@@ -83,7 +83,7 @@ export const photos = {
   // Illustrative pair for the before and after slider, from the redesign prototype.
   clutteredRoom: photo("cluttered-bedroom-before", "A cluttered bedroom with clothes piled on the bed and rails"),
   emptyRoom: photo("empty-room-after", "An empty, bright room with wooden floors and a balcony door"),
-  // Generated photos for guides #82–#90 and #99–#102 (served from /public until uploaded to R2).
+  // Generated photos for guides #63, #82–#90 and #99–#104 (served from /public until uploaded to R2).
   oldSuitcases: localPhoto("old-suitcases-hallway", "Three worn hard-shell and fabric suitcases stacked on a tiled apartment hallway floor beside a cream wall"),
   dismantledPergola: localPhoto("dismantled-garden-pergola", "Dismantled weathered timber pergola beams, slats and a folded beige shade cloth stacked neatly on a stone villa patio"),
   emptyTvConsole: localPhoto("empty-tv-console", "An empty wooden low TV console against a plain living room wall, with coiled cables beside an open cardboard box on tiled flooring"),
@@ -98,6 +98,8 @@ export const photos = {
   oldShoeCabinet: localPhoto("old-shoe-cabinet", "An emptied worn white three-tier tilt-front shoe cabinet standing beside a slatted wooden shoe rack and closed cardboard box on hallway floor tiles"),
   removedWaterFilter: localPhoto("removed-water-filter", "A disconnected white RO water storage tank, detached three-canister plastic filter manifold with coiled tubing, unbolted tap and two spent cartridges laid on cardboard over kitchen tiles"),
   christmasTreeDisposal: localPhoto("christmas-tree-disposal", "An undecorated real fir Christmas tree wrapped halfway in a beige sheet on apartment floor tiles beside a detached green metal stand, coiled fairy lights and flattened cardboard"),
+  oldPoolTable: localPhoto("old-pool-table-removal", "A worn green-felt wooden pool table standing on beige ceramic floor tiles against a plain wall, with wooden cues and a triangle inside a cardboard box beside it"),
+  maidsRoomClearance: localPhoto("maids-room-clearance", "View through a narrow white doorway into a compact maid's room with a stripped single metal bed frame, leaning foam mattress, four stacked cardboard boxes and two tied black bags on floor tiles"),
 } satisfies Record<string, Photo>;
 
 /** Hero alts for service pages. Describes the photo, with the Dubai job it stands in for. */
@@ -301,4 +303,6 @@ export const postPhotos: Record<string, Photo> = {
   "laminate-flooring-disposal-dubai": photos.liftedLaminate,
   "shoe-cabinet-disposal-dubai": photos.oldShoeCabinet,
   "water-filter-disposal-dubai": photos.removedWaterFilter,
+  "pool-table-disposal-dubai": photos.oldPoolTable,
+  "maid-room-clearance-dubai": photos.maidsRoomClearance,
 };

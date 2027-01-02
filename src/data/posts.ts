@@ -12513,6 +12513,237 @@ export const posts: Post[] = [
       { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
     ],
   },
+  {
+    slug: "pool-table-disposal-dubai",
+    title: "Pool table disposal in Dubai: slate beds and frames",
+    description:
+      "Pool table disposal in Dubai for slate-bed and MDF tables, snooker frames and foosball tables: how dismantling works, stairs, and booking pickup.",
+    date: "2027-01-02",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "junk-removal",
+    blocks: [
+      {
+        type: "p",
+        text: "Pool table disposal in Dubai depends on what sits underneath the green felt. A lightweight MDF-bed home table or a foosball table unbolts in minutes, whereas a full-size slate-bed pool or snooker table hides one or three heavy stone slabs inside a bolted timber frame. Carrying a slate table intact through villa doors or down a staircase risks cracked tiles, damaged bannisters and injury, so it has to come apart in stages before leaving the room.",
+      },
+      {
+        type: "p",
+        text: "Send photos of the table, the underside frame if visible, and the route to the door or lift on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Removal for disposal, not precision relocation",
+        body: "Our crews dismantle unwanted pool, snooker and billiard tables for disposal or scrap clearing. If you are moving a valuable slate table to a new villa and want it re-levelled and re-clothed for play, hire a specialist billiard table technician instead.",
+      },
+      { type: "h2", text: "Slate-bed vs MDF pool tables and foosball tables" },
+      {
+        type: "p",
+        text: "Before booking a pickup, check which type of playing bed your table uses. Two tables that look identical in a wide room photo can need completely different crews.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Three-piece slate pool and snooker tables: common in eight-foot and nine-foot villa games rooms across Arabian Ranches, Emirates Hills, Jumeirah and Palm Jumeirah. Once the cloth and rails come off, the stone bed separates into three manageable slabs that leave one piece at a time",
+          "One-piece slate tables: frequent in six-foot and seven-foot coin-operated or pub-style tables and office breakrooms. Even with the legs and frame removed, the single stone slab needs a clear, straight path and extra hands",
+          "MDF or wood-bed home tables and folding multi-game tables: far lighter than slate, often bought for family lounges or children's playrooms. Legs unbolt cleanly, though water-swollen or warped fibreboard beds rarely hold value for resale",
+          "Foosball and air-hockey tables: steel rods, cabinet shells and leg sets unbolt fairly quickly, though coin-op commercial cabinets are still heavy awkward carries through narrow corridors",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are clearing a heavy timber or marble dining table instead, see our [dining table disposal guide](/blog/dining-table-disposal-dubai). Other extreme single-piece carries sit in our [piano disposal guide](/blog/piano-disposal-dubai).",
+      },
+      { type: "h2", text: "Why slate tables must come apart before leaving the room" },
+      {
+        type: "p",
+        text: "Even on a ground floor with double patio doors, a full slate table is rarely carried out as one assembled unit. The stone slabs are bolted to the frame from above, and tilting the table on its side puts all that weight onto thin pocket castings and glued timber rails.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Remove pockets, corner castings and bolted cushion rails around the perimeter",
+          "Peel back stapled or glued felt cloth to expose the countersunk slate screws and wax or plaster seam filler",
+          "Unscrew and lift each slate section straight off the carcase, setting it vertically on padded edges for the carry",
+          "Unbolt the four legs and main cabinet apron so the empty wooden frame turns cleanly through standard room doors",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tell us in your WhatsApp message if the table sits in an upstairs games room or a villa basement with a curved staircase. Our [heavy furniture removal without a lift guide](/blog/heavy-furniture-removal-without-lift-dubai) explains what crews check on narrow turns and landings before confirming the job.",
+      },
+      { type: "h2", text: "Packing cues, balls and unscrewing wall racks first" },
+      {
+        type: "p",
+        text: "A games room clearance usually includes accessories scattered around the table. Gathering small items beforehand keeps the pickup quick and protects walls.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Pool balls, wooden triangles, chalk cubes, brushes and spare tips: pack them into one strong cardboard box so loose balls do not roll across tiled stairs",
+          "Wooden cues and rest sticks: tape cues together in a bundle or stand them inside the accessory box",
+          "Wall-mounted wooden cue racks and chalk scoreboards: unscrew these from gypsum walls yourself, or ask a handyman, before collection day so paintwork stays undamaged",
+          "Overhead billiard pendant lamps: if a wired light canopy hangs directly over the table and is leaving too, have an electrician disconnect and lower it first. Our crews do not work on live wiring or ladders",
+          "Coin-operated or electronic ball-return units: unplug the power lead and coil it safely before the crew arrives",
+        ],
+      },
+      { type: "h2", text: "Sell or give away vs booking a disposal collection" },
+      {
+        type: "p",
+        text: "A clean slate-bed table from a recognised brand can still find a buyer in Dubai, provided you have time before handover. The catch is transport: casual buyers rarely turn up with the tools, van and crew needed to strip a slate bed properly.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Sell locally: list clearly whether the bed is slate or MDF, state the external dimensions in centimetres and tell buyers they must bring a billiard mover or suitable crew. See our guide on [where to sell used furniture in Dubai](/blog/sell-used-furniture-dubai)",
+          "Give away: works well for intact MDF tables or foosball tables offered to neighbours on community groups in JVC, Dubai Hills or Town Square",
+          "Book a disposal collection: the practical option when felt is ripped, cushions have gone dead, legs are split, an office lease ends this week, or buyers keep cancelling after realising the weight",
+        ],
+      },
+      { type: "h2", text: "Villas, office breakrooms, stairs and booking pickup" },
+      {
+        type: "p",
+        text: "In office towers across Business Bay, DIFC, JLT and Media City, breakroom pool and foosball tables have to leave via the service lift inside building management's approved hours. Check whether reception asks for a gate pass or move-out permit — our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower) outlines what security normally requests. In villas, clear parked cars from the driveway so the truck can load close to the door.",
+      },
+      {
+        type: "p",
+        text: "Our [junk removal service](/services/junk-removal) dismantles unwanted slate and MDF pool tables, carries slabs and frames from any floor, sweeps up plaster seam dust and stray staples afterwards, and separates usable timber, metal hardware and clean accessories where possible so nothing is dumped. Check our [pricing page](/pricing) to see how size, slate weight and stair access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Will your crew dismantle a slate pool table before carrying it out?" },
+      {
+        type: "p",
+        text: "Yes. For disposal jobs, our crew strips the rails, cloth and bolted frame and carries the slate sections out one by one. Mention whether it is a one-piece or three-piece slate bed if you know, and include a photo of the stairs or lift route.",
+      },
+      { type: "h3", text: "Can you relocate and re-level a pool table at my new villa?" },
+      {
+        type: "p",
+        text: "No. We are a removal and clearance crew, not specialist billiard installers. Moving a slate table for continued play requires precision re-levelling, seam waxing and cloth refitting by a dedicated billiard technician.",
+      },
+      { type: "h3", text: "Do you also take foosball tables and table tennis tables?" },
+      {
+        type: "p",
+        text: "Yes. Folding table tennis tables, home foosball tables and air-hockey cabinets can go on their own or on the same visit as a pool table. Show every games-room item in your WhatsApp photos so the quote covers the full load.",
+      },
+      { type: "h3", text: "Will you unscrew a wall-mounted cue rack or overhead billiard lamp?" },
+      {
+        type: "p",
+        text: "Unscrew wall-mounted cue racks yourself or with a handyman before collection, and have an electrician disconnect any hard-wired overhead billiard light first. Once loose and electrically safe, we load them with the table.",
+      },
+    ],
+  },
+  {
+    slug: "maid-room-clearance-dubai",
+    title: "Clearing a maid's room in Dubai: narrow doors and beds",
+    description:
+      "Maid room clearance in Dubai apartments and villas: navigating narrow doorways, dismantling single beds, sorting storage boxes, and move-out checks.",
+    date: "2027-01-02",
+    readMinutes: 5,
+    tag: "How-to",
+    relatedService: "house-villa-clearance",
+    blocks: [
+      {
+        type: "p",
+        text: "Maid room clearance in Dubai is rarely about floor area alone. Most maid's rooms in two-bedroom and three-bedroom flats and family villas are compact spaces behind the kitchen or laundry alcove, reached through a narrow doorway that turns tightly off a service corridor. Over a few years of tenancy, they fill with a single metal bed, a spare foam mattress, empty suitcases, flattened appliance cartons and cleaning supplies stacked right up to the door.",
+      },
+      {
+        type: "p",
+        text: "Whether you are emptying the room ahead of a tenancy handover, repurposing it as a study or clearing overflow storage after a household change, send photos from the doorway on WhatsApp. We reply with a fixed price before work starts, with no call-out fee, and you pay after the job.",
+      },
+      {
+        type: "callout",
+        title: "Clear the floor by the door before taking photos",
+        body: "Because a maid's room is small, one tall pile near the entrance hides everything behind it. Pull loose bags aside for a clear view of the bed frame, mattress and boxes so your quote matches the full load.",
+      },
+      { type: "h2", text: "Why Dubai maid's rooms fill up fast" },
+      {
+        type: "p",
+        text: "Across apartments in Dubai Marina, JLT, JVC, Downtown Dubai and Business Bay, as well as townhouses and villas in Arabian Ranches, Emirates Living and Mirdif, households without live-in staff routinely turn the maid's room into an indoor storeroom. When move-out week arrives, that small room often holds more bags and boxes than a main bedroom.",
+      },
+      {
+        type: "p",
+        text: "This guide focuses strictly on clearing a maid's room and its attached alcove. If you are planning a full property clear-out, start with our [villa clearance checklist](/blog/villa-clearance-checklist-dubai), or see our [garage clearance guide](/blog/garage-clearance-dubai) for external carports and villa storerooms.",
+      },
+      { type: "h2", text: "Narrow doorways, single metal beds and tight turns" },
+      {
+        type: "p",
+        text: "Service-corridor doors into maid's rooms are often narrower than standard bedroom doors — sometimes close to 70 cm wide — with a washing-machine niche or kitchen wall directly opposite. Trying to force an assembled bed or flat-pack cabinet around that corner scrapes door frames you will pay to repaint at handover.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Single metal bed frames and compact bunk beds: unbolting the side rails and headboard inside the room turns an awkward carry into flat bars that clear the door cleanly. See our [bed frame disposal guide](/blog/bed-frame-disposal-dubai) for how crews handle slatted and welded frames",
+          "Single foam and spring mattresses: thin foam mattresses flex through tight turns, while stiff sprung single mattresses need clear hallway space — our [mattress disposal guide](/blog/how-to-dispose-of-a-mattress-in-dubai) explains how old mattresses are collected",
+          "Slim wardrobes, plastic drawer towers and narrow metal shelving: empty every shelf first so drawers do not slide out in the kitchen corridor",
+          "Old hard-shell suitcases and seasonal boxes: nesting smaller bags inside larger broken cases saves trips; if damaged luggage is the main load, see our [suitcase disposal guide](/blog/suitcase-disposal-dubai)",
+        ],
+      },
+      { type: "h2", text: "Sorting personal items, clothes and attached bathroom chemicals" },
+      {
+        type: "p",
+        text: "Spend half an hour sorting before collection day. Small storerooms hide documents and restricted liquids that do not belong on a clearance truck.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Pull out personal papers first: spare villa keys, DEWA or tenancy folders, passports, old phones, photo albums and warranties often get tucked into top shelves or suitcase pockets",
+          "Bag clean, wearable clothes, linens and shoes separately: Dubai Municipality's Waste Segregation Guide directs clean unwanted clothing and textiles to Smart Sustainability Oasis stations or approved charity organisations rather than general waste",
+          "Keep attached maid's bathroom chemicals out of the junk load: open bleach bottles, drain unblockers, aerosol bug sprays, leftover touch-up paint tins and solvents cannot go in mixed household clearance. See our [hazardous household waste guide](/blog/hazardous-household-waste-dubai) for safe handling",
+          "Set aside working small appliances such as spare irons, fans or rice cookers so they can be passed on or directed to e-waste recycling instead of crushed under heavier boxes",
+        ],
+      },
+      { type: "h2", text: "Move-out inspections: what belongs to the landlord" },
+      {
+        type: "p",
+        text: "Landlords and snagging inspectors always open the maid's room door during handover, even when the rest of the flat is spotless. Check your move-in inventory before stripping the space.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Built-in cupboards, overhead water-heater access hatches and fitted towel rails: leave landlord fixtures untouched. Our crews do not strip glued joinery or built-in cabinetry",
+          "Adhesive hooks, over-door racks and tenant-fitted wall shelves: unscrew or peel these off carefully before handover if you added them yourself",
+          "Attached bathroom floor drains and shower curtains: empty soap bottles and mouldy plastic caddies, and leave the floor swept clear for the final clean",
+        ],
+      },
+      {
+        type: "p",
+        text: "Leaving a few forgotten boxes or a spare mattress behind the maid's room door is one of the easiest ways to lose money at handover — our [Dubai move-out security deposit guide](/blog/security-deposit-dubai-move-out-items) covers what landlords flag most often.",
+      },
+      { type: "h2", text: "Booking a maid's room clear-out from a flat or villa" },
+      {
+        type: "p",
+        text: "You do not need to book a whole-house clearance just to empty one room. A maid's room job can run on its own or alongside balcony clutter, old dining chairs or moving cartons in the same visit. In residential towers, check whether building security requires a move-out permit or service-lift booking — our [tower junk pickup guide](/blog/junk-pickup-from-a-dubai-tower) sets out what reception asks for.",
+      },
+      {
+        type: "p",
+        text: "Our [house and villa clearance service](/services/house-villa-clearance) covers single maid's rooms as well as full properties: crews dismantle standard freestanding single beds and shelving, protect narrow door frames on the way out, sweep the floor afterwards, and set aside clean usable items for reuse where possible so nothing is dumped. Check our [pricing page](/pricing) to see how volume and access set your fixed quote. Hours are Saturday to Thursday, 7am to 10pm, and Friday, 9am to 10pm; same-day pickup is available when a slot is free, never guaranteed.",
+      },
+      { type: "h2", text: "FAQs" },
+      { type: "h3", text: "Can I book a collection just for the maid's room without clearing the whole villa?" },
+      {
+        type: "p",
+        text: "Yes. One maid's room — whether it holds a single bed and mattress or 10 stacked storage boxes — is a standard standalone job. Send photos from the doorway and we price only what is leaving.",
+      },
+      { type: "h3", text: "Do I need to dismantle the single metal bed or bunk frame before you arrive?" },
+      {
+        type: "p",
+        text: "No. Our crew brings basic tools to unbolt standard freestanding metal or flat-pack wooden frames inside the room so they pass cleanly through narrow doorways without marking walls.",
+      },
+      { type: "h3", text: "Will your crew take bleach, detergent bottles and cleaning sprays from the attached bathroom?" },
+      {
+        type: "p",
+        text: "No. Liquid cleaning chemicals, bleach, aerosol sprays, drain cleaners and leftover paint tins stay out of mixed clearance trucks. Remove those yourself before the crew arrives.",
+      },
+      { type: "h3", text: "What should I photograph in a cramped maid's room for an accurate quote?" },
+      {
+        type: "p",
+        text: "Take one wide photo from the open doorway showing floor to ceiling, a second photo angled into the far corner behind the door, and note your floor number and whether the building has a service lift.",
+      },
+    ],
+    sources: [
+      { label: "Dubai Municipality: Waste Segregation Guide (December 2024)", url: "https://dmpmedia.dm.gov.ae/uploads/2024/12/Waste-Segregation-Guide.pdf" },
+    ],
+  },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

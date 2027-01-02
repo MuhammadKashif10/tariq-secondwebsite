@@ -288,6 +288,8 @@ Guide titles never use the bare service keyword ("sofa removal dubai"). They use
 | #100 | `/blog/laminate-flooring-disposal-dubai` | **laminate flooring disposal dubai** | wood flooring disposal dubai; parquet flooring removal dubai; old laminate planks disposal; flooring underlay disposal | Renovation & garden | `/services/construction-debris-removal` |
 | #101 | `/blog/shoe-cabinet-disposal-dubai` | **shoe cabinet disposal dubai** | shoe rack disposal dubai; entryway cabinet removal; hallway shoe storage disposal; old shoe cupboard dubai | Furniture | `/services/furniture-removal` |
 | #102 | `/blog/water-filter-disposal-dubai` | **water filter disposal dubai** | ro water purifier disposal dubai; under sink filter removal; old water filter cartridge disposal; whole house filter disposal | Appliances & e-waste | `/services/appliance-removal` |
+| #103 | `/blog/pool-table-disposal-dubai` | **pool table disposal dubai** | snooker table disposal dubai; billiard table removal dubai; old pool table pickup; foosball table disposal dubai | Furniture | `/services/junk-removal` |
+| #104 | `/blog/maid-room-clearance-dubai` | **maid room clearance dubai** | maids room clear out dubai; clear maid room before move out; small storeroom bedroom clearance dubai | Property clearance | `/services/house-villa-clearance` |
 
 ## Open decisions
 
